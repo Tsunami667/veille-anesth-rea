@@ -1,0 +1,1045 @@
+{
+ "maj": "2026-12-19",
+ "debut_suivi": "2026-11-01",
+ "nouveautes": [],
+ "categories": [
+  {
+   "id": "va",
+   "nom": "Voies aériennes & ventilation"
+  },
+  {
+   "id": "hemo",
+   "nom": "Hémodynamique, choc & ACR"
+  },
+  {
+   "id": "infectio",
+   "nom": "Infectiologie & antibiothérapie"
+  },
+  {
+   "id": "hemostase",
+   "nom": "Hémostase, anticoagulants & transfusion"
+  },
+  {
+   "id": "nutri",
+   "nom": "Nutrition & métabolique"
+  },
+  {
+   "id": "rein",
+   "nom": "Rein & épuration"
+  },
+  {
+   "id": "neuro",
+   "nom": "Neuro-réanimation"
+  },
+  {
+   "id": "trauma",
+   "nom": "Traumatologie & brûlés"
+  },
+  {
+   "id": "digestif",
+   "nom": "Digestif & foie"
+  },
+  {
+   "id": "periop",
+   "nom": "Périopératoire & RAAC"
+  },
+  {
+   "id": "alr",
+   "nom": "ALR, douleur, sédation & curares"
+  },
+  {
+   "id": "obst",
+   "nom": "Obstétrique"
+  },
+  {
+   "id": "pedia",
+   "nom": "Pédiatrie"
+  },
+  {
+   "id": "orga",
+   "nom": "Organisation, éthique & qualité"
+  }
+ ],
+ "recos": [
+  {
+   "cat": "va",
+   "titre": "Prise en charge des voies aériennes de l'adulte au bloc opératoire",
+   "mots": "intubation difficile vidéolaryngoscope",
+   "soc": "SFAR",
+   "an": 2026,
+   "url": "https://sfar.org/prise-en-charge-des-voies-aeriennes-de-ladulte-au-bloc-operatoire/"
+  },
+  {
+   "cat": "va",
+   "titre": "Intubation en urgence d'un adulte hors bloc et hors soins critiques",
+   "mots": "ISR séquence rapide vidéolaryngoscope",
+   "soc": "SFAR",
+   "an": 2025,
+   "url": "https://sfar.org/intubation-en-urgence-dun-adulte-hors-bloc-operatoire-et-hors-unite-des-soins-critiques/"
+  },
+  {
+   "cat": "va",
+   "titre": "Oxygénothérapie (conférence de consensus)",
+   "soc": "SRLF · SFMU",
+   "an": 2023,
+   "url": "https://www.srlf.org/article/conference-consensus-srlf-2023-loxygenotherapie"
+  },
+  {
+   "cat": "va",
+   "titre": "Épanchement pleural liquidien de l'adulte en soins critiques",
+   "soc": "SFAR",
+   "an": 2023,
+   "url": "https://sfar.org/epanchement-pleural-liquidien-de-ladulte-en-soins-critiques/"
+  },
+  {
+   "cat": "va",
+   "titre": "Pneumothorax",
+   "soc": "SRLF",
+   "an": null,
+   "url": "https://www.srlf.org/media/rfe-pneumothorax"
+  },
+  {
+   "cat": "va",
+   "titre": "Prise en charge du SDRA de l'adulte à la phase initiale",
+   "mots": "ARDS ventral curares PEP",
+   "soc": "SFAR · SRLF",
+   "an": 2018,
+   "url": "https://sfar.org/recommandations-prise-charge-sdra/"
+  },
+  {
+   "cat": "va",
+   "titre": "Prise en charge du SDRA de l'adulte à la phase initiale (version SRLF)",
+   "mots": "ARDS ventral curares PEP",
+   "soc": "SRLF",
+   "an": null,
+   "url": "https://www.srlf.org/media/rfe-prise-charge-du-sdra-ladulte-phase-initale"
+  },
+  {
+   "cat": "va",
+   "titre": "Intubation difficile et extubation en anesthésie chez l'adulte",
+   "soc": "SFAR",
+   "an": 2017,
+   "url": "https://sfar.org/actualisation-de-recommandations-intubation-difficile-et-extubation-en-anesthesie-chez-ladulte/"
+  },
+  {
+   "cat": "va",
+   "titre": "Trachéotomie en réanimation",
+   "soc": "SFAR",
+   "an": 2017,
+   "url": "https://sfar.org/tracheotomie-en-reanimation/"
+  },
+  {
+   "cat": "va",
+   "titre": "Intubation et extubation du patient de réanimation",
+   "soc": "SFAR",
+   "an": 2016,
+   "url": "https://sfar.org/intubation-et-extubation-du-patient-de-reanimation/"
+  },
+  {
+   "cat": "hemo",
+   "titre": "Choc cardiogénique",
+   "mots": "ECMO inotropes dobutamine",
+   "soc": "SRLF",
+   "an": null,
+   "url": "https://www.srlf.org/media/choc-cardiogenique-0"
+  },
+  {
+   "cat": "hemo",
+   "titre": "Optimisation hémodynamique périopératoire – adulte dont obstétrique",
+   "soc": "SFAR",
+   "an": 2024,
+   "url": "https://sfar.org/optimisation-hemodynamique-perioperatoire-adulte-dont-obstetrique/"
+  },
+  {
+   "cat": "hemo",
+   "titre": "Choix du soluté pour le remplissage vasculaire en situation critique",
+   "mots": "cristalloïdes albumine Ringer sérum salé",
+   "soc": "SFAR",
+   "an": 2021,
+   "url": "https://sfar.org/choix-du-solute-pour-le-remplissage-vasculaire-en-situation-critique/"
+  },
+  {
+   "cat": "hemo",
+   "titre": "Prise en charge après récupération de l'arrêt cardiaque",
+   "mots": "ACR post-arrêt RACS",
+   "soc": "SRLF",
+   "an": null,
+   "url": "https://www.srlf.org/article/reco-prise-charge-apres-recuperation-larret-cardiaque"
+  },
+  {
+   "cat": "hemo",
+   "titre": "Contrôle ciblé de la température en réanimation (hors nouveau-nés)",
+   "mots": "hypothermie thérapeutique ACR TTM",
+   "soc": "SFAR",
+   "an": 2016,
+   "url": "https://sfar.org/controle-cible-de-la-temperature-en-reanimation-hors-nouveau-nes/"
+  },
+  {
+   "cat": "hemo",
+   "titre": "Surviving Sepsis Campaign 2026 (international)",
+   "mots": "SSC choc septique",
+   "soc": "SCCM · ESICM",
+   "an": 2026,
+   "url": "https://www.sccm.org/clinical-resources/guidelines/guidelines/surviving-sepsis-campaign-international-guidelines-for-management-of-sepsis-and-septic-shock-2026"
+  },
+  {
+   "cat": "hemo",
+   "titre": "Prise en charge du sepsis du nouveau-né, de l'enfant et de l'adulte",
+   "mots": "choc septique PNDS",
+   "soc": "HAS",
+   "an": 2025,
+   "url": "https://sfar.org/prise-en-charge-du-sepsis-du-nouveau-ne-de-lenfant-et-de-ladulte-has-2025/"
+  },
+  {
+   "cat": "hemo",
+   "titre": "Organisation de la prise en charge des urgences vitales intra-hospitalières",
+   "soc": "SFAR",
+   "an": 2026,
+   "url": "https://sfar.org/organisation-de-la-prise-en-charge-des-urgences-vitales-intra-hospitalieres/"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Infections intra-abdominales de l'adulte : prise en charge thérapeutique",
+   "mots": "péritonite IIA",
+   "soc": "SFAR",
+   "an": 2026,
+   "url": "https://sfar.org/prise-en-charge-therapeutique-des-infections-intra-abdominales-de-ladulte/"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Antibioprophylaxie en chirurgie et médecine interventionnelle (MAJ mars 2026)",
+   "mots": "ABP céfazoline",
+   "soc": "SFAR · SPILF",
+   "an": 2024,
+   "url": "https://www.infectiologie.com/UserFiles/File/spilf/recos/2024-rfe-antibioprophylaxie.pdf"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Posologies « standard » et « fortes posologies » des antibiotiques",
+   "soc": "SPILF · SFPT · CASFM",
+   "an": 2026,
+   "url": "https://www.infectiologie.com/UserFiles/File/spilf/recos/doses-spilf-sfpt-casfm-2026.pdf"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Perfusion prolongée et continue des antibiotiques",
+   "soc": "SPILF",
+   "an": 2025,
+   "url": "https://www.infectiologie.com/UserFiles/File/spilf/recos/reco-perf-continue-2025.pdf"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Optimisation du traitement par bêta-lactamines en soins critiques",
+   "soc": "SFAR",
+   "an": 2018,
+   "url": "https://sfar.org/optimisation-du-traitement-par-beta-lactamines-chez-le-patient-de-soins-critiques/"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Durées des traitements anti-infectieux",
+   "soc": "SPILF · GPIP",
+   "an": 2021,
+   "url": "http://www.sciencedirect.com/science/article/pii/S2666991920000238"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Nouveaux antibiotiques dans les infections à BGN en réanimation (consensus)",
+   "soc": "SRLF",
+   "an": 2022,
+   "url": "https://www.srlf.org/article/conference-consensus-srlf-2022-nouveaux-antibiotiques-infections-bgn-reanimation"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Entérobactéries et Pseudomonas : place des carbapénèmes et alternatives",
+   "soc": "SRLF",
+   "an": null,
+   "url": "https://www.srlf.org/media/rbp-antibiotherapie-infections-enterobacteries-pseudomonas-aeruginosa-ladulte-place"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Pneumonies associées aux soins de réanimation",
+   "mots": "PAVM pneumopathie ventilation",
+   "soc": "SFAR · SRLF",
+   "an": 2017,
+   "url": "https://sfar.org/pneumonies-associees-aux-soins-de-reanimation/"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Pneumonies aiguës communautaires de l'adulte",
+   "soc": "SPILF · SPLF",
+   "an": 2025,
+   "url": "https://doi.org/10.1016/j.mmifmc.2025.01.065"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Pneumonies d'inhalation",
+   "soc": "SPILF · SFGG",
+   "an": 2025,
+   "url": "https://www.sciencedirect.com/science/article/pii/S2666991925000600"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Méningites bactériennes aiguës communautaires (texte court)",
+   "soc": "SPILF",
+   "an": 2017,
+   "url": "https://doi.org/10.1016/j.medmal.2019.03.008"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Encéphalites infectieuses aiguës de l'adulte",
+   "soc": "SPILF",
+   "an": 2017,
+   "url": "https://doi.org/10.1016/j.medmal.2017.01.005"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Endocardite infectieuse : antibiothérapie et antibioprophylaxie",
+   "soc": "SPILF · AEPEI",
+   "an": 2024,
+   "url": "https://doi.org/10.1016/j.mmifmc.2024.11.071"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Verrous antibiotiques et infections de cathéter",
+   "soc": "SPILF",
+   "an": 2021,
+   "url": "http://www.sciencedirect.com/science/article/pii/S2666991921000385"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Infections urinaires associées aux soins",
+   "soc": "SPILF · AFU · SF2H",
+   "an": 2015,
+   "url": "https://www.infectiologie.com/UserFiles/File/spilf/recos/2015-rpc-infections-urinaires-associees-aux-soins.pdf"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Infections urinaires communautaires masculines",
+   "soc": "SPILF",
+   "an": 2026,
+   "url": "https://www.sciencedirect.com/science/article/pii/S2666991926000692"
+  },
+  {
+   "cat": "infectio",
+   "titre": "ECBU avant chirurgie urologique et traitement des colonisations",
+   "soc": "AFU · SPILF",
+   "an": 2026,
+   "url": "https://sfar.org/recommandation-de-bonne-pratique-place-de-lecbu-avant-une-prise-en-charge-urologique-chirurgicale-ou-interventionnelle-chez-ladulte-et-modalites-de-traitement-en-cas-de-coloni/"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Infections cutanées bactériennes courantes (dont dermohypodermites nécrosantes)",
+   "soc": "SPILF · SFD · HAS",
+   "an": 2019,
+   "url": "https://www.infectiologie.com/UserFiles/File/spilf/recos/2019-prise-en-charge-des-infections-cutanees-bacteriennes-courantes-recommandations.pdf"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Infections cervicales profondes d'origine pharyngée",
+   "soc": "SFORL",
+   "an": 2024,
+   "url": "https://www.infectiologie.com/UserFiles/File/spilf/recos/rpc-pharyngite-2024.pdf"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Infection du pied diabétique",
+   "soc": "SPILF",
+   "an": 2023,
+   "url": "https://www.sciencedirect.com/science/article/pii/S266699192300194X"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Arthrites septiques sur articulation native de l'adulte",
+   "soc": "SFR · SPILF · SOFCOT",
+   "an": 2023,
+   "url": "https://www.sciencedirect.com/science/article/pii/S2666991923000568"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Clostridioides difficile (ESCMID, article)",
+   "soc": "ESCMID",
+   "an": 2021,
+   "url": "https://www.clinicalmicrobiologyandinfection.com/article/S1198-743X(21)00568-1/fulltext"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Candidoses et aspergilloses invasives de l'adulte",
+   "soc": "SFAR",
+   "an": null,
+   "url": "https://sfar.org/prise-en-charge-des-candidoses-et-aspergilloses-invasives-de-ladulte/"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Aminosides : mise au point",
+   "soc": "AFSSAPS · SPILF",
+   "an": 2011,
+   "url": "https://www.infectiologie.com/UserFiles/File/spilf/recos/2011-afssaps-spilf-map-aminosides.pdf"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Fluoroquinolones : bon usage",
+   "soc": "SPILF",
+   "an": 2025,
+   "url": "https://www.sciencedirect.com/science/article/pii/S2666991925000417"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Paludisme d'importation : prise en charge et prévention",
+   "soc": "SPILF",
+   "an": 2018,
+   "url": "https://www.sciencedirect.com/science/article/pii/S0399077X19310613"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Stratégies de réduction des antibiotiques à visée curative en réanimation",
+   "soc": "SFAR",
+   "an": 2014,
+   "url": "https://sfar.org/strategies-de-reduction-de-lutilisation-des-antibiotiques-a-visee-curative-en-reanimation-adulte-et-pediatrique/"
+  },
+  {
+   "cat": "infectio",
+   "titre": "Toutes les recommandations SPILF (page de la société)",
+   "soc": "SPILF",
+   "an": null,
+   "url": "https://www.infectiologie.com/fr/recommandations.html"
+  },
+  {
+   "cat": "hemostase",
+   "titre": "Gestion des anticoagulants pour une procédure invasive programmée",
+   "mots": "AOD AVK héparine relais bridging",
+   "soc": "GIHP · SFAR",
+   "an": 2026,
+   "url": "https://sfar.org/gestion-des-anticoagulants-pour-une-procedure-invasive-programmee/"
+  },
+  {
+   "cat": "hemostase",
+   "titre": "Gestion de l'anticoagulation dans un contexte d'urgence",
+   "mots": "AOD AVK antidote idarucizumab andexanet CCP",
+   "soc": "SFAR",
+   "an": 2024,
+   "url": "https://sfar.org/gestion-de-lanticoagulation-dans-un-contexte-durgence/"
+  },
+  {
+   "cat": "hemostase",
+   "titre": "Prévention de la MTEV périopératoire",
+   "mots": "thrombose phlébite embolie HBPM thromboprophylaxie",
+   "soc": "SFAR",
+   "an": 2024,
+   "url": "https://sfar.org/prevention-de-la-maladie-thromboembolique-veineuse-peri-operatoire/"
+  },
+  {
+   "cat": "hemostase",
+   "titre": "Antiplaquettaires : procédure invasive non programmée ou hémorragie",
+   "mots": "AAP aspirine clopidogrel ticagrelor",
+   "soc": "GIHP · SFAR",
+   "an": 2018,
+   "url": "https://sfar.org/gestion-des-agents-antiplaquettaires-en-cas-de-procedure-invasive-non-programmee-ou-dhemorragie/"
+  },
+  {
+   "cat": "hemostase",
+   "titre": "Antiplaquettaires : procédure invasive programmée",
+   "mots": "AAP aspirine clopidogrel ticagrelor",
+   "soc": "GIHP · SFAR",
+   "an": 2018,
+   "url": "https://sfar.org/gestion-agents-antiplaquettaires-procedure-invasive-programmee/"
+  },
+  {
+   "cat": "hemostase",
+   "titre": "Thrombopénie induite par l'héparine : diagnostic et prise en charge",
+   "mots": "TIH héparine",
+   "soc": "GIHP · GFHT",
+   "an": 2019,
+   "url": "https://sfar.org/propositions-tih-gihp-gfht-sfar/"
+  },
+  {
+   "cat": "hemostase",
+   "titre": "Tests viscoélastiques",
+   "soc": "GIHP · SFAR",
+   "an": 2021,
+   "url": "https://sfar.org/download/tests-viscoelastiques-2018/?wpdmdl=34421"
+  },
+  {
+   "cat": "hemostase",
+   "titre": "Gestion et prévention de l'anémie (hors hémorragie aiguë) en soins critiques",
+   "soc": "SFAR · SRLF",
+   "an": 2019,
+   "url": "https://sfar.org/gestion-et-prevention-de-lanemie-hors-hemorragie-aigue-chez-le-patient-adulte-de-soins-critiques/"
+  },
+  {
+   "cat": "hemostase",
+   "titre": "Plasmas lyophilisés (PLYO) dans le choc hémorragique",
+   "soc": "SFAR",
+   "an": 2020,
+   "url": "https://sfar.org/indications-de-transfusion-de-plasmas-lyophilises-plyo-chez-un-patient-en-choc-hemorragique-ou-a-risque-de-transfusion-massive-en-milieu-civil/"
+  },
+  {
+   "cat": "hemostase",
+   "titre": "Transfusion de globules rouges homologues : produits, indications, alternatives",
+   "soc": "SFAR",
+   "an": 2014,
+   "url": "https://sfar.org/transfusion-de-globules-rouges-homologues-produits-indications-alternatives/"
+  },
+  {
+   "cat": "hemostase",
+   "titre": "Réanimation du choc hémorragique",
+   "soc": "SFAR",
+   "an": 2014,
+   "url": "https://sfar.org/recommandations-sur-la-reanimation-du-choc-hemorragique/"
+  },
+  {
+   "cat": "hemostase",
+   "titre": "Transfusion de plasma thérapeutique : produits, indications",
+   "soc": "SFAR",
+   "an": 2012,
+   "url": "https://sfar.org/transfusion-de-plasma-therapeutique-produits-indications/"
+  },
+  {
+   "cat": "hemostase",
+   "titre": "Drépanocytose (prise en charge en réanimation)",
+   "soc": "SRLF",
+   "an": null,
+   "url": "https://www.srlf.org/media/rfe-drepanocytose"
+  },
+  {
+   "cat": "nutri",
+   "titre": "Nutrition clinique de l'adulte en périopératoire et en soins critiques",
+   "mots": "entérale parentérale protéines",
+   "soc": "SFAR · SRLF",
+   "an": 2026,
+   "url": "https://sfar.org/nutrition-clinique-de-ladulte-en-contexte-perioperatoire-et-en-soins-critiques/"
+  },
+  {
+   "cat": "nutri",
+   "titre": "Nutrition (version SRLF)",
+   "soc": "SRLF",
+   "an": null,
+   "url": "https://www.srlf.org/media/rfe-nutrition"
+  },
+  {
+   "cat": "nutri",
+   "titre": "Prise en charge du patient diabétique en périopératoire",
+   "mots": "diabète insuline glycémie",
+   "soc": "SFAR",
+   "an": 2025,
+   "url": "https://sfar.org/download/prise-en-charge-du-patient-diabetique-en-peri-operatoire/?wpdmdl=122568"
+  },
+  {
+   "cat": "nutri",
+   "titre": "Diagnostic et prise en charge de l'acidose métabolique",
+   "soc": "SRLF",
+   "an": null,
+   "url": "https://www.srlf.org/media/rfe-diagnostic-prise-charge-lacidose-metabolique"
+  },
+  {
+   "cat": "nutri",
+   "titre": "Intoxications médicamenteuses et par drogues récréatives",
+   "soc": "SRLF · SFMU",
+   "an": null,
+   "url": "https://www.srlf.org/media/rfe-prise-charge-intoxications-medicamenteuses-drogues-recreatives-srlf-sfmu"
+  },
+  {
+   "cat": "nutri",
+   "titre": "Nutrition artificielle en réanimation (ancienne version)",
+   "soc": "SFAR",
+   "an": 2014,
+   "url": "https://sfar.org/nutrition-artificielle-en-reanimation%E2%80%A8/"
+  },
+  {
+   "cat": "rein",
+   "titre": "Épuration extrarénale en réanimation (conférence de consensus)",
+   "mots": "EER dialyse hémofiltration CVVH CVVHDF",
+   "soc": "SRLF",
+   "an": 2024,
+   "url": "https://www.srlf.org/article/conference-consensus-srlf-2024-epuration-extra-renale-reanimation"
+  },
+  {
+   "cat": "rein",
+   "titre": "Insuffisance rénale aiguë en périopératoire et en réanimation",
+   "mots": "IRA AKI EER dialyse",
+   "soc": "SFAR",
+   "an": 2015,
+   "url": "https://sfar.org/insuffisance-renale-aigue/"
+  },
+  {
+   "cat": "rein",
+   "titre": "Gestion des abords vasculaires en réanimation",
+   "mots": "cathéter KT CVC artériel",
+   "soc": "SRLF",
+   "an": null,
+   "url": "https://www.srlf.org/media/rfe-gestion-abords-vasculaires-reanimation"
+  },
+  {
+   "cat": "rein",
+   "titre": "Échographie pour la mise en place des accès vasculaires",
+   "soc": "SFAR",
+   "an": 2015,
+   "url": "https://sfar.org/recommandations-sur-lutilisation-de-lechographie-lors-de-la-mise-en-place-des-acces-vasculaires/"
+  },
+  {
+   "cat": "neuro",
+   "titre": "Encéphalopathie aiguë en réanimation (consensus d'experts)",
+   "mots": "delirium confusion",
+   "soc": "SRLF",
+   "an": null,
+   "url": "https://www.srlf.org/article/encephalopathie-aigue-reanimation-consensus-dexperts-ameliorer-prise-charge"
+  },
+  {
+   "cat": "neuro",
+   "titre": "Traumatismes cranio-encéphaliques : prise en charge neurochirurgicale initiale",
+   "soc": "SFAR",
+   "an": 2025,
+   "url": "https://sfar.org/prise-en-charge-neurochirurgicales-des-traumatismes-cranio-encephaliques-de-ladulte-et-de-lenfant-a-la-phase-initiale/"
+  },
+  {
+   "cat": "neuro",
+   "titre": "Anesthésie pour thrombectomie cérébrale",
+   "soc": "SFAR",
+   "an": 2022,
+   "url": "https://sfar.org/prise-en-charge-anesthesique-peri-procedurale-dune-revascularisation-cerebrale-par-thrombectomie/"
+  },
+  {
+   "cat": "neuro",
+   "titre": "Traumatisme crânien léger de l'adulte",
+   "soc": "SFAR",
+   "an": 2022,
+   "url": "https://sfar.org/prise-en-charge-des-patients-presentant-un-traumatisme-cranien-leger-de-ladulte/"
+  },
+  {
+   "cat": "neuro",
+   "titre": "Traumatisés crâniens graves à la phase précoce (24 premières heures)",
+   "soc": "SFAR",
+   "an": 2016,
+   "url": "https://sfar.org/prise-en-charge-des-traumatises-craniens-graves-a-la-phase-precoce/"
+  },
+  {
+   "cat": "neuro",
+   "titre": "Traumatisme vertébro-médullaire",
+   "soc": "SFAR",
+   "an": 2019,
+   "url": "https://sfar.org/prise-en-charge-des-patients-presentant-ou-a-risque-de-traumatisme-vertebromedullaire/"
+  },
+  {
+   "cat": "neuro",
+   "titre": "États de mal épileptiques de l'adulte et de l'enfant",
+   "soc": "SFAR",
+   "an": null,
+   "url": "https://sfar.org/prise-en-charge-en-situation-durgence-et-en-reanimation-des-etats-de-mal-epileptiques-de-ladulte-et-de-lenfant-nouveau-ne-exclu/"
+  },
+  {
+   "cat": "trauma",
+   "titre": "Traumatisme sévère de membre(s)",
+   "soc": "SFAR · SFMU",
+   "an": 2020,
+   "url": "https://sfar.org/prise-en-charge-des-patients-presentant-un-traumatisme-severe-de-membres/"
+  },
+  {
+   "cat": "trauma",
+   "titre": "Traumatisme abdominal grave de l'adulte : 48 premières heures",
+   "soc": "SFAR",
+   "an": 2019,
+   "url": "https://sfar.org/prise-en-charge-du-traumatisme-abdominal-grave-de-ladulte-les-48-premieres-heures/"
+  },
+  {
+   "cat": "trauma",
+   "titre": "Brûlé grave à la phase aiguë (adulte et enfant)",
+   "soc": "SFAR",
+   "an": 2019,
+   "url": "https://sfar.org/prise-en-charge-du-brule-grave-a-la-phase-aigue-chez-ladulte-et-lenfant/"
+  },
+  {
+   "cat": "trauma",
+   "titre": "Traumatisés pelviens graves à la phase précoce",
+   "soc": "SFAR",
+   "an": 2017,
+   "url": "https://sfar.org/prise-charges-traumatises-pelviens-graves-a-phase-precoce-24-premieres-heures/"
+  },
+  {
+   "cat": "trauma",
+   "titre": "Traumatisme thoracique : 48 premières heures",
+   "soc": "SFAR",
+   "an": 2014,
+   "url": "https://sfar.org/traumatisme-thoracique-prise-en-charge-des-48-premieres-heures/"
+  },
+  {
+   "cat": "trauma",
+   "titre": "Lésions de décubitus",
+   "soc": "SRLF",
+   "an": null,
+   "url": "https://www.srlf.org/media/rfe-lesions-decubitus"
+  },
+  {
+   "cat": "digestif",
+   "titre": "Pancréatite aiguë grave de l'adulte en soins critiques",
+   "soc": "SFAR",
+   "an": 2021,
+   "url": "https://sfar.org/pancreatite-aigue-grave-du-patient-adulte-en-soins-critiques/"
+  },
+  {
+   "cat": "digestif",
+   "titre": "Insuffisance hépatique en soins critiques",
+   "soc": "SFAR",
+   "an": 2018,
+   "url": "https://sfar.org/insuffisance-hepatique-en-soins-critiques/"
+  },
+  {
+   "cat": "digestif",
+   "titre": "Résection hépatique : prise en charge périopératoire",
+   "soc": "SFAR",
+   "an": 2025,
+   "url": "https://sfar.org/prise-en-charge-peri-operatoire-du-patient-adulte-lors-dune-resection-hepatique/"
+  },
+  {
+   "cat": "periop",
+   "titre": "Réactions d'hypersensibilité immédiate périopératoires",
+   "mots": "anaphylaxie allergie choc anaphylactique",
+   "soc": "SFAR",
+   "an": 2025,
+   "url": "https://sfar.org/diagnostic-et-prise-en-charge-des-reactions-dhypersensibilite-immediate-perioperatoires/"
+  },
+  {
+   "cat": "periop",
+   "titre": "Programme d'optimisation périopératoire du patient adulte",
+   "soc": "SFAR",
+   "an": 2022,
+   "url": "https://sfar.org/programme-doptimisation-perioperatoire-du-patient-adulte/"
+  },
+  {
+   "cat": "periop",
+   "titre": "Cardiopathie congénitale de l'adulte en chirurgie non cardiaque",
+   "soc": "SFAR",
+   "an": 2023,
+   "url": "https://sfar.org/anesthesie-pour-chirurgie-non-cardiaque-des-patients-adultes-porteurs-de-cardiopathie-congenitale/"
+  },
+  {
+   "cat": "periop",
+   "titre": "Réduction de l'impact environnemental de l'anesthésie générale",
+   "soc": "SFAR",
+   "an": 2022,
+   "url": "https://sfar.org/reduction-de-limpact-environnemental-de-lanesthesie-generale/"
+  },
+  {
+   "cat": "periop",
+   "titre": "RAAC après chirurgie cardiaque",
+   "mots": "ERAS réhabilitation",
+   "soc": "SFAR",
+   "an": 2021,
+   "url": "https://sfar.org/rehabilitation-amelioree-apres-chirurgie-cardiaque-adulte-sous-cec-ou-a-coeur-battant/"
+  },
+  {
+   "cat": "periop",
+   "titre": "RAAC après lobectomie pulmonaire",
+   "mots": "ERAS réhabilitation",
+   "soc": "SFAR",
+   "an": 2019,
+   "url": "https://sfar.org/rehabilitation-amelioree-apres-lobectomie-pulmonaire/"
+  },
+  {
+   "cat": "periop",
+   "titre": "RAAC après arthroplastie de hanche et de genou",
+   "mots": "ERAS réhabilitation",
+   "soc": "SFAR",
+   "an": 2019,
+   "url": "https://sfar.org/rehabilitation-amelioree-chirurgie-orthopedique-lourde-membre-inferieur/"
+  },
+  {
+   "cat": "periop",
+   "titre": "RAAC après chirurgie colorectale programmée",
+   "mots": "ERAS réhabilitation",
+   "soc": "SFAR",
+   "an": 2014,
+   "url": "https://sfar.org/rehabilitation-rapide-apres-une-chirurgie-colorectale-programmee/"
+  },
+  {
+   "cat": "periop",
+   "titre": "Hyperthermie maligne : prise en charge",
+   "soc": "SFAR",
+   "an": 2019,
+   "url": "https://sfar.org/prise-en-charge-de-lhyperthermie-maligne/"
+  },
+  {
+   "cat": "periop",
+   "titre": "Prévention de l'hypothermie peropératoire accidentelle",
+   "soc": "SFAR",
+   "an": 2018,
+   "url": "https://sfar.org/prevention-de-lhypothermie-peroperatoire-accidentelle-au-bloc-operatoire-chez-ladulte/"
+  },
+  {
+   "cat": "periop",
+   "titre": "Anesthésie du sujet âgé : fracture de l'extrémité supérieure du fémur",
+   "soc": "SFAR",
+   "an": 2017,
+   "url": "https://sfar.org/anesthesie-du-sujet-age-lexemple-de-fracture-de-lextremite-superieure-du-femur/"
+  },
+  {
+   "cat": "periop",
+   "titre": "Tabagisme en période périopératoire",
+   "soc": "SFAR",
+   "an": 2016,
+   "url": "https://sfar.org/recommandations-sur-la-prise-en-charge-du-tabagisme-en-periode-perioperatoire/"
+  },
+  {
+   "cat": "periop",
+   "titre": "Examens pré-interventionnels systématiques",
+   "soc": "SFAR",
+   "an": 2012,
+   "url": "https://sfar.org/examens-preinterventionnels-systematiques/"
+  },
+  {
+   "cat": "periop",
+   "titre": "Stratégie du remplissage vasculaire périopératoire",
+   "soc": "SFAR",
+   "an": 2012,
+   "url": "https://sfar.org/strategie-du-remplissage-vasculaire-perioperatoire-2/"
+  },
+  {
+   "cat": "periop",
+   "titre": "Coronarien opéré en chirurgie non cardiaque",
+   "soc": "SFAR",
+   "an": 2010,
+   "url": "https://sfar.org/prise-en-charge-du-coronarien-opere-en-chirurgie-non-cardiaque/"
+  },
+  {
+   "cat": "periop",
+   "titre": "Monitorage de la profondeur d'anesthésie par EEG",
+   "soc": "SFAR",
+   "an": 2010,
+   "url": "https://sfar.org/monitorage-de-ladequation-profondeur-de-lanesthesie-a-partir-de-lanalyse-de-leeg-cortical/"
+  },
+  {
+   "cat": "periop",
+   "titre": "Préparation colique et anesthésie générale",
+   "soc": "SFAR",
+   "an": 2016,
+   "url": "https://sfar.org/wp-content/uploads/2019/04/preparation-colique-anesthesie-generale.pdf"
+  },
+  {
+   "cat": "periop",
+   "titre": "Protection oculaire en anesthésie et réanimation",
+   "soc": "SFAR",
+   "an": 2016,
+   "url": "https://sfar.org/protection-oculaire-en-anesthesie-et-reanimation/"
+  },
+  {
+   "cat": "periop",
+   "titre": "Prévention du risque allergique peranesthésique",
+   "soc": "SFAR",
+   "an": 2011,
+   "url": "https://sfar.org/prevention-du-risque-allergique-peranesthesique-2/"
+  },
+  {
+   "cat": "alr",
+   "titre": "Sédation procédurale en structure de médecine d'urgence",
+   "mots": "kétamine propofol urgences",
+   "soc": "SFAR",
+   "an": 2026,
+   "url": "https://sfar.org/sedation-procedurale-en-structure-de-medecine-durgence/"
+  },
+  {
+   "cat": "alr",
+   "titre": "Curarisation et décurarisation en anesthésie",
+   "mots": "curares sugammadex néostigmine TOF",
+   "soc": "SFAR",
+   "an": 2018,
+   "url": "https://sfar.org/curarisation-et-decurarisation-en-anesthesie/"
+  },
+  {
+   "cat": "alr",
+   "titre": "Anesthésie locorégionale périnerveuse",
+   "soc": "SFAR",
+   "an": 2016,
+   "url": "https://sfar.org/anesthesie-loco-regionale-perinerveuse/"
+  },
+  {
+   "cat": "alr",
+   "titre": "Douleur postopératoire (réactualisation)",
+   "soc": "SFAR",
+   "an": 2016,
+   "url": "https://sfar.org/reactualisation-de-la-recommandation-sur-la-douleur-postoperatoire/"
+  },
+  {
+   "cat": "alr",
+   "titre": "Techniques analgésiques locorégionales et douleur chronique",
+   "soc": "SFAR",
+   "an": 2013,
+   "url": "https://sfar.org/techniques-analgesiques-locoregionales-et-douleur-chronique/"
+  },
+  {
+   "cat": "alr",
+   "titre": "Échographie en anesthésie locorégionale",
+   "soc": "SFAR",
+   "an": 2011,
+   "url": "https://sfar.org/echographie-en-anesthesie-locoregionale/"
+  },
+  {
+   "cat": "alr",
+   "titre": "Sédation et analgésie en structure d'urgence",
+   "soc": "SFAR",
+   "an": 2010,
+   "url": "https://sfar.org/sedation-analgesie-structure-durgence/"
+  },
+  {
+   "cat": "alr",
+   "titre": "Mobilisation précoce en réanimation (adulte et enfant)",
+   "soc": "SRLF",
+   "an": null,
+   "url": "https://www.srlf.org/media/rfe-prise-charge-mobilisation-precoce-reanimation-ladulte-lenfant"
+  },
+  {
+   "cat": "obst",
+   "titre": "Douleur de l'accouchement : analgésie périmédullaire et alternatives",
+   "mots": "péridurale APD analgésie obstétricale",
+   "soc": "SFAR",
+   "an": 2025,
+   "url": "https://sfar.org/prise-en-charge-de-la-douleur-de-laccouchement-analgesie-perimedullaire-et-alternatives-medicamenteuses/"
+  },
+  {
+   "cat": "obst",
+   "titre": "Urgences obstétricales en médecine d'urgence",
+   "soc": "SFAR",
+   "an": 2022,
+   "url": "https://sfar.org/prise-en-charge-des-urgences-obstetricales-en-medecine-durgence/"
+  },
+  {
+   "cat": "obst",
+   "titre": "Insuffisance d'analgésie au cours de la césarienne sous périmédullaire",
+   "soc": "SFAR",
+   "an": 2021,
+   "url": "https://sfar.org/download/preconisations-insuffisance-danalgesie-au-cours-de-la-cesarienne-sous-anesthesie-perimedullaire-prevention-prise-en-charge-immediate-et-differee/?wpdmdl=32629"
+  },
+  {
+   "cat": "obst",
+   "titre": "Pré-éclampsie sévère",
+   "mots": "preeclampsie HELLP éclampsie",
+   "soc": "SFAR · CNGOF",
+   "an": 2020,
+   "url": "https://sfar.org/prise-en-charge-de-la-patiente-avec-une-pre-eclampsie-severe/"
+  },
+  {
+   "cat": "obst",
+   "titre": "Organisation de l'anesthésie-réanimation obstétricale",
+   "soc": "SFAR",
+   "an": 2016,
+   "url": "https://sfar.org/wp-content/uploads/2018/03/RFE-ANREA-Organisation-de-l-anesthesie-reanimation-obstetricale.pdf"
+  },
+  {
+   "cat": "obst",
+   "titre": "Hémorragies du post-partum immédiat",
+   "soc": "SFAR",
+   "an": null,
+   "url": "https://sfar.org/le-traitement-des-urgences-transfusionnelles-obstetricales/"
+  },
+  {
+   "cat": "pedia",
+   "titre": "ALR en chirurgie pédiatrique",
+   "soc": "SFAR",
+   "an": 2026,
+   "url": "https://sfar.org/anesthesie-locoregionale-en-chirurgie-pediatrique/"
+  },
+  {
+   "cat": "pedia",
+   "titre": "Optimisation hémodynamique périopératoire – pédiatrie",
+   "soc": "SFAR",
+   "an": 2024,
+   "url": "https://sfar.org/optimisation-hemodynamique-perioperatoire-pediatrie/"
+  },
+  {
+   "cat": "pedia",
+   "titre": "Organisation de l'anesthésie pédiatrique",
+   "soc": "SFAR",
+   "an": 2023,
+   "url": "https://sfar.org/organisation-de-lanesthesie-pediatrique/"
+  },
+  {
+   "cat": "pedia",
+   "titre": "Gestion des voies aériennes de l'enfant",
+   "soc": "SFAR",
+   "an": 2018,
+   "url": "https://sfar.org/gestion-des-voies-aeriennes-de-lenfant/"
+  },
+  {
+   "cat": "orga",
+   "titre": "Décisions de limitation et d'arrêt des thérapeutiques (LAT) en soins critiques",
+   "mots": "LAT LATA fin de vie éthique",
+   "soc": "SFAR",
+   "an": 2025,
+   "url": "https://sfar.org/decisions-de-limitation-et-darret-de-traitements-lat-en-soins-critiques-de-ladulte/"
+  },
+  {
+   "cat": "orga",
+   "titre": "Démarches anticipées en vue de don d'organes et de tissus",
+   "soc": "SFAR",
+   "an": 2024,
+   "url": "https://sfar.org/wp-content/uploads/2024/10/RBP-deimarches-anticipeies_12_10_24.pdf"
+  },
+  {
+   "cat": "orga",
+   "titre": "Prévention des erreurs médicamenteuses",
+   "soc": "SFAR",
+   "an": 2024,
+   "url": "https://sfar.org/prevention-des-erreurs-medicamenteuses-en-anesthesie-reanimation/"
+  },
+  {
+   "cat": "orga",
+   "titre": "Visites des proches en réanimation",
+   "soc": "SRLF",
+   "an": null,
+   "url": "https://www.srlf.org/article/recommandations-visites-proches-reanimation"
+  },
+  {
+   "cat": "orga",
+   "titre": "Facteurs humains en situations critiques",
+   "soc": "SFAR",
+   "an": 2022,
+   "url": "https://sfar.org/facteurs-humains-en-situations-critiques/"
+  },
+  {
+   "cat": "orga",
+   "titre": "Apprentissage par simulation en soins critiques",
+   "soc": "SFAR · SRLF",
+   "an": 2019,
+   "url": "https://sfar.org/interets-de-lapprentissage-par-simulation-en-soins-critiques/"
+  },
+  {
+   "cat": "orga",
+   "titre": "Pertinence des examens biologiques et de la radio thoracique en réanimation",
+   "soc": "SFAR",
+   "an": 2017,
+   "url": "https://sfar.org/pertinence-de-la-prescription-des-examens-biologiques-et-de-la-radiographie-thoracique-en-reanimation/"
+  },
+  {
+   "cat": "orga",
+   "titre": "Fonctionnement des USC",
+   "soc": "SFAR",
+   "an": 2018,
+   "url": "https://sfar.org/wp-content/uploads/2018/05/EXTE-USC-CNP.pdf"
+  },
+  {
+   "cat": "orga",
+   "titre": "Transport intrahospitalier des patients à risque vital",
+   "soc": "SFAR",
+   "an": 2011,
+   "url": "https://sfar.org/transport-intrahospitalier-des-patients-a-risque-vital-nouveau-ne-exclu/"
+  },
+  {
+   "cat": "orga",
+   "titre": "Téléconsultation d'anesthésie",
+   "soc": "SFAR",
+   "an": 2021,
+   "url": "https://sfar.org/teleconsultation-danesthesie/"
+  },
+  {
+   "cat": "orga",
+   "titre": "Toutes les recommandations SFAR (page de la société)",
+   "soc": "SFAR",
+   "an": null,
+   "url": "https://sfar.org/recommandations/"
+  },
+  {
+   "cat": "orga",
+   "titre": "Toutes les recommandations SRLF (page de la société)",
+   "soc": "SRLF",
+   "an": null,
+   "url": "https://www.srlf.org/recherche?search_api_fulltext=&f%5B0%5D=categories%3A57"
+  }
+ ]
+}

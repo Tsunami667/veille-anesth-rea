@@ -1,0 +1,498 @@
+{
+ "maj": "2026-12-19",
+ "note": "url = lien direct vers le fichier (?wpdmdl=ID, vérifié PDF) ; page = page SFAR de la fiche",
+ "categories": [
+  {
+   "id": "acr",
+   "nom": "Arrêt cardiaque"
+  },
+  {
+   "id": "va",
+   "nom": "Voies aériennes & désaturation"
+  },
+  {
+   "id": "hemo",
+   "nom": "Hypotension, choc & troubles du rythme"
+  },
+  {
+   "id": "hemorragie",
+   "nom": "Hémorragie & transfusion"
+  },
+  {
+   "id": "anesth",
+   "nom": "Complications de l'anesthésie"
+  },
+  {
+   "id": "obst",
+   "nom": "Obstétrique & salle de naissance"
+  },
+  {
+   "id": "pedia",
+   "nom": "Pédiatrie"
+  },
+  {
+   "id": "trauma",
+   "nom": "Traumatisé grave"
+  },
+  {
+   "id": "crise",
+   "nom": "Pannes, feu & gestion de crise"
+  }
+ ],
+ "fiches": [
+  {
+   "cat": "acr",
+   "titre": "ACR asystolie au bloc opératoire",
+   "lieu": "Bloc adulte",
+   "mots": "arrêt cardiaque adrénaline RCP",
+   "url": "https://sfar.org/download/acr-asystolie-au-bloc-operatoire/?wpdmdl=31758",
+   "page": "https://sfar.org/download/acr-asystolie-au-bloc-operatoire/"
+  },
+  {
+   "cat": "acr",
+   "titre": "Arrêt cardiaque sur TV ou FV au bloc opératoire",
+   "lieu": "Bloc adulte",
+   "mots": "ACR choc électrique défibrillation amiodarone",
+   "url": "https://sfar.org/download/acr-sur-tv-ou-fv-au-bloc-operatoire/?wpdmdl=31759",
+   "page": "https://sfar.org/download/acr-sur-tv-ou-fv-au-bloc-operatoire/"
+  },
+  {
+   "cat": "acr",
+   "titre": "ACR en réanimation adulte",
+   "lieu": "Réanimation",
+   "mots": "arrêt cardiaque RCP",
+   "url": "https://sfar.org/download/acr-en-reanimation-adulte/?wpdmdl=31798",
+   "page": "https://sfar.org/download/acr-en-reanimation-adulte/"
+  },
+  {
+   "cat": "acr",
+   "titre": "ACR maternel au bloc obstétrical",
+   "lieu": "Salle de naissance",
+   "mots": "arrêt cardiaque grossesse césarienne périmortem",
+   "url": "https://sfar.org/download/acr-maternel-au-bloc-obstetrical/?wpdmdl=31795",
+   "page": "https://sfar.org/download/acr-maternel-au-bloc-obstetrical/"
+  },
+  {
+   "cat": "acr",
+   "titre": "ACR chez l'enfant au bloc opératoire",
+   "lieu": "Bloc enfant",
+   "mots": "arrêt cardiaque pédiatrie",
+   "url": "https://sfar.org/download/acr-chez-lenfant-au-bloc-operatoire/?wpdmdl=31784",
+   "page": "https://sfar.org/download/acr-chez-lenfant-au-bloc-operatoire/"
+  },
+  {
+   "cat": "acr",
+   "titre": "Organisation des urgences vitales intra-hospitalières – adulte",
+   "lieu": "Hôpital",
+   "mots": "ACR équipe urgence vitale",
+   "url": "https://sfar.org/download/organisation-de-la-prise-en-charge-des-urgences-vitales-intra-hospitalieres-adulte/?wpdmdl=145734",
+   "page": "https://sfar.org/download/organisation-de-la-prise-en-charge-des-urgences-vitales-intra-hospitalieres-adulte/"
+  },
+  {
+   "cat": "acr",
+   "titre": "Organisation des urgences vitales intra-hospitalières – enfant",
+   "lieu": "Hôpital",
+   "mots": "ACR équipe urgence vitale pédiatrie",
+   "url": "https://sfar.org/download/organisation-de-la-prise-en-charge-des-urgences-vitales-intra-hospitalieres-enfant/?wpdmdl=145735",
+   "page": "https://sfar.org/download/organisation-de-la-prise-en-charge-des-urgences-vitales-intra-hospitalieres-enfant/"
+  },
+  {
+   "cat": "acr",
+   "titre": "Cathéter intra-osseux",
+   "lieu": "Tous lieux",
+   "mots": "IO abord vasculaire",
+   "url": "https://sfar.org/download/acc-catheter-intra-osseux/?wpdmdl=36760",
+   "page": "https://sfar.org/download/acc-catheter-intra-osseux/"
+  },
+  {
+   "cat": "va",
+   "titre": "Désaturation au bloc",
+   "lieu": "Bloc adulte",
+   "mots": "hypoxémie SpO2",
+   "url": "https://sfar.org/download/desaturation-au-bloc-2/?wpdmdl=68441",
+   "page": "https://sfar.org/download/desaturation-au-bloc-2/"
+  },
+  {
+   "cat": "va",
+   "titre": "Intubation difficile, ventilation possible",
+   "lieu": "Bloc adulte",
+   "mots": "IOT difficile vidéolaryngoscope",
+   "url": "https://sfar.org/download/intubation-difficile-ventilation-possible-au-bloc-operatoire/?wpdmdl=31772",
+   "page": "https://sfar.org/download/intubation-difficile-ventilation-possible-au-bloc-operatoire/"
+  },
+  {
+   "cat": "va",
+   "titre": "Intubation difficile, ventilation impossible",
+   "lieu": "Bloc adulte",
+   "mots": "CICO cricothyroïdotomie IOT impossible",
+   "url": "https://sfar.org/download/intubation-difficile-ventilation-impossible-au-bloc-operatoire/?wpdmdl=31773",
+   "page": "https://sfar.org/download/intubation-difficile-ventilation-impossible-au-bloc-operatoire/"
+  },
+  {
+   "cat": "va",
+   "titre": "Intubation en ventilation spontanée",
+   "lieu": "Bloc adulte",
+   "mots": "vigile ventilation spontanée IOT difficile",
+   "url": "https://sfar.org/download/intubation-en-ventilation-spontanee/?wpdmdl=156197",
+   "page": "https://sfar.org/download/intubation-en-ventilation-spontanee/"
+  },
+  {
+   "cat": "va",
+   "titre": "Intubation difficile en apnée au bloc opératoire",
+   "lieu": "Bloc adulte",
+   "mots": "IOT difficile apnée vidéolaryngoscope CICO",
+   "url": "https://sfar.org/download/intubation-difficile-en-apnee-au-bloc-operatoire/?wpdmdl=156198",
+   "page": "https://sfar.org/download/intubation-difficile-en-apnee-au-bloc-operatoire/"
+  },
+  {
+   "cat": "va",
+   "titre": "Fibro-intubation vigile",
+   "lieu": "Bloc adulte",
+   "mots": "fibroscopie intubation éveillée",
+   "url": "https://sfar.org/download/fibro-intubation-vigile/?wpdmdl=35828",
+   "page": "https://sfar.org/download/fibro-intubation-vigile/"
+  },
+  {
+   "cat": "va",
+   "titre": "Bronchospasme",
+   "lieu": "Bloc",
+   "mots": "asthme",
+   "url": "https://sfar.org/download/bronchospasme/?wpdmdl=35830",
+   "page": "https://sfar.org/download/bronchospasme/"
+  },
+  {
+   "cat": "va",
+   "titre": "Désaturation brutale en réanimation",
+   "lieu": "Réanimation",
+   "mots": "hypoxémie SpO2 DOPE",
+   "url": "https://sfar.org/download/desaturation-brutale-en-reanimation-2/?wpdmdl=31800",
+   "page": "https://sfar.org/download/desaturation-brutale-en-reanimation-2/"
+  },
+  {
+   "cat": "va",
+   "titre": "Intubation difficile en réanimation",
+   "lieu": "Réanimation",
+   "mots": "IOT difficile",
+   "url": "https://sfar.org/download/intubation-difficile-en-reanimation/?wpdmdl=31801",
+   "page": "https://sfar.org/download/intubation-difficile-en-reanimation/"
+  },
+  {
+   "cat": "va",
+   "titre": "Extubation accidentelle en réanimation",
+   "lieu": "Réanimation",
+   "mots": "auto-extubation",
+   "url": "https://sfar.org/download/extubation-accidentelle-en-reanimation-2/?wpdmdl=31799",
+   "page": "https://sfar.org/download/extubation-accidentelle-en-reanimation-2/"
+  },
+  {
+   "cat": "va",
+   "titre": "Ventilation du SDRA (COVID-19)",
+   "lieu": "Réanimation",
+   "mots": "ARDS ventral PEP",
+   "url": "https://sfar.org/download/ventilation-du-sdra-covid-19/?wpdmdl=31808",
+   "page": "https://sfar.org/download/ventilation-du-sdra-covid-19/"
+  },
+  {
+   "cat": "va",
+   "titre": "Désaturation en SSPI, patient intubé",
+   "lieu": "SSPI",
+   "mots": "hypoxémie salle de réveil",
+   "url": "https://sfar.org/download/desaturation-en-sspi-patient-intube/?wpdmdl=122637",
+   "page": "https://sfar.org/download/desaturation-en-sspi-patient-intube/"
+  },
+  {
+   "cat": "va",
+   "titre": "Désaturation en SSPI, patient extubé",
+   "lieu": "SSPI",
+   "mots": "hypoxémie salle de réveil",
+   "url": "https://sfar.org/download/desaturation-en-sspi-patient-extube/?wpdmdl=122638",
+   "page": "https://sfar.org/download/desaturation-en-sspi-patient-extube/"
+  },
+  {
+   "cat": "hemo",
+   "titre": "Hypotension artérielle brutale en réanimation",
+   "lieu": "Réanimation",
+   "mots": "choc collapsus vasopresseur",
+   "url": "https://sfar.org/download/hypotension-arterielle-brutale-en-reanimation/?wpdmdl=31802",
+   "page": "https://sfar.org/download/hypotension-arterielle-brutale-en-reanimation/"
+  },
+  {
+   "cat": "hemo",
+   "titre": "Hypotension en SSPI",
+   "lieu": "SSPI",
+   "mots": "choc salle de réveil",
+   "url": "https://sfar.org/download/hypotension-en-sspi/?wpdmdl=122639",
+   "page": "https://sfar.org/download/hypotension-en-sspi/"
+  },
+  {
+   "cat": "hemo",
+   "titre": "Bradycardie",
+   "lieu": "Bloc · Réanimation",
+   "mots": "BAV atropine isoprénaline",
+   "url": "https://sfar.org/download/bradycardie/?wpdmdl=33406",
+   "page": "https://sfar.org/download/bradycardie/"
+  },
+  {
+   "cat": "hemo",
+   "titre": "Tachycardie brutale",
+   "lieu": "Bloc · Réanimation",
+   "mots": "TV FA tachyarythmie",
+   "url": "https://sfar.org/download/tachycardie-brutale/?wpdmdl=31807",
+   "page": "https://sfar.org/download/tachycardie-brutale/"
+  },
+  {
+   "cat": "hemo",
+   "titre": "Choc anaphylactique",
+   "lieu": "Bloc adulte",
+   "mots": "anaphylaxie allergie adrénaline",
+   "url": "https://sfar.org/download/acc-choc-anaphylactique/?wpdmdl=36018",
+   "page": "https://sfar.org/download/acc-choc-anaphylactique/"
+  },
+  {
+   "cat": "hemo",
+   "titre": "Embolie gazeuse",
+   "lieu": "Bloc adulte",
+   "mots": "embolie air",
+   "url": "https://sfar.org/download/embolie-gazeuse/?wpdmdl=31777",
+   "page": "https://sfar.org/download/embolie-gazeuse/"
+  },
+  {
+   "cat": "hemorragie",
+   "titre": "Choc hémorragique per et/ou postopératoire",
+   "lieu": "Bloc · Réanimation",
+   "mots": "transfusion massive acide tranexamique",
+   "url": "https://sfar.org/download/choc-hemorragique-per-et-ou-post-operatoire/?wpdmdl=31796",
+   "page": "https://sfar.org/download/choc-hemorragique-per-et-ou-post-operatoire/"
+  },
+  {
+   "cat": "hemorragie",
+   "titre": "Choc hémorragique post-traumatique",
+   "lieu": "Réanimation · Déchocage",
+   "mots": "trauma transfusion massive",
+   "url": "https://sfar.org/download/acc-choc-hemorragique-trauma/?wpdmdl=36019",
+   "page": "https://sfar.org/download/acc-choc-hemorragique-trauma/"
+  },
+  {
+   "cat": "hemorragie",
+   "titre": "Effet indésirable receveur (EIR) transfusionnel",
+   "lieu": "Réanimation",
+   "mots": "réaction transfusionnelle TRALI TACO",
+   "url": "https://sfar.org/download/effet-indesirable-receveur-eir-transfusionnel/?wpdmdl=31806",
+   "page": "https://sfar.org/download/effet-indesirable-receveur-eir-transfusionnel/"
+  },
+  {
+   "cat": "anesth",
+   "titre": "Hyperthermie maligne adulte",
+   "lieu": "Bloc adulte",
+   "mots": "dantrolène halogénés",
+   "url": "https://sfar.org/download/hyperthermie-maligne-per-anesthesique/?wpdmdl=31770",
+   "page": "https://sfar.org/download/hyperthermie-maligne-per-anesthesique/"
+  },
+  {
+   "cat": "anesth",
+   "titre": "Fiche hyperthermie maligne 2026 (image)",
+   "lieu": "Bloc",
+   "mots": "dantrolène halogénés",
+   "url": "https://sfar.org/download/fiche-hyperthermie-maligne-2026/?wpdmdl=138956",
+   "page": "https://sfar.org/download/fiche-hyperthermie-maligne-2026/"
+  },
+  {
+   "cat": "anesth",
+   "titre": "Intoxication aux anesthésiques locaux",
+   "lieu": "Bloc adulte",
+   "mots": "LAST intralipide toxicité",
+   "url": "https://sfar.org/download/intoxication-aux-anesthesiques-locaux/?wpdmdl=31761",
+   "page": "https://sfar.org/download/intoxication-aux-anesthesiques-locaux/"
+  },
+  {
+   "cat": "anesth",
+   "titre": "Rachianesthésie totale",
+   "lieu": "Bloc adulte",
+   "mots": "rachianesthésie haute",
+   "url": "https://sfar.org/download/rachianesthesie-totale/?wpdmdl=31780",
+   "page": "https://sfar.org/download/rachianesthesie-totale/"
+  },
+  {
+   "cat": "anesth",
+   "titre": "Retard de réveil après anesthésie générale",
+   "lieu": "Bloc · SSPI",
+   "mots": "réveil coma",
+   "url": "https://sfar.org/download/retard-de-reveil-chez-ladulte-apres-anesthesie-generale/?wpdmdl=33423",
+   "page": "https://sfar.org/download/retard-de-reveil-chez-ladulte-apres-anesthesie-generale/"
+  },
+  {
+   "cat": "anesth",
+   "titre": "Crise convulsive généralisée en périopératoire",
+   "lieu": "Bloc",
+   "mots": "convulsions épilepsie",
+   "url": "https://sfar.org/download/crise-convulsive-en-perioperatoire/?wpdmdl=36852",
+   "page": "https://sfar.org/download/crise-convulsive-en-perioperatoire/"
+  },
+  {
+   "cat": "obst",
+   "titre": "Hémorragie du post-partum",
+   "lieu": "Salle de naissance",
+   "mots": "HPP sulprostone",
+   "url": "https://sfar.org/download/hemorragie-du-post-partum/?wpdmdl=31792",
+   "page": "https://sfar.org/download/hemorragie-du-post-partum/"
+  },
+  {
+   "cat": "obst",
+   "titre": "Embolie amniotique",
+   "lieu": "Salle de naissance",
+   "mots": "",
+   "url": "https://sfar.org/download/embolie-amniotique/?wpdmdl=31793",
+   "page": "https://sfar.org/download/embolie-amniotique/"
+  },
+  {
+   "cat": "obst",
+   "titre": "Éclampsie",
+   "lieu": "Salle de naissance",
+   "mots": "pré-éclampsie convulsions sulfate de magnésium",
+   "url": "https://sfar.org/download/eclampsie-2/?wpdmdl=34275",
+   "page": "https://sfar.org/download/eclampsie-2/"
+  },
+  {
+   "cat": "obst",
+   "titre": "Insuffisance d'analgésie en cours de césarienne sous périmédullaire",
+   "lieu": "Salle de naissance",
+   "mots": "rachianesthésie péridurale douleur",
+   "url": "https://sfar.org/download/insuffisance-danalgesie-en-cours-de-cesarienne-sous-anesthesie-peri-medullaire/?wpdmdl=31760",
+   "page": "https://sfar.org/download/insuffisance-danalgesie-en-cours-de-cesarienne-sous-anesthesie-peri-medullaire/"
+  },
+  {
+   "cat": "obst",
+   "titre": "Réanimation du nouveau-né en salle de naissance",
+   "lieu": "Salle de naissance",
+   "mots": "néonatal",
+   "url": "https://sfar.org/download/reanimation-du-nouveau-ne-en-salle-de-naissance/?wpdmdl=31791",
+   "page": "https://sfar.org/download/reanimation-du-nouveau-ne-en-salle-de-naissance/"
+  },
+  {
+   "cat": "pedia",
+   "titre": "Laryngospasme",
+   "lieu": "Bloc enfant",
+   "mots": "",
+   "url": "https://sfar.org/download/laryngospasme-en-pediatrie/?wpdmdl=31788",
+   "page": "https://sfar.org/download/laryngospasme-en-pediatrie/"
+  },
+  {
+   "cat": "pedia",
+   "titre": "Intubation difficile non prévue chez l'enfant de moins de 8 ans",
+   "lieu": "Bloc enfant",
+   "mots": "IOT difficile",
+   "url": "https://sfar.org/download/iot-difficile-non-prevue-chez-un-enfant-8-ans/?wpdmdl=31767",
+   "page": "https://sfar.org/download/iot-difficile-non-prevue-chez-un-enfant-8-ans/"
+  },
+  {
+   "cat": "pedia",
+   "titre": "Ventilation au masque difficile chez l'enfant de moins de 8 ans",
+   "lieu": "Bloc enfant",
+   "mots": "VMD",
+   "url": "https://sfar.org/download/ventilation-au-masque-difficile-chez-un-enfant-8-ans/?wpdmdl=31764",
+   "page": "https://sfar.org/download/ventilation-au-masque-difficile-chez-un-enfant-8-ans/"
+  },
+  {
+   "cat": "pedia",
+   "titre": "Anaphylaxie grade II en pédiatrie",
+   "lieu": "Bloc enfant",
+   "mots": "allergie adrénaline",
+   "url": "https://sfar.org/download/anaphylaxie-grande-ii-en-pediatrie/?wpdmdl=31786",
+   "page": "https://sfar.org/download/anaphylaxie-grande-ii-en-pediatrie/"
+  },
+  {
+   "cat": "pedia",
+   "titre": "Hyperthermie maligne pédiatrique",
+   "lieu": "Bloc enfant",
+   "mots": "dantrolène",
+   "url": "https://sfar.org/download/hyperthermie-maligne-en-pediatrie/?wpdmdl=31789",
+   "page": "https://sfar.org/download/hyperthermie-maligne-en-pediatrie/"
+  },
+  {
+   "cat": "pedia",
+   "titre": "Intoxication aux anesthésiques locaux en pédiatrie",
+   "lieu": "Bloc enfant",
+   "mots": "LAST intralipide",
+   "url": "https://sfar.org/download/intoxication-aux-anesthesiques-locaux-en-pediatrie/?wpdmdl=31787",
+   "page": "https://sfar.org/download/intoxication-aux-anesthesiques-locaux-en-pediatrie/"
+  },
+  {
+   "cat": "trauma",
+   "titre": "Aides cognitives trauma en préhospitalier",
+   "lieu": "Préhospitalier",
+   "mots": "SMUR polytraumatisé",
+   "url": "https://sfar.org/download/aides-cognitives-trauma-en-prehospitalier/?wpdmdl=35637",
+   "page": "https://sfar.org/download/aides-cognitives-trauma-en-prehospitalier/"
+  },
+  {
+   "cat": "trauma",
+   "titre": "Aides cognitives trauma en intrahospitalier",
+   "lieu": "Déchocage",
+   "mots": "polytraumatisé trauma center",
+   "url": "https://sfar.org/download/aides-cognitives-trauma-en-intrahospitalier/?wpdmdl=35636",
+   "page": "https://sfar.org/download/aides-cognitives-trauma-en-intrahospitalier/"
+  },
+  {
+   "cat": "crise",
+   "titre": "Gestion d'une situation de crise",
+   "lieu": "Tous lieux",
+   "mots": "CRM leadership communication",
+   "url": "https://sfar.org/download/gestion-dune-situation-de-crise/?wpdmdl=31779",
+   "page": "https://sfar.org/download/gestion-dune-situation-de-crise/"
+  },
+  {
+   "cat": "crise",
+   "titre": "Panne d'alimentation en oxygène",
+   "lieu": "Bloc · Réanimation",
+   "mots": "O2 fluides médicaux",
+   "url": "https://sfar.org/download/panne-dalimentation-en-o2-au-bloc-operatoire/?wpdmdl=31775",
+   "page": "https://sfar.org/download/panne-dalimentation-en-o2-au-bloc-operatoire/"
+  },
+  {
+   "cat": "crise",
+   "titre": "Panne d'alimentation électrique",
+   "lieu": "Bloc · Réanimation",
+   "mots": "électricité",
+   "url": "https://sfar.org/download/panne-dalimentation-electrique/?wpdmdl=31774",
+   "page": "https://sfar.org/download/panne-dalimentation-electrique/"
+  },
+  {
+   "cat": "crise",
+   "titre": "Feu au bloc opératoire et sur patient",
+   "lieu": "Bloc",
+   "mots": "incendie",
+   "url": "https://sfar.org/download/feu-au-bloc-operatoire-et-sur-patient/?wpdmdl=34278",
+   "page": "https://sfar.org/download/feu-au-bloc-operatoire-et-sur-patient/"
+  },
+  {
+   "cat": "crise",
+   "titre": "Feu patient au bloc opératoire",
+   "lieu": "Bloc",
+   "mots": "incendie",
+   "url": "https://sfar.org/download/feu-patient-au-bloc-operatoire/?wpdmdl=124289",
+   "page": "https://sfar.org/download/feu-patient-au-bloc-operatoire/"
+  },
+  {
+   "cat": "crise",
+   "titre": "Événement indésirable grave ou décès",
+   "lieu": "Tous lieux",
+   "mots": "EIG annonce",
+   "url": "https://sfar.org/download/evenement-indesirables-graves-deces/?wpdmdl=31803",
+   "page": "https://sfar.org/download/evenement-indesirables-graves-deces/"
+  },
+  {
+   "cat": "crise",
+   "titre": "Manuel d'urgence de Stanford (version française)",
+   "lieu": "Bloc",
+   "mots": "aides cognitives périopératoires",
+   "url": "https://sfar.org/wp-content/uploads/2016/09/20170214-Stanford-Emergency-Manual_V3_FR_DigitalVersion.pdf"
+  },
+  {
+   "cat": "crise",
+   "titre": "Toutes les aides cognitives SFAR (page de la société)",
+   "lieu": "Tous lieux",
+   "mots": "",
+   "url": "https://sfar.org/espace-professionel-anesthesiste-reanimateur/outils-professionnels/boite-a-outils/aides-cognitives-en-anesthesie-reanimation/"
+  }
+ ]
+}

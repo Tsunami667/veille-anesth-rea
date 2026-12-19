@@ -1,0 +1,6005 @@
+{
+ "maj": "2026-11-09",
+ "sources": {
+  "sfar": {
+   "l": "SFAR, RFE ALR périnerveuse 2016",
+   "u": "https://sfar.org/anesthesie-loco-regionale-perinerveuse/"
+  },
+  "rcp": {
+   "l": "RCP Naropeine (ANSM)",
+   "u": "https://ansm.sante.fr/uploads/2021/03/23/rs-20200810-rcp-naropeine.pdf"
+  },
+  "ros": {
+   "l": "Rosenberg 2004, doses maximales",
+   "u": "https://wikiMSK.org/w/img_auth.php/d/d3/Rosenberg2004_maximum_recommended_doses_of_local_anesthetics.pdf"
+  },
+  "cmaj": {
+   "l": "CMAJ 2022, doses maximales",
+   "u": "https://www.cmaj.ca/content/cmaj/194/49/E1704.full.pdf"
+  },
+  "ucsf": {
+   "l": "UCSF, AL en bloc périphérique",
+   "u": "https://pain.ucsf.edu/node/451"
+  },
+  "isb": {
+   "l": "NYSORA interscalénique",
+   "u": "https://www.nysora.com/techniques/upper-extremity/intescalene/ultrasound-guided-interscalene-brachial-plexus-block/"
+  },
+  "supra": {
+   "l": "NYSORA supraclaviculaire",
+   "u": "https://nysora.com/regional-anesthesia/topics/regional-anesthesia-for-specific-surgical-procedures/upper-extremity-regional-anesthesia-for-specific-surgical-procedures/anesthesia-and-analgesia-for-elbow-and-forearm-procedures/ultrasound-guided-supraclavicular-brachial-plexus-block/"
+  },
+  "infra": {
+   "l": "NYSORA infraclaviculaire",
+   "u": "https://www.nysora.com/topics/regional-anesthesia-for-specific-surgical-procedures/upper-extremity-regional-anesthesia-for-specific-surgical-procedures/ultrasound-guided-infraclavicular-brachial-plexus-block/"
+  },
+  "axil": {
+   "l": "NYSORA axillaire",
+   "u": "https://nysora.com/regional-anesthesia/techniques/upper-extremity/axillary/ultrasound-guided-axillary-brachial-plexus-block/"
+  },
+  "ue": {
+   "l": "NYSORA membre supérieur",
+   "u": "https://nysora.com/pain-management/ultrasound-guided-upper-extremity-blocks/"
+  },
+  "pcs": {
+   "l": "NYSORA plexus cervical",
+   "u": "https://www.nysora.com/techniques/head-and-neck-blocks/cervical/ultrasound-guided-cervical-plexus-block/"
+  },
+  "pecs": {
+   "l": "NYSORA PECS et serratus",
+   "u": "https://www.nysora.com/topics/regional-anesthesia-for-specific-surgical-procedures/thorax/pectoralis-serratus-plane-blocks/"
+  },
+  "esp": {
+   "l": "NYSORA ESP",
+   "u": "https://nysora.com/erector-spinae-plane-block/"
+  },
+  "tap": {
+   "l": "NYSORA TAP et QL",
+   "u": "https://www.nysora.com/techniques/truncal-and-cutaneous-blocks/ultrasound-guided-transversus-abdominis-plane-quadratus-lumborum-blocks/"
+  },
+  "trunc": {
+   "l": "NYSORA blocs du tronc",
+   "u": "https://www.nysora.com/techniques/truncal-and-cutaneous-blocks/"
+  },
+  "peng": {
+   "l": "ASRA, bloc PENG",
+   "u": "https://www.asra.com/news-publications/asra-newsletter/newsletter-item/asra-news/2023/08/01/how-i-do-it-pericapsular-nerve-group-%28peng%29-block"
+  },
+  "phip": {
+   "l": "PROSPECT hanche",
+   "u": "https://associationofanaesthetists-publications.onlinelibrary.wiley.com/doi/10.1111/anae.70299"
+  },
+  "fi": {
+   "l": "BJA Education, fascia iliaca",
+   "u": "https://www.bjaed.org/article/S2058-5349(19)30043-5/fulltext"
+  },
+  "fi2": {
+   "l": "Volume efficace, fascia iliaca",
+   "u": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7736848/"
+  },
+  "lower": {
+   "l": "NYSORA membre inférieur",
+   "u": "https://nysora.com/pain-management/ultrasound-guided-nerve-blocks-of-the-lower-limb/"
+  },
+  "sap": {
+   "l": "NYSORA canal adducteur",
+   "u": "https://nysora.com/regional-anesthesia/topics/regional-anesthesia-for-specific-surgical-procedures/lower-extremity-regional-anesthesia-for-specific-surgical-procedures/foot-and-anckle/ultrasound-guided-saphenous-subsartorius-adductor-canal-nerve-block/"
+  },
+  "pop": {
+   "l": "NYSORA sciatique poplité",
+   "u": "https://www.nysora.com/regional-anesthesia/techniques/ultrasound-guided-popliteal-sciatic-block/"
+  },
+  "knee": {
+   "l": "OpenAnesthesia, PTG",
+   "u": "https://www.openanesthesia.org/keywords/total-knee-arthroplasty-regional-anesthesia-techniques/"
+  },
+  "bjo": {
+   "l": "BJA Open, canal adducteur",
+   "u": "https://www.bjaopen.org/article/S2772-6096(25)00005-X/fulltext"
+  }
+ },
+ "regions": [
+  {
+   "id": "epaule",
+   "nom": "Épaule, clavicule",
+   "kw": "epaule coiffe rotateurs prothese acromioplastie luxation clavicule humerus proximal col humeral arthroscopie",
+   "options": [
+    {
+     "role": "1er choix",
+     "blocs": [
+      "isb"
+     ],
+     "note": "Référence pour l'épaule. Le faible volume limite la parésie phrénique sans la supprimer."
+    },
+    {
+     "role": "Réserve respiratoire limitée",
+     "blocs": [
+      "supra"
+     ],
+     "note": "Moins de parésie phrénique qu'en interscalénique, mais elle n'est pas exclue. NYSORA cite aussi l'association supra-scapulaire + axillaire, non détaillée ici."
+    },
+    {
+     "role": "Clavicule",
+     "blocs": [
+      "isb",
+      "pcs"
+     ],
+     "note": "Le plexus cervical superficiel couvre la peau en cape de l'épaule et de la clavicule."
+    }
+   ]
+  },
+  {
+   "id": "bras",
+   "nom": "Bras, coude",
+   "kw": "bras coude humerus diaphyse palette olecrane fistule arteriovenuse",
+   "options": [
+    {
+     "role": "1er choix",
+     "blocs": [
+      "supra"
+     ],
+     "note": "La SFAR recommande probablement le bloc des branches du plexus comme seule technique au membre supérieur (R3.2, GRADE 2+)."
+    },
+    {
+     "role": "Alternative",
+     "blocs": [
+      "infra"
+     ],
+     "note": "Évite le risque phrénique. Abord plus profond."
+    },
+    {
+     "role": "Alternative",
+     "blocs": [
+      "axil"
+     ],
+     "note": "Pas de risque pleural. Convient au coude si le musculo-cutané est bloqué à part."
+    }
+   ]
+  },
+  {
+   "id": "main",
+   "nom": "Avant-bras, poignet, main",
+   "kw": "avant-bras avant bras poignet main doigt canal carpien radius ulna cubitus dupuytren pouce metacarpe",
+   "options": [
+    {
+     "role": "1er choix",
+     "blocs": [
+      "axil"
+     ],
+     "note": "Sûr et superficiel. La SFAR recommande probablement le bloc seul au membre supérieur (R3.2, GRADE 2+)."
+    },
+    {
+     "role": "Alternative",
+     "blocs": [
+      "infra"
+     ],
+     "note": "Une seule injection, utile si le bras est peu mobilisable."
+    },
+    {
+     "role": "Complément ou geste limité",
+     "blocs": [
+      "distal"
+     ],
+     "note": "Rattrapage d'un territoire manquant, ou chirurgie très distale."
+    }
+   ]
+  },
+  {
+   "id": "cou",
+   "nom": "Cou : carotide, thyroïde",
+   "kw": "cou carotide endarteriectomie thyroide thyroidectomie cervical",
+   "bi": true,
+   "options": [
+    {
+     "role": "Carotide",
+     "blocs": [
+      "pcs"
+     ],
+     "note": "SFAR R4.1 (GRADE 2+) : en alternative ou en association à l'AG."
+    },
+    {
+     "role": "Thyroïde",
+     "blocs": [
+      "pcs"
+     ],
+     "bilat": true,
+     "note": "SFAR R4.2 (GRADE 2+) : bloc superficiel bilatéral associé à l'AG. Bénéfice analgésique limité."
+    }
+   ]
+  },
+  {
+   "id": "thorax",
+   "nom": "Sein, paroi thoracique",
+   "kw": "sein mastectomie tumorectomie thorax thoracotomie cotes fracture de cote paroi thoracique curage axillaire pacemaker",
+   "bi": true,
+   "options": [
+    {
+     "role": "Sein",
+     "blocs": [
+      "pecs"
+     ],
+     "note": "Analgésie après mastectomie ou tumorectomie."
+    },
+    {
+     "role": "Alternative",
+     "blocs": [
+      "esp"
+     ],
+     "note": "Indications encore mal définies selon NYSORA."
+    },
+    {
+     "role": "Paroi latérale, côtes",
+     "blocs": [
+      "serr"
+     ],
+     "note": "Thoracotomie, fractures de côtes, chirurgie de la paroi latérale."
+    }
+   ]
+  },
+  {
+   "id": "abdo",
+   "nom": "Paroi abdominale",
+   "kw": "abdomen paroi laparotomie laparoscopie hernie inguinale ombilicale appendicectomie colectomie cesarienne hysterectomie cholecystectomie",
+   "bi": true,
+   "options": [
+    {
+     "role": "Incision médiane, ombilic",
+     "blocs": [
+      "rsb"
+     ],
+     "note": "Bloc de la paroi antérieure. Pas d'analgésie viscérale."
+    },
+    {
+     "role": "Incision latérale, colon, césarienne",
+     "blocs": [
+      "tap"
+     ],
+     "note": "Analgésie somatique de la paroi uniquement."
+    },
+    {
+     "role": "Hernie inguinale",
+     "blocs": [
+      "ii"
+     ],
+     "note": "Territoire ilio-inguinal et ilio-hypogastrique."
+    },
+    {
+     "role": "Analgésie étendue",
+     "blocs": [
+      "ql"
+     ],
+     "note": "Couvre T4 à L1 selon NYSORA, avec une composante viscérale. Geste plus profond."
+    }
+   ]
+  },
+  {
+   "id": "hanche",
+   "nom": "Hanche, col du fémur",
+   "kw": "hanche col du femur pth prothese hanche fracture trochanter cotyle",
+   "options": [
+    {
+     "role": "Préférence PROSPECT",
+     "blocs": [
+      "peng"
+     ],
+     "note": "PENG préopératoire. La SFAR 2016 ne recommande pas de bloc systématique en chirurgie programmée (R3.1, GRADE 2-), mais PROSPECT, plus récent, privilégie PENG ou fascia iliaca supra-inguinal."
+    },
+    {
+     "role": "Préférence PROSPECT",
+     "blocs": [
+      "fi"
+     ],
+     "note": "Fascia iliaca supra-inguinal. Utile aussi avant la mobilisation pour rachianesthésie sur fracture."
+    },
+    {
+     "role": "Alternative",
+     "blocs": [
+      "fem"
+     ],
+     "note": "Bloc moteur du quadriceps : attention à la mobilisation."
+    }
+   ]
+  },
+  {
+   "id": "cuisse",
+   "nom": "Cuisse, fémur",
+   "kw": "cuisse femur diaphyse quadriceps rotule",
+   "options": [
+    {
+     "role": "1er choix",
+     "blocs": [
+      "fem"
+     ],
+     "note": "Face antérieure de la cuisse."
+    },
+    {
+     "role": "Alternative",
+     "blocs": [
+      "fi"
+     ],
+     "note": "Couvre aussi le nerf cutané latéral de la cuisse."
+    },
+    {
+     "role": "Face postérieure",
+     "blocs": [
+      "sgs"
+     ],
+     "note": "À associer pour la face postérieure."
+    }
+   ]
+  },
+  {
+   "id": "genou",
+   "nom": "Genou",
+   "kw": "genou ptg prothese totale arthroscopie lca menisque ligament croise rotule",
+   "options": [
+    {
+     "role": "Prothèse totale",
+     "blocs": [
+      "acc",
+      "ipack"
+     ],
+     "note": "Épargne motrice. Analgésique uniquement, à associer à une AG ou une rachianesthésie. La SFAR ne valide pas l'ALR seule pour la PTG."
+    },
+    {
+     "role": "Arthroscopie sous ALR seule",
+     "blocs": [
+      "fem",
+      "sgs"
+     ],
+     "note": "La SFAR 2016 retient le bloc fémoral associé au bloc sciatique. Temps de réalisation à discuter si le geste est court."
+    }
+   ]
+  },
+  {
+   "id": "jambe",
+   "nom": "Jambe, cheville",
+   "kw": "jambe tibia pilon cheville malleole achille fibula perone arriere-pied",
+   "options": [
+    {
+     "role": "1er choix",
+     "blocs": [
+      "pop",
+      "sap"
+     ],
+     "note": "Le poplité isolé pourrait être moins analgésique que son association au fémoral ou au saphène (SFAR 2016)."
+    }
+   ]
+  },
+  {
+   "id": "pied",
+   "nom": "Pied, avant-pied",
+   "kw": "pied avant-pied hallux valgus orteil metatarse amputation orteil",
+   "options": [
+    {
+     "role": "Avant-pied",
+     "blocs": [
+      "ankle"
+     ],
+     "note": "Avec l'échographie, taux de succès proche de 100 % (SFAR 2016)."
+    },
+    {
+     "role": "Arrière-pied ou geste étendu",
+     "blocs": [
+      "pop",
+      "sap"
+     ],
+     "note": "Pour la chirurgie plus proximale du pied."
+    }
+   ]
+  }
+ ],
+ "blocs": [
+  {
+   "id": "isb",
+   "nom": "Bloc interscalénique",
+   "kind": "chir",
+   "plexus": true,
+   "vol": [
+    7,
+    15
+   ],
+   "volNote": "≈ 5 mL réduit la parésie phrénique, au prix d'une analgésie possiblement plus courte et d'un succès moindre.",
+   "src": [
+    "isb"
+   ],
+   "o": [
+    "Médial",
+    "Latéral"
+   ],
+   "aka": "interscalenique isb interscalene plexus brachial racines",
+   "chir": [
+    "Coiffe des rotateurs, prothèse d'épaule",
+    "Luxation, acromioplastie",
+    "Fracture de l'humérus proximal",
+    "Clavicule, avec un plexus cervical superficiel"
+   ],
+   "geste": "Dorsal ou demi-assis, tête tournée. Sonde linéaire transversale, 3-4 cm au-dessus de la clavicule. Dans le plan, de latéral vers médial, jusqu'à l'espace entre les scalènes.",
+   "astuces": [
+    "Plexus mal vu : partir du creux sus-claviculaire et remonter la sonde.",
+    "Demander au patient d'attraper son genou : l'épaule descend et libère de la place.",
+    "Après 5-7 mL, descendre la sonde pour vérifier la diffusion dans la gaine."
+   ],
+   "pieges": [
+    "Parésie phrénique quasi constante à fort volume : discuter une alternative si la réserve respiratoire est limitée.",
+    "Doppler avant de piquer : artère vertébrale et branches thyro-cervicales.",
+    "Résistance à l'injection au-delà de 15 psi : contact probable avec une racine, s'arrêter."
+   ],
+   "terr": {
+    "txt": "Épaule et moignon de l'épaule, partie proximale du bras (C5-C7).",
+    "f": [
+     [
+      85,
+      175
+     ],
+     [
+      135,
+      162
+     ],
+     [
+      150,
+      178
+     ],
+     [
+      125,
+      205
+     ],
+     [
+      118,
+      262
+     ],
+     [
+      82,
+      262
+     ],
+     [
+      75,
+      222
+     ]
+    ],
+    "b": [
+     [
+      95,
+      172
+     ],
+     [
+      150,
+      145
+     ],
+     [
+      165,
+      162
+     ],
+     [
+      148,
+      178
+     ],
+     [
+      135,
+      262
+     ],
+     [
+      95,
+      262
+     ],
+     [
+      88,
+      215
+     ]
+    ]
+   },
+   "img": {
+    "f": "isb.jpg",
+    "w": 248,
+    "h": 210,
+    "cr": "Nakazawa et al., Korean J Anesthesiol 2026",
+    "pmc": "PMC13439140",
+    "lic": "CC BY-NC 4.0"
+   },
+   "coupe": [
+    [
+     "bd",
+     "fat",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     [
+      [
+       0,
+       17
+      ],
+      [
+       50,
+       20
+      ],
+      [
+       100,
+       17
+      ]
+     ]
+    ],
+    [
+     "r",
+     "mus",
+     [
+      [
+       3,
+       20
+      ],
+      [
+       25,
+       17
+      ],
+      [
+       48,
+       24
+      ],
+      [
+       42,
+       36
+      ],
+      [
+       20,
+       40
+      ],
+      [
+       3,
+       36
+      ]
+     ]
+    ],
+    [
+     "r",
+     "mus",
+     [
+      [
+       16,
+       42
+      ],
+      [
+       28,
+       40
+      ],
+      [
+       33,
+       48
+      ],
+      [
+       30,
+       58
+      ],
+      [
+       22,
+       60
+      ],
+      [
+       14,
+       52
+      ]
+     ]
+    ],
+    [
+     "r",
+     "mus",
+     [
+      [
+       46,
+       30
+      ],
+      [
+       70,
+       26
+      ],
+      [
+       90,
+       34
+      ],
+      [
+       92,
+       62
+      ],
+      [
+       85,
+       86
+      ],
+      [
+       62,
+       88
+      ],
+      [
+       55,
+       72
+      ],
+      [
+       60,
+       50
+      ],
+      [
+       52,
+       38
+      ]
+     ]
+    ],
+    [
+     "r",
+     "os",
+     [
+      [
+       24,
+       60
+      ],
+      [
+       30,
+       62
+      ],
+      [
+       33,
+       70
+      ],
+      [
+       38,
+       74
+      ],
+      [
+       45,
+       72
+      ],
+      [
+       48,
+       62
+      ],
+      [
+       52,
+       60
+      ],
+      [
+       55,
+       70
+      ],
+      [
+       52,
+       84
+      ],
+      [
+       40,
+       88
+      ],
+      [
+       27,
+       82
+      ]
+     ]
+    ],
+    [
+     "e",
+     "ner",
+     38,
+     41,
+     7,
+     4.5
+    ],
+    [
+     "e",
+     "ner",
+     39,
+     59,
+     8,
+     5.5
+    ],
+    [
+     "e",
+     "la",
+     62,
+     46,
+     12,
+     7
+    ],
+    [
+     "e",
+     "la",
+     70,
+     68,
+     12,
+     7
+    ],
+    [
+     "l",
+     "ndl",
+     [
+      [
+       99,
+       22
+      ],
+      [
+       55,
+       55
+      ]
+     ]
+    ],
+    [
+     "t",
+     24,
+     30,
+     "SCM"
+    ],
+    [
+     "t",
+     23,
+     52,
+     "Sc. ant."
+    ],
+    [
+     "t",
+     76,
+     38,
+     "Sc. moyen"
+    ],
+    [
+     "t",
+     38,
+     42,
+     "C5"
+    ],
+    [
+     "t",
+     39,
+     60,
+     "C6"
+    ],
+    [
+     "t",
+     40,
+     81,
+     "Apoph. transverse"
+    ],
+    [
+     "t",
+     28,
+     76,
+     "Tub. ant."
+    ],
+    [
+     "t",
+     60,
+     84,
+     "Tub. post."
+    ],
+    [
+     "t",
+     62,
+     47,
+     "AL"
+    ],
+    [
+     "t",
+     84,
+     18,
+     "Aiguille"
+    ]
+   ]
+  },
+  {
+   "id": "supra",
+   "nom": "Bloc supraclaviculaire",
+   "kind": "chir",
+   "plexus": true,
+   "vol": [
+    20,
+    25
+   ],
+   "volNote": "Volumes plus faibles suggérés chez le sujet âgé.",
+   "src": [
+    "supra"
+   ],
+   "o": [
+    "Latéral",
+    "Médial"
+   ],
+   "aka": "supraclaviculaire sus claviculaire plexus brachial troncs corner pocket",
+   "chir": [
+    "Bras, coude, avant-bras, main",
+    "Épaule si la réserve respiratoire est limitée"
+   ],
+   "geste": "Dorsal ou demi-assis, tête tournée. Sonde linéaire juste au-dessus de la clavicule, inclinée vers le bas. Dans le plan, de latéral vers médial, dans la gaine du plexus.",
+   "astuces": [
+    "Rotation horaire de la sonde pour aligner artère, plexus et première côte.",
+    "Tests de 1-2 mL pour vérifier le plan avant de compléter.",
+    "Déposer une partie de l'AL au coin artère-côte pour couvrir C8-T1."
+   ],
+   "pieges": [
+    "Pneumothorax rare et retardé : pointe toujours visible, ne pas avancer sans la voir.",
+    "Doppler : artères scapulaire dorsale et cervicale transverse sur le trajet.",
+    "Parésie phrénique moins fréquente qu'en interscalénique, mais possible."
+   ],
+   "terr": {
+    "txt": "Tout le membre supérieur sauf le moignon de l'épaule.",
+    "f": [
+     [
+      85,
+      178
+     ],
+     [
+      130,
+      170
+     ],
+     [
+      128,
+      220
+     ],
+     [
+      122,
+      265
+     ],
+     [
+      100,
+      330
+     ],
+     [
+      75,
+      425
+     ],
+     [
+      68,
+      445
+     ],
+     [
+      72,
+      505
+     ],
+     [
+      40,
+      510
+     ],
+     [
+      10,
+      465
+     ],
+     [
+      35,
+      425
+     ],
+     [
+      45,
+      420
+     ],
+     [
+      60,
+      320
+     ],
+     [
+      78,
+      262
+     ]
+    ],
+    "b": [
+     [
+      92,
+      180
+     ],
+     [
+      135,
+      172
+     ],
+     [
+      135,
+      262
+     ],
+     [
+      108,
+      335
+     ],
+     [
+      72,
+      420
+     ],
+     [
+      68,
+      455
+     ],
+     [
+      50,
+      495
+     ],
+     [
+      15,
+      445
+     ],
+     [
+      30,
+      420
+     ],
+     [
+      48,
+      410
+     ],
+     [
+      66,
+      320
+     ],
+     [
+      92,
+      262
+     ]
+    ]
+   },
+   "img": {
+    "f": "supra.jpg",
+    "w": 357,
+    "h": 233,
+    "cr": "Biosci Rep 2020",
+    "pmc": "PMC7284325",
+    "lic": "CC BY 4.0"
+   },
+   "coupe": [
+    [
+     "bd",
+     "fat",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     [
+      [
+       0,
+       18
+      ],
+      [
+       100,
+       20
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "mus",
+     [
+      [
+       0,
+       20
+      ],
+      [
+       100,
+       22
+      ]
+     ],
+     [
+      [
+       0,
+       32
+      ],
+      [
+       50,
+       34
+      ],
+      [
+       100,
+       30
+      ]
+     ]
+    ],
+    [
+     "r",
+     "ner",
+     [
+      [
+       31,
+       33
+      ],
+      [
+       42,
+       29
+      ],
+      [
+       48,
+       38
+      ],
+      [
+       47,
+       56
+      ],
+      [
+       40,
+       62
+      ],
+      [
+       32,
+       54
+      ]
+     ]
+    ],
+    [
+     "e",
+     "art",
+     58,
+     54,
+     8.5,
+     11
+    ],
+    [
+     "bd",
+     "ombre",
+     [
+      [
+       22,
+       66
+      ],
+      [
+       46,
+       70
+      ],
+      [
+       68,
+       76
+      ]
+     ],
+     [
+      [
+       22,
+       100
+      ],
+      [
+       68,
+       100
+      ]
+     ]
+    ],
+    [
+     "l",
+     "os",
+     [
+      [
+       22,
+       63
+      ],
+      [
+       46,
+       67
+      ],
+      [
+       68,
+       73
+      ]
+     ]
+    ],
+    [
+     "l",
+     "ple",
+     [
+      [
+       74,
+       78
+      ],
+      [
+       86,
+       80
+      ],
+      [
+       100,
+       86
+      ]
+     ]
+    ],
+    [
+     "l",
+     "ndl",
+     [
+      [
+       10,
+       20
+      ],
+      [
+       28,
+       34
+      ],
+      [
+       44,
+       50
+      ]
+     ]
+    ],
+    [
+     "e",
+     "la",
+     46,
+     64,
+     6,
+     4
+    ],
+    [
+     "t",
+     39,
+     42,
+     "Plexus"
+    ],
+    [
+     "t",
+     58,
+     55,
+     "A. sous-clav."
+    ],
+    [
+     "t",
+     44,
+     80,
+     "1re côte"
+    ],
+    [
+     "t",
+     87,
+     92,
+     "Plèvre"
+    ],
+    [
+     "t",
+     16,
+     30,
+     "Aiguille"
+    ]
+   ]
+  },
+  {
+   "id": "infra",
+   "nom": "Bloc infraclaviculaire",
+   "kind": "chir",
+   "plexus": true,
+   "vol": [
+    20,
+    30
+   ],
+   "volNote": "Viser une diffusion en U autour de l'artère. Injection possible en 2-3 fractions.",
+   "src": [
+    "infra"
+   ],
+   "o": [
+    "Caudal",
+    "Crânial"
+   ],
+   "aka": "infraclaviculaire sous claviculaire plexus brachial faisceaux coracoide",
+   "chir": [
+    "Coude, avant-bras, poignet, main",
+    "Cathéter du membre supérieur"
+   ],
+   "geste": "Dorsal, bras à 90°, coude fléchi. Sonde linéaire parasagittale sous la clavicule, en dedans de la coracoïde. Dans le plan depuis le haut, vers la face postérieure de l'artère.",
+   "astuces": [
+    "Viser une diffusion en U autour de l'artère, pour atteindre les trois faisceaux.",
+    "Fractionner en 2-3 dépôts si des septa limitent la diffusion.",
+    "L'identification de chaque faisceau n'est pas indispensable."
+   ],
+   "pieges": [
+    "Rester latéral à la plèvre.",
+    "Aspirer tous les 5 mL : artère et veine sont profondes et proches.",
+    "Le renforcement postérieur de l'artère imite le faisceau postérieur."
+   ],
+   "terr": {
+    "txt": "Bras distal, coude, avant-bras et main.",
+    "f": [
+     [
+      85,
+      262
+     ],
+     [
+      122,
+      265
+     ],
+     [
+      100,
+      330
+     ],
+     [
+      75,
+      425
+     ],
+     [
+      68,
+      445
+     ],
+     [
+      72,
+      505
+     ],
+     [
+      40,
+      510
+     ],
+     [
+      10,
+      465
+     ],
+     [
+      35,
+      425
+     ],
+     [
+      45,
+      420
+     ],
+     [
+      60,
+      320
+     ]
+    ],
+    "b": [
+     [
+      92,
+      262
+     ],
+     [
+      135,
+      262
+     ],
+     [
+      108,
+      335
+     ],
+     [
+      72,
+      420
+     ],
+     [
+      68,
+      455
+     ],
+     [
+      50,
+      495
+     ],
+     [
+      15,
+      445
+     ],
+     [
+      30,
+      420
+     ],
+     [
+      48,
+      410
+     ],
+     [
+      66,
+      320
+     ]
+    ]
+   },
+   "img": {
+    "f": "infra.jpg",
+    "w": 628,
+    "h": 1291,
+    "cr": "Petrov et al., J Clin Med 2026",
+    "pmc": "PMC13565863",
+    "lic": "CC BY 4.0",
+    "note": "Repérage sans aiguille."
+   },
+   "coupe": [
+    [
+     "bd",
+     "fat",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     [
+      [
+       0,
+       7
+      ],
+      [
+       100,
+       7
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "mus",
+     [
+      [
+       0,
+       8
+      ],
+      [
+       100,
+       8
+      ]
+     ],
+     [
+      [
+       0,
+       25
+      ],
+      [
+       100,
+       26
+      ]
+     ]
+    ],
+    [
+     "l",
+     "fas",
+     [
+      [
+       0,
+       27
+      ],
+      [
+       100,
+       28
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "mus",
+     [
+      [
+       0,
+       29
+      ],
+      [
+       100,
+       30
+      ]
+     ],
+     [
+      [
+       0,
+       42
+      ],
+      [
+       100,
+       43
+      ]
+     ]
+    ],
+    [
+     "l",
+     "fas",
+     [
+      [
+       0,
+       43
+      ],
+      [
+       100,
+       44
+      ]
+     ]
+    ],
+    [
+     "r",
+     "vei",
+     [
+      [
+       34,
+       50
+      ],
+      [
+       45,
+       46
+      ],
+      [
+       58,
+       47
+      ],
+      [
+       62,
+       55
+      ],
+      [
+       58,
+       63
+      ],
+      [
+       46,
+       65
+      ],
+      [
+       36,
+       60
+      ]
+     ]
+    ],
+    [
+     "e",
+     "art",
+     75,
+     50,
+     9,
+     5
+    ],
+    [
+     "e",
+     "ner",
+     64,
+     44,
+     4.5,
+     2.6
+    ],
+    [
+     "e",
+     "ner",
+     77,
+     59,
+     5,
+     2.6
+    ],
+    [
+     "e",
+     "ner",
+     93,
+     48,
+     4,
+     2.8
+    ],
+    [
+     "t",
+     50,
+     16,
+     "Grand pectoral"
+    ],
+    [
+     "t",
+     50,
+     36,
+     "Petit pectoral"
+    ],
+    [
+     "t",
+     48,
+     56,
+     "V. axillaire"
+    ],
+    [
+     "t",
+     75,
+     51,
+     "A. ax."
+    ],
+    [
+     "t",
+     62,
+     41,
+     "Médial"
+    ],
+    [
+     "t",
+     77,
+     64,
+     "Post."
+    ],
+    [
+     "t",
+     90,
+     41,
+     "Lat."
+    ]
+   ]
+  },
+  {
+   "id": "axil",
+   "nom": "Bloc axillaire",
+   "kind": "chir",
+   "plexus": true,
+   "vol": [
+    15,
+    20
+   ],
+   "volNote": "≈ 5-7 mL derrière l'artère, 7-10 mL autour du médian et de l'ulnaire, 5-7 mL pour le musculo-cutané.",
+   "src": [
+    "axil",
+    "ue"
+   ],
+   "o": null,
+   "aka": "axillaire plexus brachial branches musculo cutane",
+   "chir": [
+    "Avant-bras, poignet, main",
+    "Canal carpien, Dupuytren",
+    "Fistule artério-veineuse distale",
+    "Coude, si le musculo-cutané est bloqué"
+   ],
+   "geste": "Dorsal, bras à 90°. Sonde linéaire en petit axe, face médiale du bras, sous le grand pectoral. Dans le plan depuis l'avant : d'abord derrière l'artère, puis médian et ulnaire, puis musculo-cutané.",
+   "astuces": [
+    "Commencer derrière l'artère : l'AL y refoule les nerfs et l'image reste nette.",
+    "Chercher le musculo-cutané entre biceps et coraco-brachial, souvent à distance.",
+    "Relâcher la sonde pour révéler les veines avant de piquer."
+   ],
+   "pieges": [
+    "Le renforcement postérieur derrière l'artère imite le nerf radial.",
+    "Trop de pression sur la sonde collabe les veines : ponction et injection vasculaire.",
+    "Oublier le musculo-cutané : avant-bras latéral mal couvert."
+   ],
+   "terr": {
+    "txt": "Avant-bras et main. Le musculo-cutané se bloque à part.",
+    "f": [
+     [
+      82,
+      290
+     ],
+     [
+      112,
+      295
+     ],
+     [
+      100,
+      330
+     ],
+     [
+      75,
+      425
+     ],
+     [
+      68,
+      445
+     ],
+     [
+      72,
+      505
+     ],
+     [
+      40,
+      510
+     ],
+     [
+      10,
+      465
+     ],
+     [
+      35,
+      425
+     ],
+     [
+      45,
+      420
+     ],
+     [
+      60,
+      320
+     ]
+    ],
+    "b": [
+     [
+      92,
+      290
+     ],
+     [
+      122,
+      295
+     ],
+     [
+      108,
+      335
+     ],
+     [
+      72,
+      420
+     ],
+     [
+      68,
+      455
+     ],
+     [
+      50,
+      495
+     ],
+     [
+      15,
+      445
+     ],
+     [
+      30,
+      420
+     ],
+     [
+      48,
+      410
+     ],
+     [
+      66,
+      320
+     ]
+    ]
+   },
+   "img": {
+    "f": "axil.jpg",
+    "w": 750,
+    "h": 468,
+    "cr": "Lu et al., Cureus 2025",
+    "pmc": "PMC12465096",
+    "lic": "CC BY 4.0"
+   },
+   "coupe": [
+    [
+     "bd",
+     "fat",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     [
+      [
+       0,
+       20
+      ],
+      [
+       100,
+       20
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "mus",
+     [
+      [
+       0,
+       21
+      ],
+      [
+       100,
+       21
+      ]
+     ],
+     [
+      [
+       0,
+       70
+      ],
+      [
+       40,
+       74
+      ],
+      [
+       100,
+       68
+      ]
+     ]
+    ],
+    [
+     "e",
+     "art",
+     55.5,
+     42,
+     6.5,
+     6
+    ],
+    [
+     "r",
+     "vei",
+     [
+      [
+       66,
+       40
+      ],
+      [
+       76,
+       36
+      ],
+      [
+       85,
+       31
+      ],
+      [
+       86,
+       34
+      ],
+      [
+       77,
+       40
+      ],
+      [
+       67,
+       44
+      ]
+     ]
+    ],
+    [
+     "r",
+     "ner",
+     [
+      [
+       52,
+       31
+      ],
+      [
+       64,
+       27
+      ],
+      [
+       80,
+       29
+      ],
+      [
+       90,
+       27
+      ],
+      [
+       92,
+       33
+      ],
+      [
+       80,
+       36
+      ],
+      [
+       66,
+       36
+      ],
+      [
+       56,
+       37
+      ]
+     ]
+    ],
+    [
+     "r",
+     "ner",
+     [
+      [
+       70,
+       41
+      ],
+      [
+       80,
+       39
+      ],
+      [
+       90,
+       42
+      ],
+      [
+       88,
+       50
+      ],
+      [
+       76,
+       52
+      ],
+      [
+       70,
+       47
+      ]
+     ]
+    ],
+    [
+     "r",
+     "ner",
+     [
+      [
+       48,
+       50
+      ],
+      [
+       58,
+       48
+      ],
+      [
+       62,
+       53
+      ],
+      [
+       56,
+       58
+      ],
+      [
+       47,
+       60
+      ]
+     ]
+    ],
+    [
+     "r",
+     "ner",
+     [
+      [
+       26,
+       60
+      ],
+      [
+       31,
+       52
+      ],
+      [
+       34,
+       54
+      ],
+      [
+       31,
+       63
+      ],
+      [
+       25,
+       66
+      ]
+     ]
+    ],
+    [
+     "t",
+     56,
+     43,
+     "A. axillaire"
+    ],
+    [
+     "t",
+     78,
+     25,
+     "Plexus (branches)"
+    ],
+    [
+     "t",
+     80,
+     47,
+     "Nerf"
+    ],
+    [
+     "t",
+     52,
+     55,
+     "Nerf"
+    ],
+    [
+     "t",
+     22,
+     50,
+     "Nerf isolé"
+    ],
+    [
+     "t",
+     79,
+     43,
+     "V. collabée",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": "distal",
+   "nom": "Blocs tronculaires au bras (médian, radial, ulnaire)",
+   "kind": "chir",
+   "plexus": true,
+   "vol": [
+    5,
+    5
+   ],
+   "volNote": "≈ 5 mL par nerf. Multiplier par le nombre de nerfs.",
+   "src": [
+    "ue"
+   ],
+   "o": null,
+   "aka": "median radial ulnaire cubital tronculaire poignet rattrapage",
+   "chir": [
+    "Canal carpien et chirurgie limitée de la main",
+    "Rattrapage d'un territoire manquant après un bloc plexique"
+   ],
+   "geste": "Sonde linéaire transversale à hauteur du nerf. Médian : au-dessus du pli du coude, médial à l'artère brachiale. Radial : face latérale du bras, sur l'humérus. Ulnaire : au-dessus de la gouttière.",
+   "astuces": [
+    "Le nerf se suit facilement sur l'axe du bras : balayer de haut en bas.",
+    "Environ 5 mL par nerf suffisent."
+   ],
+   "pieges": [
+    "Ne pas injecter dans la gouttière ulnaire.",
+    "Multiplier le volume par le nombre de nerfs pour le calcul de dose."
+   ],
+   "terr": {
+    "txt": "Territoire du nerf bloqué, à la main et à l'avant-bras distal.",
+    "f": [
+     [
+      45,
+      420
+     ],
+     [
+      75,
+      425
+     ],
+     [
+      68,
+      445
+     ],
+     [
+      72,
+      505
+     ],
+     [
+      40,
+      510
+     ],
+     [
+      10,
+      465
+     ],
+     [
+      35,
+      425
+     ]
+    ],
+    "b": [
+     [
+      30,
+      420
+     ],
+     [
+      72,
+      420
+     ],
+     [
+      68,
+      455
+     ],
+     [
+      50,
+      495
+     ],
+     [
+      15,
+      445
+     ]
+    ]
+   }
+  },
+  {
+   "id": "pcs",
+   "nom": "Plexus cervical superficiel",
+   "kind": "analg",
+   "bi": true,
+   "vol": [
+    5,
+    15
+   ],
+   "volNote": "NYSORA : 5-10 mL suffisent le plus souvent, jusqu'à 5-15 mL pour envelopper le plexus.",
+   "src": [
+    "pcs",
+    "sfar"
+   ],
+   "o": [
+    "Postérieur",
+    "Antérieur"
+   ],
+   "aka": "plexus cervical superficiel carotide thyroide cou",
+   "chir": [
+    "Endartériectomie carotidienne (R4.1 SFAR)",
+    "Thyroïdectomie, en bilatéral avec AG (R4.2 SFAR)",
+    "Clavicule, avec un interscalénique"
+   ],
+   "geste": "Dorsal ou demi-assis, tête tournée. Sonde linéaire transversale au milieu du bord postérieur du SCM. Dans le plan, sous le SCM et au-dessus du fascia prévertébral.",
+   "astuces": [
+    "Repère : croisement du bord postérieur du SCM et de la jugulaire externe.",
+    "Plexus non vu : déposer l'AL dans le plan sous le SCM."
+   ],
+   "pieges": [
+    "Rester au-dessus du fascia prévertébral : sinon bloc profond et phrénique.",
+    "En bilatéral, doubler la dose dans le calcul."
+   ],
+   "terr": {
+    "txt": "Peau du cou, région claviculaire et moignon de l'épaule (C2-C4).",
+    "f": [
+     [
+      160,
+      112
+     ],
+     [
+      202,
+      112
+     ],
+     [
+      205,
+      160
+     ],
+     [
+      150,
+      176
+     ],
+     [
+      102,
+      172
+     ],
+     [
+      96,
+      162
+     ],
+     [
+      140,
+      146
+     ],
+     [
+      160,
+      130
+     ]
+    ],
+    "b": [
+     [
+      175,
+      100
+     ],
+     [
+      205,
+      100
+     ],
+     [
+      205,
+      145
+     ],
+     [
+      150,
+      168
+     ],
+     [
+      100,
+      168
+     ],
+     [
+      140,
+      140
+     ],
+     [
+      170,
+      125
+     ]
+    ]
+   },
+   "img": {
+    "f": "pcs.jpg",
+    "w": 345,
+    "h": 261,
+    "cr": "Thangaraj et al., Cureus 2026",
+    "pmc": "PMC13294705",
+    "lic": "CC BY 4.0"
+   },
+   "coupe": [
+    [
+     "bd",
+     "fat",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     [
+      [
+       0,
+       14
+      ],
+      [
+       100,
+       14
+      ]
+     ]
+    ],
+    [
+     "r",
+     "mus",
+     [
+      [
+       10,
+       30
+      ],
+      [
+       30,
+       18
+      ],
+      [
+       58,
+       16
+      ],
+      [
+       84,
+       28
+      ],
+      [
+       78,
+       44
+      ],
+      [
+       54,
+       50
+      ],
+      [
+       24,
+       48
+      ]
+     ]
+    ],
+    [
+     "l",
+     "fas",
+     [
+      [
+       0,
+       48
+      ],
+      [
+       30,
+       53
+      ],
+      [
+       60,
+       54
+      ],
+      [
+       100,
+       44
+      ]
+     ]
+    ],
+    [
+     "r",
+     "la",
+     [
+      [
+       22,
+       62
+      ],
+      [
+       40,
+       52
+      ],
+      [
+       62,
+       51
+      ],
+      [
+       80,
+       48
+      ],
+      [
+       78,
+       64
+      ],
+      [
+       56,
+       70
+      ],
+      [
+       30,
+       72
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "mus",
+     [
+      [
+       0,
+       76
+      ],
+      [
+       60,
+       74
+      ],
+      [
+       100,
+       70
+      ]
+     ],
+     [
+      [
+       0,
+       100
+      ],
+      [
+       100,
+       100
+      ]
+     ]
+    ],
+    [
+     "e",
+     "vei",
+     73,
+     80,
+     8,
+     8
+    ],
+    [
+     "l",
+     "ndl",
+     [
+      [
+       99,
+       22
+      ],
+      [
+       75,
+       50
+      ],
+      [
+       62,
+       56
+      ]
+     ]
+    ],
+    [
+     "t",
+     47,
+     33,
+     "SCM"
+    ],
+    [
+     "t",
+     52,
+     62,
+     "AL"
+    ],
+    [
+     "t",
+     73,
+     81,
+     "V. jug. ext."
+    ],
+    [
+     "t",
+     20,
+     90,
+     "Muscles prévertébraux"
+    ],
+    [
+     "t",
+     90,
+     18,
+     "Aiguille"
+    ]
+   ]
+  },
+  {
+   "id": "pecs",
+   "nom": "PECS I + II",
+   "kind": "analg",
+   "bi": true,
+   "vol": [
+    20,
+    30
+   ],
+   "volNote": "≈ 0,2 mL/kg par injection, sans étude de dose. En pratique ≈ 10 mL (PECS I) + 15-20 mL (PECS II).",
+   "src": [
+    "pecs"
+   ],
+   "o": null,
+   "aka": "pecs pectoraux pectoral sein mastectomie",
+   "chir": [
+    "Mastectomie, tumorectomie",
+    "Curage axillaire",
+    "Prothèse mammaire, boîtier de stimulateur"
+   ],
+   "geste": "Dorsal, bras le long du corps ou à 90°. Sonde sous la clavicule puis vers les côtes 3-4. PECS I entre les pectoraux, PECS II sous le petit pectoral, sur le dentelé.",
+   "astuces": [
+    "Doppler : la branche pectorale de l'artère thoraco-acromiale marque le plan du PECS I.",
+    "Hydrodissection : le plan doit s'ouvrir en lame.",
+    "Compter environ 0,2 mL/kg par injection, sans étude de dose."
+   ],
+   "pieges": [
+    "Pointe toujours au-dessus de la plèvre.",
+    "Analgésie insuffisante de la partie médiale du sein : nerfs intercostaux antérieurs non couverts."
+   ],
+   "terr": {
+    "txt": "Paroi thoracique antéro-latérale, sein, début de l'aisselle.",
+    "f": [
+     [
+      125,
+      180
+     ],
+     [
+      205,
+      176
+     ],
+     [
+      205,
+      290
+     ],
+     [
+      145,
+      290
+     ],
+     [
+      125,
+      250
+     ]
+    ]
+   },
+   "img": {
+    "f": "pecs.jpg",
+    "w": 1000,
+    "h": 824,
+    "cr": "Gunduz et al., J Multidiscip Healthc 2026",
+    "pmc": "PMC13725041",
+    "lic": "CC BY-NC 4.0"
+   },
+   "coupe": [
+    [
+     "bd",
+     "fat",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     [
+      [
+       0,
+       12
+      ],
+      [
+       100,
+       12
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "mus",
+     [
+      [
+       0,
+       13
+      ],
+      [
+       100,
+       13
+      ]
+     ],
+     [
+      [
+       0,
+       50
+      ],
+      [
+       60,
+       56
+      ],
+      [
+       100,
+       40
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "mus",
+     [
+      [
+       0,
+       52
+      ],
+      [
+       60,
+       58
+      ],
+      [
+       100,
+       42
+      ]
+     ],
+     [
+      [
+       0,
+       68
+      ],
+      [
+       50,
+       62
+      ],
+      [
+       100,
+       50
+      ]
+     ]
+    ],
+    [
+     "r",
+     "la",
+     [
+      [
+       6,
+       70
+      ],
+      [
+       30,
+       66
+      ],
+      [
+       55,
+       61
+      ],
+      [
+       70,
+       54
+      ],
+      [
+       94,
+       50
+      ],
+      [
+       95,
+       57
+      ],
+      [
+       72,
+       62
+      ],
+      [
+       56,
+       76
+      ],
+      [
+       30,
+       82
+      ],
+      [
+       6,
+       78
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "mus",
+     [
+      [
+       0,
+       84
+      ],
+      [
+       50,
+       84
+      ]
+     ],
+     [
+      [
+       0,
+       100
+      ],
+      [
+       50,
+       100
+      ]
+     ]
+    ],
+    [
+     "r",
+     "os",
+     [
+      [
+       66,
+       62
+      ],
+      [
+       80,
+       58
+      ],
+      [
+       100,
+       56
+      ],
+      [
+       100,
+       100
+      ],
+      [
+       66,
+       100
+      ]
+     ]
+    ],
+    [
+     "l",
+     "ple",
+     [
+      [
+       52,
+       92
+      ],
+      [
+       64,
+       96
+      ]
+     ]
+    ],
+    [
+     "l",
+     "ndl",
+     [
+      [
+       22,
+       28
+      ],
+      [
+       60,
+       52
+      ]
+     ]
+    ],
+    [
+     "t",
+     24,
+     34,
+     "Grand pectoral"
+    ],
+    [
+     "t",
+     14,
+     60,
+     "Petit pect."
+    ],
+    [
+     "t",
+     40,
+     74,
+     "AL"
+    ],
+    [
+     "t",
+     16,
+     93,
+     "Dentelé"
+    ],
+    [
+     "t",
+     83,
+     80,
+     "Côte 3"
+    ],
+    [
+     "t",
+     56,
+     88,
+     "Plèvre"
+    ],
+    [
+     "t",
+     46,
+     34,
+     "Aiguille"
+    ]
+   ]
+  },
+  {
+   "id": "serr",
+   "nom": "Bloc du plan serratus",
+   "kind": "analg",
+   "bi": true,
+   "vol": [
+    20,
+    30
+   ],
+   "volNote": "≈ 0,4 mL/kg. Pas d'étude de dose.",
+   "src": [
+    "pecs"
+   ],
+   "o": null,
+   "aka": "serratus dentele anterieur cotes thoracotomie",
+   "chir": [
+    "Fractures de côtes",
+    "Thoracotomie, chirurgie de la paroi latérale"
+   ],
+   "geste": "Latéral, ou dorsal bras en avant. Sonde linéaire sur la ligne axillaire, en comptant jusqu'aux côtes 4-5. Dans le plan entre grand dorsal et dentelé, ou sous le dentelé.",
+   "astuces": [
+    "Compter les côtes depuis la clavicule pour se placer au bon niveau.",
+    "L'artère thoraco-dorsale, entre les deux muscles, confirme le plan.",
+    "Compter environ 0,4 mL/kg."
+   ],
+   "pieges": [
+    "Pneumothorax : pointe visible en permanence.",
+    "Risque élevé de pneumothorax rapporté avec des cathéters après sternotomie."
+   ],
+   "terr": {
+    "txt": "Paroi thoracique antéro-latérale.",
+    "f": [
+     [
+      120,
+      212
+     ],
+     [
+      165,
+      196
+     ],
+     [
+      175,
+      320
+     ],
+     [
+      135,
+      335
+     ],
+     [
+      125,
+      270
+     ]
+    ]
+   },
+   "img": {
+    "f": "serr.jpg",
+    "w": 343,
+    "h": 226,
+    "cr": "Yang et al., BMJ Open 2025",
+    "pmc": "PMC12458678",
+    "lic": "CC BY-NC 4.0"
+   },
+   "coupe": [
+    [
+     "bd",
+     "fat",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     [
+      [
+       0,
+       20
+      ],
+      [
+       100,
+       20
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "mus",
+     [
+      [
+       0,
+       21
+      ],
+      [
+       100,
+       21
+      ]
+     ],
+     [
+      [
+       0,
+       38
+      ],
+      [
+       100,
+       38
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "mus",
+     [
+      [
+       0,
+       40
+      ],
+      [
+       100,
+       40
+      ]
+     ],
+     [
+      [
+       0,
+       54
+      ],
+      [
+       40,
+       56
+      ],
+      [
+       100,
+       52
+      ]
+     ]
+    ],
+    [
+     "e",
+     "la",
+     52,
+     32,
+     30,
+     7
+    ],
+    [
+     "bd",
+     "mus",
+     [
+      [
+       8,
+       58
+      ],
+      [
+       48,
+       60
+      ]
+     ],
+     [
+      [
+       8,
+       70
+      ],
+      [
+       48,
+       70
+      ]
+     ]
+    ],
+    [
+     "r",
+     "os",
+     [
+      [
+       50,
+       56
+      ],
+      [
+       66,
+       50
+      ],
+      [
+       84,
+       54
+      ],
+      [
+       84,
+       100
+      ],
+      [
+       50,
+       100
+      ]
+     ]
+    ],
+    [
+     "l",
+     "ple",
+     [
+      [
+       8,
+       73
+      ],
+      [
+       48,
+       74
+      ]
+     ]
+    ],
+    [
+     "l",
+     "ndl",
+     [
+      [
+       92,
+       18
+      ],
+      [
+       54,
+       30
+      ]
+     ]
+    ],
+    [
+     "t",
+     24,
+     30,
+     "Grand dorsal"
+    ],
+    [
+     "t",
+     30,
+     47,
+     "Dentelé"
+    ],
+    [
+     "t",
+     28,
+     65,
+     "Intercostaux"
+    ],
+    [
+     "t",
+     28,
+     82,
+     "Plèvre"
+    ],
+    [
+     "t",
+     67,
+     75,
+     "5e côte"
+    ],
+    [
+     "t",
+     52,
+     32,
+     "AL"
+    ],
+    [
+     "t",
+     84,
+     14,
+     "Aiguille"
+    ]
+   ]
+  },
+  {
+   "id": "esp",
+   "nom": "Bloc du plan des érecteurs (ESP)",
+   "kind": "analg",
+   "bi": true,
+   "vol": [
+    20,
+    30
+   ],
+   "volNote": "Test de 1-3 mL, puis 20-30 mL. Un seul point de 30 mL couvre environ 4 à 7 niveaux thoraciques.",
+   "src": [
+    "esp"
+   ],
+   "o": [
+    "Niveau du bloc",
+    ""
+   ],
+   "aka": "erecteurs erector spinae esp dos rachis",
+   "chir": [
+    "Chirurgie du rachis",
+    "Thoracotomie, chirurgie du sein",
+    "Paroi abdominale, à un niveau bas"
+   ],
+   "geste": "Assis ou latéral. Sonde parasagittale à 2 cm de la ligne médiane. Dans le plan, crânio-caudal, jusqu'au contact de l'apophyse transverse, sous les érecteurs.",
+   "astuces": [
+    "Test de 1-3 mL : l'AL doit décoller les érecteurs de l'apophyse.",
+    "Un point de 30 mL couvre environ 4 à 7 niveaux thoraciques.",
+    "Apophyse carrée = bon niveau. Côte arrondie avec plèvre visible = trop latéral."
+   ],
+   "pieges": [
+    "Plèvre visible à côté de l'os : glisser vers le dedans.",
+    "Indications encore mal définies selon NYSORA : efficacité variable."
+   ],
+   "terr": {
+    "txt": "Paroi postérieure et latérale du tronc, selon le niveau.",
+    "b": [
+     [
+      125,
+      178
+     ],
+     [
+      195,
+      172
+     ],
+     [
+      195,
+      342
+     ],
+     [
+      135,
+      345
+     ],
+     [
+      125,
+      262
+     ]
+    ]
+   },
+   "img": {
+    "f": "esp.jpg",
+    "w": 1000,
+    "h": 926,
+    "cr": "Nikolić et al., Life 2026",
+    "pmc": "PMC13706155",
+    "lic": "CC BY 4.0",
+    "note": "Légende : 1 trapèze, 2 rhomboïde, 3 érecteurs, 4 apophyse transverse, 5 plèvre, 6 aiguille, 7 AL."
+   },
+   "coupe": [
+    [
+     "bd",
+     "fat",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     [
+      [
+       0,
+       6
+      ],
+      [
+       100,
+       6
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "mus",
+     [
+      [
+       0,
+       7
+      ],
+      [
+       100,
+       7
+      ]
+     ],
+     [
+      [
+       0,
+       22
+      ],
+      [
+       100,
+       22
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "mus",
+     [
+      [
+       0,
+       23
+      ],
+      [
+       100,
+       23
+      ]
+     ],
+     [
+      [
+       0,
+       38
+      ],
+      [
+       100,
+       38
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "mus",
+     [
+      [
+       0,
+       39
+      ],
+      [
+       100,
+       39
+      ]
+     ],
+     [
+      [
+       0,
+       62
+      ],
+      [
+       35,
+       62
+      ],
+      [
+       60,
+       42
+      ],
+      [
+       80,
+       42
+      ],
+      [
+       100,
+       60
+      ]
+     ]
+    ],
+    [
+     "r",
+     "os",
+     [
+      [
+       30,
+       66
+      ],
+      [
+       38,
+       50
+      ],
+      [
+       48,
+       45
+      ],
+      [
+       60,
+       48
+      ],
+      [
+       66,
+       64
+      ],
+      [
+       66,
+       100
+      ],
+      [
+       30,
+       100
+      ]
+     ]
+    ],
+    [
+     "r",
+     "la",
+     [
+      [
+       22,
+       42
+      ],
+      [
+       42,
+       40
+      ],
+      [
+       66,
+       41
+      ],
+      [
+       64,
+       46
+      ],
+      [
+       44,
+       47
+      ],
+      [
+       24,
+       48
+      ]
+     ]
+    ],
+    [
+     "l",
+     "ple",
+     [
+      [
+       0,
+       68
+      ],
+      [
+       28,
+       70
+      ]
+     ]
+    ],
+    [
+     "l",
+     "ple",
+     [
+      [
+       68,
+       68
+      ],
+      [
+       100,
+       62
+      ]
+     ]
+    ],
+    [
+     "l",
+     "ndl",
+     [
+      [
+       92,
+       6
+      ],
+      [
+       60,
+       44
+      ]
+     ]
+    ],
+    [
+     "t",
+     40,
+     15,
+     "Trapèze"
+    ],
+    [
+     "t",
+     40,
+     31,
+     "Rhomboïde"
+    ],
+    [
+     "t",
+     18,
+     53,
+     "Érecteurs"
+    ],
+    [
+     "t",
+     48,
+     74,
+     "Apoph. transverse"
+    ],
+    [
+     "t",
+     14,
+     76,
+     "Plèvre"
+    ],
+    [
+     "t",
+     34,
+     44,
+     "AL"
+    ],
+    [
+     "t",
+     82,
+     14,
+     "Aiguille"
+    ]
+   ]
+  },
+  {
+   "id": "tap",
+   "nom": "Bloc du plan transverse (TAP)",
+   "kind": "analg",
+   "bi": true,
+   "vol": [
+    15,
+    20
+   ],
+   "volNote": "Au moins 15 mL par côté, 20 mL habituellement.",
+   "src": [
+    "tap",
+    "trunc"
+   ],
+   "o": null,
+   "aka": "tap transverse abdominis paroi abdominale",
+   "chir": [
+    "Appendicectomie, colectomie",
+    "Césarienne, hystérectomie",
+    "Cholécystectomie, voie sous-costale"
+   ],
+   "geste": "Dorsal. Sonde linéaire axiale sur la ligne axillaire moyenne, entre rebord costal et crête iliaque. Plan entre oblique interne et transverse.",
+   "astuces": [
+    "Voie sous-costale pour l'étage sus-ombilical.",
+    "L'AL doit dessiner une lentille qui décolle les deux muscles."
+   ],
+   "pieges": [
+    "Injection intramusculaire : l'AL ne fait pas de lentille, repositionner.",
+    "Pas d'analgésie viscérale.",
+    "En bilatéral, le volume total monte vite : calculer la dose."
+   ],
+   "terr": {
+    "txt": "Paroi abdominale, côté bloqué. Analgésie somatique seule.",
+    "f": [
+     [
+      135,
+      300
+     ],
+     [
+      205,
+      300
+     ],
+     [
+      205,
+      395
+     ],
+     [
+      145,
+      395
+     ],
+     [
+      128,
+      350
+     ]
+    ]
+   },
+   "img": {
+    "f": "tap.jpg",
+    "w": 578,
+    "h": 436,
+    "cr": "Savaş Özdemir et al., J Int Med Res 2026",
+    "pmc": "PMC13323643",
+    "lic": "CC BY-NC 4.0"
+   },
+   "coupe": [
+    [
+     "bd",
+     "fat",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     [
+      [
+       0,
+       19
+      ],
+      [
+       100,
+       19
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "mus",
+     [
+      [
+       0,
+       20
+      ],
+      [
+       100,
+       20
+      ]
+     ],
+     [
+      [
+       0,
+       33
+      ],
+      [
+       100,
+       33
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "mus",
+     [
+      [
+       0,
+       34
+      ],
+      [
+       100,
+       34
+      ]
+     ],
+     [
+      [
+       0,
+       48
+      ],
+      [
+       100,
+       48
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "mus",
+     [
+      [
+       0,
+       50
+      ],
+      [
+       100,
+       50
+      ]
+     ],
+     [
+      [
+       0,
+       58
+      ],
+      [
+       100,
+       58
+      ]
+     ]
+    ],
+    [
+     "l",
+     "ple",
+     [
+      [
+       0,
+       60
+      ],
+      [
+       100,
+       60
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "tis",
+     [
+      [
+       0,
+       62
+      ],
+      [
+       100,
+       62
+      ]
+     ],
+     [
+      [
+       0,
+       100
+      ],
+      [
+       100,
+       100
+      ]
+     ]
+    ],
+    [
+     "l",
+     "ndl",
+     [
+      [
+       12,
+       6
+      ],
+      [
+       22,
+       28
+      ],
+      [
+       33,
+       48
+      ]
+     ]
+    ],
+    [
+     "t",
+     58,
+     27,
+     "Oblique externe"
+    ],
+    [
+     "t",
+     58,
+     42,
+     "Oblique interne"
+    ],
+    [
+     "t",
+     58,
+     55,
+     "Transverse"
+    ],
+    [
+     "t",
+     58,
+     67,
+     "Péritoine"
+    ],
+    [
+     "t",
+     8,
+     16,
+     "Aiguille"
+    ]
+   ]
+  },
+  {
+   "id": "rsb",
+   "nom": "Bloc de la gaine des droits",
+   "kind": "analg",
+   "bi": true,
+   "vol": [
+    10,
+    10
+   ],
+   "volNote": "10 mL par côté.",
+   "src": [
+    "trunc"
+   ],
+   "o": null,
+   "aka": "gaine des droits rectus sheath ombilic laparotomie mediane",
+   "chir": [
+    "Laparotomie médiane",
+    "Hernie ombilicale",
+    "Coelioscopie, orifice ombilical"
+   ],
+   "geste": "Dorsal. Sonde linéaire transversale, juste latérale à l'ombilic. Dans le plan ou hors plan, sur la gaine postérieure.",
+   "astuces": [
+    "Test de 1-2 mL : l'AL décolle le muscle droit de la gaine postérieure.",
+    "Hors plan souvent plus simple chez l'obèse."
+   ],
+   "pieges": [
+    "Doppler pour les artères épigastriques.",
+    "Rester au-dessus de la gaine postérieure et du péritoine.",
+    "Bloc bilatéral nécessaire pour une incision médiane."
+   ],
+   "terr": {
+    "txt": "Paroi antérieure, région péri-ombilicale.",
+    "f": [
+     [
+      170,
+      290
+     ],
+     [
+      205,
+      290
+     ],
+     [
+      205,
+      385
+     ],
+     [
+      170,
+      385
+     ]
+    ]
+   },
+   "img": {
+    "f": "rsb.jpg",
+    "w": 750,
+    "h": 599,
+    "cr": "Yi et al., Drug Des Devel Ther 2026",
+    "pmc": "PMC12950452",
+    "lic": "CC BY-NC 4.0",
+    "note": "Légende : 1 sous-cutané, 2 aiguille, 3 gaine antérieure, 4 muscle droit, 5 AL, 6 gaine postérieure, 7 péritoine."
+   },
+   "coupe": [
+    [
+     "bd",
+     "fat",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     [
+      [
+       0,
+       24
+      ],
+      [
+       100,
+       24
+      ]
+     ]
+    ],
+    [
+     "l",
+     "fas",
+     [
+      [
+       0,
+       26
+      ],
+      [
+       100,
+       27
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "mus",
+     [
+      [
+       0,
+       28
+      ],
+      [
+       100,
+       28
+      ]
+     ],
+     [
+      [
+       0,
+       54
+      ],
+      [
+       100,
+       50
+      ]
+     ]
+    ],
+    [
+     "r",
+     "la",
+     [
+      [
+       10,
+       56
+      ],
+      [
+       50,
+       52
+      ],
+      [
+       90,
+       50
+      ],
+      [
+       92,
+       58
+      ],
+      [
+       50,
+       66
+      ],
+      [
+       12,
+       64
+      ]
+     ]
+    ],
+    [
+     "l",
+     "fas",
+     [
+      [
+       0,
+       68
+      ],
+      [
+       50,
+       70
+      ],
+      [
+       100,
+       60
+      ]
+     ]
+    ],
+    [
+     "l",
+     "ple",
+     [
+      [
+       0,
+       78
+      ],
+      [
+       50,
+       78
+      ],
+      [
+       100,
+       74
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "tis",
+     [
+      [
+       0,
+       80
+      ],
+      [
+       100,
+       76
+      ]
+     ],
+     [
+      [
+       0,
+       100
+      ],
+      [
+       100,
+       100
+      ]
+     ]
+    ],
+    [
+     "l",
+     "ndl",
+     [
+      [
+       8,
+       25
+      ],
+      [
+       25,
+       32
+      ],
+      [
+       58,
+       50
+      ]
+     ]
+    ],
+    [
+     "t",
+     52,
+     13,
+     "Sous-cutané"
+    ],
+    [
+     "t",
+     70,
+     40,
+     "Muscle droit"
+    ],
+    [
+     "t",
+     52,
+     60,
+     "AL"
+    ],
+    [
+     "t",
+     78,
+     69,
+     "Gaine post.",
+     "s"
+    ],
+    [
+     "t",
+     76,
+     82,
+     "Péritoine"
+    ],
+    [
+     "t",
+     20,
+     26,
+     "Aiguille"
+    ]
+   ]
+  },
+  {
+   "id": "ql",
+   "nom": "Quadratus lumborum transmusculaire",
+   "kind": "analg",
+   "bi": true,
+   "vol": [
+    20,
+    30
+   ],
+   "volNote": "Grand volume requis. NYSORA ne donne pas de chiffre : 20-30 mL est un repère d'usage, à adapter au poids.",
+   "src": [
+    "tap"
+   ],
+   "o": null,
+   "aka": "quadratus lumborum carre des lombes ql trefle",
+   "chir": [
+    "Colectomie, hystérectomie, césarienne",
+    "Appendicectomie, cholécystectomie"
+   ],
+   "geste": "Latéral de préférence. Sonde courbe axiale sur le flanc, juste au-dessus de la crête iliaque. Dans le plan à travers le carré des lombes, entre carré et psoas.",
+   "astuces": [
+    "Signe du trèfle : L4 en tige, érecteurs, carré et psoas en feuilles.",
+    "Volume important, à doser selon le poids."
+   ],
+   "pieges": [
+    "Rein, foie et rate à proximité : pointe visible.",
+    "Zone vasculaire (artères lombaires) : Doppler et prudence sur la dose."
+   ],
+   "terr": {
+    "txt": "T4 à L1 selon NYSORA, avec une composante viscérale.",
+    "f": [
+     [
+      125,
+      262
+     ],
+     [
+      205,
+      262
+     ],
+     [
+      205,
+      395
+     ],
+     [
+      140,
+      395
+     ],
+     [
+      126,
+      330
+     ]
+    ]
+   },
+   "img": {
+    "f": "ql.jpg",
+    "w": 680,
+    "h": 562,
+    "cr": "Savaş Özdemir et al., J Int Med Res 2026",
+    "pmc": "PMC13323643",
+    "lic": "CC BY-NC 4.0"
+   },
+   "coupe": [
+    [
+     "r",
+     "fat",
+     [
+      [
+       24,
+       18
+      ],
+      [
+       62,
+       18
+      ],
+      [
+       66,
+       32
+      ],
+      [
+       20,
+       32
+      ]
+     ]
+    ],
+    [
+     "r",
+     "mus",
+     [
+      [
+       18,
+       34
+      ],
+      [
+       68,
+       34
+      ],
+      [
+       72,
+       44
+      ],
+      [
+       14,
+       44
+      ]
+     ]
+    ],
+    [
+     "r",
+     "mus",
+     [
+      [
+       30,
+       44
+      ],
+      [
+       50,
+       44
+      ],
+      [
+       56,
+       54
+      ],
+      [
+       44,
+       60
+      ],
+      [
+       28,
+       58
+      ]
+     ]
+    ],
+    [
+     "r",
+     "mus",
+     [
+      [
+       60,
+       56
+      ],
+      [
+       72,
+       52
+      ],
+      [
+       80,
+       62
+      ],
+      [
+       78,
+       76
+      ],
+      [
+       66,
+       80
+      ],
+      [
+       58,
+       70
+      ]
+     ]
+    ],
+    [
+     "r",
+     "la",
+     [
+      [
+       57,
+       46
+      ],
+      [
+       66,
+       44
+      ],
+      [
+       68,
+       54
+      ],
+      [
+       60,
+       58
+      ]
+     ]
+    ],
+    [
+     "r",
+     "os",
+     [
+      [
+       22,
+       74
+      ],
+      [
+       34,
+       70
+      ],
+      [
+       48,
+       74
+      ],
+      [
+       50,
+       86
+      ],
+      [
+       36,
+       92
+      ],
+      [
+       22,
+       86
+      ]
+     ]
+    ],
+    [
+     "t",
+     42,
+     27,
+     "Sous-cutané",
+     "s"
+    ],
+    [
+     "t",
+     42,
+     40,
+     "Paroi musculaire",
+     "s"
+    ],
+    [
+     "t",
+     41,
+     52,
+     "Carré des lombes"
+    ],
+    [
+     "t",
+     70,
+     68,
+     "Psoas"
+    ],
+    [
+     "t",
+     62,
+     50,
+     "AL"
+    ],
+    [
+     "t",
+     36,
+     82,
+     "Crête iliaque"
+    ]
+   ]
+  },
+  {
+   "id": "ii",
+   "nom": "Bloc ilio-inguinal / ilio-hypogastrique",
+   "kind": "analg",
+   "bi": true,
+   "vol": [
+    10,
+    10
+   ],
+   "volNote": "10 mL par côté.",
+   "src": [
+    "trunc"
+   ],
+   "o": null,
+   "aka": "ilio inguinal ilio hypogastrique hernie inguinale",
+   "chir": [
+    "Cure de hernie inguinale",
+    "Chirurgie inguinale de l'enfant"
+   ],
+   "geste": "Dorsal. Sonde médiale à l'épine iliaque antéro-supérieure, sur la ligne épine-ombilic. Dans le plan, entre oblique interne et transverse.",
+   "astuces": [
+    "Chercher les nerfs en ovales hypoéchogènes tout près de l'os iliaque.",
+    "L'artère circonflexe iliaque profonde signale le bon plan."
+   ],
+   "pieges": [
+    "Le contingent viscéral n'est pas couvert.",
+    "Aspirer et tester 1-2 mL."
+   ],
+   "terr": {
+    "txt": "Région inguinale, racine de la cuisse.",
+    "f": [
+     [
+      145,
+      385
+     ],
+     [
+      195,
+      385
+     ],
+     [
+      205,
+      440
+     ],
+     [
+      180,
+      440
+     ],
+     [
+      152,
+      420
+     ]
+    ]
+   },
+   "img": {
+    "f": "ii.jpg",
+    "w": 401,
+    "h": 369,
+    "cr": "Savaş Özdemir et al., J Int Med Res 2026",
+    "pmc": "PMC13323643",
+    "lic": "CC BY-NC 4.0",
+    "note": "Repérage sans aiguille visible."
+   },
+   "coupe": [
+    [
+     "bd",
+     "fat",
+     [
+      [
+       2,
+       10
+      ],
+      [
+       100,
+       10
+      ]
+     ],
+     [
+      [
+       2,
+       20
+      ],
+      [
+       100,
+       20
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "mus",
+     [
+      [
+       2,
+       21
+      ],
+      [
+       100,
+       21
+      ]
+     ],
+     [
+      [
+       2,
+       33
+      ],
+      [
+       100,
+       38
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "mus",
+     [
+      [
+       2,
+       35
+      ],
+      [
+       100,
+       40
+      ]
+     ],
+     [
+      [
+       2,
+       46
+      ],
+      [
+       50,
+       52
+      ],
+      [
+       100,
+       52
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "mus",
+     [
+      [
+       2,
+       48
+      ],
+      [
+       50,
+       55
+      ],
+      [
+       100,
+       54
+      ]
+     ],
+     [
+      [
+       2,
+       62
+      ],
+      [
+       50,
+       70
+      ],
+      [
+       100,
+       62
+      ]
+     ]
+    ],
+    [
+     "e",
+     "art",
+     21,
+     44,
+     3,
+     3
+    ],
+    [
+     "e",
+     "ner",
+     43,
+     48,
+     3.2,
+     2.2
+    ],
+    [
+     "e",
+     "ner",
+     50,
+     50,
+     3.2,
+     2.2
+    ],
+    [
+     "t",
+     50,
+     16,
+     "Sous-cutané",
+     "s"
+    ],
+    [
+     "t",
+     70,
+     28,
+     "Oblique externe"
+    ],
+    [
+     "t",
+     72,
+     46,
+     "Oblique interne"
+    ],
+    [
+     "t",
+     72,
+     59,
+     "Transverse"
+    ],
+    [
+     "t",
+     20,
+     38,
+     "A. circ. iliaque",
+     "s"
+    ],
+    [
+     "t",
+     47,
+     44,
+     "Nerfs",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": "peng",
+   "nom": "PENG",
+   "kind": "analg",
+   "vol": [
+    15,
+    20
+   ],
+   "volNote": "Au-delà de 20 mL, risque accru de faiblesse quadricipitale.",
+   "src": [
+    "peng",
+    "phip"
+   ],
+   "o": [
+    "Latéral",
+    "Médial"
+   ],
+   "aka": "peng pericapsulaire hanche capsule col femur",
+   "chir": [
+    "Prothèse totale de hanche",
+    "Fracture du col du fémur"
+   ],
+   "geste": "Dorsal. Sonde courbe transversale sur l'EIAS, descendre à l'EIAI, pivoter vers la symphyse. Dans le plan, de latéral vers médial, entre tendon du psoas et ilion.",
+   "astuces": [
+    "Le psoas doit se soulever à l'injection.",
+    "Injection difficile : tourner le biseau de 180°, puis reculer légèrement.",
+    "Un coussin sous la fesse aide si l'abdomen gêne."
+   ],
+   "pieges": [
+    "Au-delà de 20 mL : faiblesse quadricipitale plus fréquente.",
+    "Douleur latérale de cuisse à la ponction : nerf cutané latéral sur le trajet.",
+    "Réaliser en préopératoire : moins efficace après."
+   ],
+   "terr": {
+    "txt": "Capsule antérieure de la hanche.",
+    "f": [
+     [
+      135,
+      410
+     ],
+     [
+      190,
+      420
+     ],
+     [
+      185,
+      470
+     ],
+     [
+      140,
+      470
+     ]
+    ]
+   },
+   "img": {
+    "f": "peng.jpg",
+    "w": 350,
+    "h": 198,
+    "cr": "Wang et al., PLOS One 2026",
+    "pmc": "PMC13089707",
+    "lic": "CC BY 4.0"
+   },
+   "coupe": [
+    [
+     "r",
+     "fat",
+     [
+      [
+       22,
+       14
+      ],
+      [
+       50,
+       20
+      ],
+      [
+       80,
+       14
+      ],
+      [
+       88,
+       26
+      ],
+      [
+       50,
+       34
+      ],
+      [
+       14,
+       26
+      ]
+     ]
+    ],
+    [
+     "r",
+     "mus",
+     [
+      [
+       32,
+       38
+      ],
+      [
+       50,
+       34
+      ],
+      [
+       68,
+       38
+      ],
+      [
+       72,
+       52
+      ],
+      [
+       62,
+       60
+      ],
+      [
+       42,
+       60
+      ],
+      [
+       34,
+       50
+      ]
+     ]
+    ],
+    [
+     "e",
+     "ten",
+     61,
+     68,
+     7,
+     5
+    ],
+    [
+     "e",
+     "art",
+     78,
+     43,
+     5.5,
+     5
+    ],
+    [
+     "e",
+     "vei",
+     89,
+     52,
+     5,
+     3.6
+    ],
+    [
+     "r",
+     "os",
+     [
+      [
+       40,
+       62
+      ],
+      [
+       48,
+       72
+      ],
+      [
+       56,
+       82
+      ],
+      [
+       70,
+       84
+      ],
+      [
+       74,
+       100
+      ],
+      [
+       34,
+       100
+      ]
+     ]
+    ],
+    [
+     "e",
+     "la",
+     55,
+     74,
+     8,
+     4
+    ],
+    [
+     "l",
+     "ndl",
+     [
+      [
+       15,
+       8
+      ],
+      [
+       49,
+       66
+      ]
+     ]
+    ],
+    [
+     "t",
+     52,
+     47,
+     "Iliopsoas"
+    ],
+    [
+     "t",
+     61,
+     63,
+     "Tendon",
+     "s"
+    ],
+    [
+     "t",
+     76,
+     37,
+     "A. fém.",
+     "s"
+    ],
+    [
+     "t",
+     90,
+     60,
+     "V. fém.",
+     "s"
+    ],
+    [
+     "t",
+     34,
+     70,
+     "EIAI"
+    ],
+    [
+     "t",
+     64,
+     92,
+     "Ém. ilio-pub."
+    ],
+    [
+     "t",
+     24,
+     18,
+     "Aiguille"
+    ]
+   ]
+  },
+  {
+   "id": "fi",
+   "nom": "Fascia iliaca supra-inguinal",
+   "kind": "analg",
+   "vol": [
+    30,
+    40
+   ],
+   "volNote": "40 mL en pratique, 30 mL sous 60 kg. À doser selon la dose maximale.",
+   "src": [
+    "fi",
+    "fi2",
+    "phip"
+   ],
+   "o": null,
+   "aka": "fascia iliaca supra inguinal hanche fracture col femur",
+   "chir": [
+    "Prothèse totale de hanche",
+    "Fracture du col du fémur, avant la mobilisation",
+    "Fracture de la diaphyse fémorale"
+   ],
+   "geste": "Dorsal. Sonde linéaire parasagittale, en dedans de l'EIAS, pivotée vers l'ombilic. Aiguille dirigée vers la tête, sous le fascia iliaca.",
+   "astuces": [
+    "Repère du nœud papillon : oblique interne et sartorius au-dessus de l'iliaque.",
+    "Le fascia doit se décoller de l'iliaque à l'injection.",
+    "40 mL en pratique, 30 mL sous 60 kg."
+   ],
+   "pieges": [
+    "Doppler pour l'artère circonflexe iliaque profonde.",
+    "Grand volume : calculer la dose maximale.",
+    "Obturateur couvert de façon inconstante."
+   ],
+   "terr": {
+    "txt": "Faces antérieure et latérale de la cuisse (fémoral et cutané latéral).",
+    "f": [
+     [
+      122,
+      402
+     ],
+     [
+      195,
+      432
+     ],
+     [
+      192,
+      620
+     ],
+     [
+      135,
+      620
+     ],
+     [
+      126,
+      500
+     ]
+    ]
+   },
+   "img": {
+    "f": "fi.jpg",
+    "w": 308,
+    "h": 238,
+    "cr": "Abdelgalil et al., Pain Rep 2025",
+    "pmc": "PMC12393215",
+    "lic": "CC BY 4.0",
+    "note": "Vue après injection."
+   },
+   "coupe": [
+    [
+     "bd",
+     "fat",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     [
+      [
+       0,
+       8
+      ],
+      [
+       100,
+       8
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "mus",
+     [
+      [
+       0,
+       9
+      ],
+      [
+       100,
+       9
+      ]
+     ],
+     [
+      [
+       0,
+       34
+      ],
+      [
+       50,
+       30
+      ],
+      [
+       100,
+       34
+      ]
+     ]
+    ],
+    [
+     "r",
+     "la",
+     [
+      [
+       20,
+       40
+      ],
+      [
+       50,
+       33
+      ],
+      [
+       80,
+       34
+      ],
+      [
+       100,
+       40
+      ],
+      [
+       100,
+       52
+      ],
+      [
+       60,
+       46
+      ],
+      [
+       28,
+       48
+      ]
+     ]
+    ],
+    [
+     "l",
+     "fas",
+     [
+      [
+       0,
+       54
+      ],
+      [
+       30,
+       50
+      ],
+      [
+       60,
+       52
+      ],
+      [
+       100,
+       56
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "mus",
+     [
+      [
+       0,
+       55
+      ],
+      [
+       100,
+       57
+      ]
+     ],
+     [
+      [
+       0,
+       100
+      ],
+      [
+       100,
+       100
+      ]
+     ]
+    ],
+    [
+     "e",
+     "art",
+     3,
+     38,
+     2,
+     3
+    ],
+    [
+     "t",
+     50,
+     20,
+     "Oblique int. et sartorius"
+    ],
+    [
+     "t",
+     62,
+     41,
+     "AL"
+    ],
+    [
+     "t",
+     50,
+     78,
+     "Iliaque"
+    ],
+    [
+     "t",
+     74,
+     62,
+     "Fascia iliaca",
+     "s"
+    ],
+    [
+     "t",
+     16,
+     41,
+     "A. circ.",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": "fem",
+   "nom": "Bloc fémoral",
+   "kind": "chir",
+   "vol": [
+    20,
+    20
+   ],
+   "volNote": "20 mL par fractions de 5 mL.",
+   "src": [
+    "lower"
+   ],
+   "o": [
+    "Médial",
+    "Latéral"
+   ],
+   "aka": "femoral nerf femoral cuisse quadriceps",
+   "chir": [
+    "Chirurgie de la face antérieure de la cuisse",
+    "Fracture de la diaphyse fémorale",
+    "Arthroscopie de genou, avec un bloc sciatique"
+   ],
+   "geste": "Dorsal, jambe neutre. Sonde linéaire le long du pli inguinal. Nerf 1-2 cm latéral à l'artère, sous le fascia iliaca. Injections de 5 mL.",
+   "astuces": [
+    "Identifier l'artère, puis glisser en latéral.",
+    "Doit se faire sous le fascia iliaca, pas au-dessus."
+   ],
+   "pieges": [
+    "Bloc moteur du quadriceps : risque de chute au lever.",
+    "Ne pas confondre avec des ganglions inguinaux."
+   ],
+   "terr": {
+    "txt": "Face antérieure de la cuisse, genou, face médiale de la jambe.",
+    "f": [
+     [
+      130,
+      420
+     ],
+     [
+      195,
+      440
+     ],
+     [
+      190,
+      620
+     ],
+     [
+      170,
+      650
+     ],
+     [
+      165,
+      760
+     ],
+     [
+      150,
+      790
+     ],
+     [
+      150,
+      700
+     ],
+     [
+      135,
+      620
+     ]
+    ]
+   },
+   "img": {
+    "f": "fem.jpg",
+    "w": 797,
+    "h": 516,
+    "cr": "Wang et al., Drug Des Devel Ther 2026",
+    "pmc": "PMC13575611",
+    "lic": "CC BY-NC 4.0"
+   },
+   "coupe": [
+    [
+     "bd",
+     "fat",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     [
+      [
+       0,
+       17
+      ],
+      [
+       100,
+       17
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "mus",
+     [
+      [
+       0,
+       18
+      ],
+      [
+       100,
+       18
+      ]
+     ],
+     [
+      [
+       0,
+       29
+      ],
+      [
+       100,
+       29
+      ]
+     ]
+    ],
+    [
+     "l",
+     "fas",
+     [
+      [
+       0,
+       31
+      ],
+      [
+       50,
+       33
+      ],
+      [
+       100,
+       30
+      ]
+     ]
+    ],
+    [
+     "e",
+     "ner",
+     38,
+     41,
+     8,
+     4
+    ],
+    [
+     "r",
+     "la",
+     [
+      [
+       8,
+       44
+      ],
+      [
+       30,
+       47
+      ],
+      [
+       52,
+       47
+      ],
+      [
+       56,
+       52
+      ],
+      [
+       28,
+       54
+      ],
+      [
+       6,
+       52
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "mus",
+     [
+      [
+       0,
+       55
+      ],
+      [
+       100,
+       55
+      ]
+     ],
+     [
+      [
+       0,
+       86
+      ],
+      [
+       40,
+       84
+      ],
+      [
+       60,
+       84
+      ],
+      [
+       100,
+       92
+      ]
+     ]
+    ],
+    [
+     "l",
+     "os",
+     [
+      [
+       34,
+       90
+      ],
+      [
+       46,
+       87
+      ],
+      [
+       58,
+       90
+      ],
+      [
+       70,
+       98
+      ]
+     ]
+    ],
+    [
+     "l",
+     "ndl",
+     [
+      [
+       99,
+       22
+      ],
+      [
+       75,
+       33
+      ],
+      [
+       50,
+       40
+      ]
+     ]
+    ],
+    [
+     "t",
+     20,
+     34,
+     "Fascia iliaque",
+     "s"
+    ],
+    [
+     "t",
+     38,
+     42,
+     "N. fémoral"
+    ],
+    [
+     "t",
+     28,
+     51,
+     "AL"
+    ],
+    [
+     "t",
+     48,
+     70,
+     "Iliopsoas"
+    ],
+    [
+     "t",
+     88,
+     20,
+     "Aiguille"
+    ]
+   ]
+  },
+  {
+   "id": "acc",
+   "nom": "Canal adducteur",
+   "kind": "analg",
+   "vol": [
+    10,
+    20
+   ],
+   "volNote": "Jusqu'à 20 mL. Un grand volume peut bloquer partiellement le vaste médial.",
+   "src": [
+    "sap",
+    "lower",
+    "knee",
+    "bjo"
+   ],
+   "o": [
+    "Médial",
+    "Latéral"
+   ],
+   "aka": "canal adducteur saphene genou ptg",
+   "chir": [
+    "Prothèse totale de genou, avec un iPACK",
+    "LCA, méniscectomie"
+   ],
+   "geste": "Dorsal, jambe en rotation externe, genou fléchi. Sonde linéaire transversale mi-cuisse. Sous le sartorius, autour de l'artère fémorale.",
+   "astuces": [
+    "Suivre l'artère fémorale sous le sartorius depuis le pli inguinal.",
+    "Épargne motrice, utile pour la marche précoce."
+   ],
+   "pieges": [
+    "Grand volume : blocage partiel du vaste médial possible.",
+    "Ne pas descendre trop bas si la cible est le genou."
+   ],
+   "terr": {
+    "txt": "Face médiale du genou et de la jambe (saphène), branches sensitives du genou.",
+    "f": [
+     [
+      165,
+      620
+     ],
+     [
+      195,
+      620
+     ],
+     [
+      195,
+      680
+     ],
+     [
+      185,
+      780
+     ],
+     [
+      170,
+      800
+     ],
+     [
+      170,
+      680
+     ]
+    ]
+   },
+   "img": {
+    "f": "acc.jpg",
+    "w": 743,
+    "h": 767,
+    "cr": "Ren et al., Drug Des Devel Ther 2026",
+    "pmc": "PMC13626013",
+    "lic": "CC BY-NC 4.0",
+    "note": "Légende : 1 artère fémorale, 2 nerf saphène, SM sartorius, VM vaste médial, AM grand adducteur."
+   },
+   "coupe": [
+    [
+     "bd",
+     "fat",
+     [
+      [
+       11,
+       8
+      ],
+      [
+       88,
+       8
+      ]
+     ],
+     [
+      [
+       11,
+       28
+      ],
+      [
+       88,
+       28
+      ]
+     ]
+    ],
+    [
+     "r",
+     "mus",
+     [
+      [
+       14,
+       32
+      ],
+      [
+       50,
+       29
+      ],
+      [
+       88,
+       31
+      ],
+      [
+       86,
+       45
+      ],
+      [
+       50,
+       50
+      ],
+      [
+       16,
+       48
+      ]
+     ]
+    ],
+    [
+     "e",
+     "art",
+     45,
+     59,
+     6,
+     5
+    ],
+    [
+     "e",
+     "ner",
+     75,
+     50,
+     3,
+     2.4
+    ],
+    [
+     "e",
+     "la",
+     73,
+     52,
+     9,
+     6
+    ],
+    [
+     "r",
+     "mus",
+     [
+      [
+       14,
+       52
+      ],
+      [
+       34,
+       54
+      ],
+      [
+       38,
+       76
+      ],
+      [
+       20,
+       84
+      ],
+      [
+       12,
+       70
+      ]
+     ]
+    ],
+    [
+     "r",
+     "mus",
+     [
+      [
+       60,
+       62
+      ],
+      [
+       88,
+       56
+      ],
+      [
+       88,
+       84
+      ],
+      [
+       66,
+       84
+      ]
+     ]
+    ],
+    [
+     "l",
+     "ndl",
+     [
+      [
+       89,
+       10
+      ],
+      [
+       68,
+       51
+      ]
+     ]
+    ],
+    [
+     "t",
+     48,
+     41,
+     "Sartorius"
+    ],
+    [
+     "t",
+     45,
+     60,
+     "A. fém."
+    ],
+    [
+     "t",
+     82,
+     44,
+     "Saphène",
+     "s"
+    ],
+    [
+     "t",
+     22,
+     70,
+     "Gd adducteur"
+    ],
+    [
+     "t",
+     75,
+     74,
+     "Vaste médial"
+    ],
+    [
+     "t",
+     82,
+     16,
+     "Aiguille"
+    ]
+   ]
+  },
+  {
+   "id": "sap",
+   "nom": "Bloc saphène au canal adducteur",
+   "kind": "analg",
+   "vol": [
+    5,
+    10
+   ],
+   "volNote": "5-10 mL.",
+   "same": "acc",
+   "src": [
+    "sap",
+    "lower"
+   ],
+   "aka": "saphene cheville jambe mediale",
+   "chir": [
+    "Complément d'un bloc poplité : cheville, face médiale de la jambe"
+   ],
+   "geste": "Dorsal, jambe en rotation externe. Sonde linéaire transversale au tiers distal de la cuisse. Sous le sartorius, près du nerf saphène.",
+   "astuces": [
+    "Bloc sensitif pur : pas de retentissement moteur."
+   ],
+   "pieges": [
+    "Oublié après un poplité : douleur médiale persistante à la cheville."
+   ],
+   "terr": {
+    "txt": "Face médiale de la jambe et de la cheville.",
+    "f": [
+     [
+      170,
+      660
+     ],
+     [
+      195,
+      660
+     ],
+     [
+      188,
+      780
+     ],
+     [
+      172,
+      805
+     ],
+     [
+      172,
+      720
+     ]
+    ]
+   },
+   "o": [
+    "Médial",
+    "Latéral"
+   ]
+  },
+  {
+   "id": "ipack",
+   "nom": "iPACK",
+   "kind": "analg",
+   "vol": [
+    20,
+    20
+   ],
+   "volNote": "20 mL de ropivacaïne 0,2 % ou bupivacaïne 0,25 % (usage décrit).",
+   "src": [
+    "knee"
+   ],
+   "o": null,
+   "aka": "ipack capsule posterieure genou ptg",
+   "chir": [
+    "Prothèse totale de genou, avec un canal adducteur"
+   ],
+   "geste": "Dorsal ou latéral, genou fléchi. Sonde transversale au-dessus des condyles. Dans le plan, entre artère poplitée et fémur.",
+   "astuces": [
+    "Aiguille de 8 cm, 22 G.",
+    "L'AL doit se déposer le long de la capsule, sans décoller l'artère."
+   ],
+   "pieges": [
+    "Rester à distance de l'artère poplitée et du nerf tibial.",
+    "Analgésique seul : pas d'anesthésie chirurgicale."
+   ],
+   "terr": {
+    "txt": "Capsule postérieure du genou.",
+    "b": [
+     [
+      135,
+      600
+     ],
+     [
+      188,
+      600
+     ],
+     [
+      186,
+      660
+     ],
+     [
+      138,
+      660
+     ]
+    ]
+   },
+   "img": {
+    "f": "ipack.jpg",
+    "w": 697,
+    "h": 466,
+    "cr": "Altun et al., BMC Anesthesiol 2026",
+    "pmc": "PMC13295684",
+    "lic": "CC BY 4.0"
+   },
+   "coupe": [
+    [
+     "r",
+     "mus",
+     [
+      [
+       34,
+       8
+      ],
+      [
+       42,
+       4
+      ],
+      [
+       46,
+       36
+      ],
+      [
+       36,
+       44
+      ],
+      [
+       28,
+       30
+      ]
+     ]
+    ],
+    [
+     "r",
+     "mus",
+     [
+      [
+       46,
+       14
+      ],
+      [
+       66,
+       18
+      ],
+      [
+       66,
+       36
+      ],
+      [
+       48,
+       36
+      ]
+     ]
+    ],
+    [
+     "r",
+     "mus",
+     [
+      [
+       66,
+       14
+      ],
+      [
+       86,
+       14
+      ],
+      [
+       86,
+       34
+      ],
+      [
+       68,
+       36
+      ]
+     ]
+    ],
+    [
+     "r",
+     "os",
+     [
+      [
+       6,
+       40
+      ],
+      [
+       28,
+       44
+      ],
+      [
+       32,
+       70
+      ],
+      [
+       10,
+       84
+      ]
+     ]
+    ],
+    [
+     "e",
+     "art",
+     46,
+     54,
+     4.5,
+     3.5
+    ],
+    [
+     "e",
+     "vei",
+     47,
+     63,
+     5,
+     3
+    ],
+    [
+     "e",
+     "ner",
+     74,
+     40,
+     5,
+     3
+    ],
+    [
+     "e",
+     "ner",
+     78,
+     77,
+     6,
+     3
+    ],
+    [
+     "e",
+     "la",
+     37,
+     60,
+     4,
+     11
+    ],
+    [
+     "l",
+     "ndl",
+     [
+      [
+       37,
+       1
+      ],
+      [
+       38,
+       47
+      ]
+     ]
+    ],
+    [
+     "t",
+     36,
+     24,
+     "Vaste méd.",
+     "s"
+    ],
+    [
+     "t",
+     56,
+     27,
+     "Sartorius"
+    ],
+    [
+     "t",
+     76,
+     25,
+     "Semi-t./biceps",
+     "s"
+    ],
+    [
+     "t",
+     16,
+     60,
+     "Fémur"
+    ],
+    [
+     "t",
+     53,
+     50,
+     "A. popl.",
+     "s"
+    ],
+    [
+     "t",
+     55,
+     66,
+     "V. popl.",
+     "s"
+    ],
+    [
+     "t",
+     74,
+     33,
+     "N. tibial",
+     "s"
+    ],
+    [
+     "t",
+     82,
+     84,
+     "Fibulaire",
+     "s"
+    ],
+    [
+     "t",
+     28,
+     62,
+     "Cible",
+     "s"
+    ]
+   ]
+  },
+  {
+   "id": "pop",
+   "nom": "Bloc sciatique poplité",
+   "kind": "chir",
+   "vol": [
+    15,
+    20
+   ],
+   "volNote": "Viser la diffusion dans la gaine commune, à la bifurcation.",
+   "src": [
+    "pop",
+    "sfar"
+   ],
+   "o": [
+    "Latéral",
+    "Médial"
+   ],
+   "aka": "sciatique poplite pied cheville",
+   "chir": [
+    "Cheville, pilon tibial",
+    "Hallux valgus, pied",
+    "Tendon d'Achille"
+   ],
+   "geste": "Latéral ou ventral. Sonde linéaire transversale au pli poplité, puis remonter jusqu'à la bifurcation. Dans le plan, dans la gaine commune.",
+   "astuces": [
+    "Remonter le tibial et le fibulaire commun jusqu'à leur jonction.",
+    "Injection sous-paraneurale à la bifurcation : meilleur délai et durée (SFAR 2016).",
+    "Dorsiflexion du pied : le nerf bouge, ça aide à le repérer."
+   ],
+   "pieges": [
+    "Associer un bloc saphène : la face médiale n'est pas couverte.",
+    "Basse pression d'injection, jamais contre résistance."
+   ],
+   "terr": {
+    "txt": "Jambe et pied, sauf la face médiale.",
+    "b": [
+     [
+      138,
+      650
+     ],
+     [
+      188,
+      650
+     ],
+     [
+      185,
+      780
+     ],
+     [
+      180,
+      845
+     ],
+     [
+      140,
+      845
+     ],
+     [
+      142,
+      780
+     ]
+    ]
+   },
+   "img": {
+    "f": "pop.jpg",
+    "w": 797,
+    "h": 517,
+    "cr": "Wang et al., Drug Des Devel Ther 2026",
+    "pmc": "PMC13575611",
+    "lic": "CC BY-NC 4.0"
+   },
+   "coupe": [
+    [
+     "bd",
+     "fat",
+     [
+      [
+       0,
+       0
+      ],
+      [
+       100,
+       0
+      ]
+     ],
+     [
+      [
+       0,
+       17
+      ],
+      [
+       50,
+       22
+      ],
+      [
+       100,
+       24
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "mus",
+     [
+      [
+       0,
+       19
+      ],
+      [
+       50,
+       24
+      ],
+      [
+       100,
+       26
+      ]
+     ],
+     [
+      [
+       0,
+       42
+      ],
+      [
+       50,
+       38
+      ],
+      [
+       100,
+       34
+      ]
+     ]
+    ],
+    [
+     "e",
+     "ner",
+     60,
+     46,
+     9,
+     5
+    ],
+    [
+     "r",
+     "la",
+     [
+      [
+       46,
+       52
+      ],
+      [
+       60,
+       50
+      ],
+      [
+       76,
+       52
+      ],
+      [
+       76,
+       60
+      ],
+      [
+       60,
+       62
+      ],
+      [
+       46,
+       60
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "mus",
+     [
+      [
+       0,
+       64
+      ],
+      [
+       100,
+       64
+      ]
+     ],
+     [
+      [
+       0,
+       100
+      ],
+      [
+       100,
+       100
+      ]
+     ]
+    ],
+    [
+     "e",
+     "art",
+     80,
+     83,
+     6,
+     5
+    ],
+    [
+     "l",
+     "ndl",
+     [
+      [
+       3,
+       12
+      ],
+      [
+       30,
+       30
+      ],
+      [
+       53,
+       42
+      ]
+     ]
+    ],
+    [
+     "t",
+     24,
+     50,
+     "Biceps fémoral"
+    ],
+    [
+     "t",
+     61,
+     47,
+     "N. sciatique"
+    ],
+    [
+     "t",
+     60,
+     57,
+     "AL"
+    ],
+    [
+     "t",
+     80,
+     76,
+     "A. poplitée",
+     "s"
+    ],
+    [
+     "t",
+     14,
+     22,
+     "Aiguille"
+    ]
+   ]
+  },
+  {
+   "id": "sgs",
+   "nom": "Bloc sciatique subglutéal",
+   "kind": "chir",
+   "vol": [
+    15,
+    20
+   ],
+   "volNote": "NYSORA ne donne pas de chiffre pour ce niveau : repère repris du bloc poplité.",
+   "src": [
+    "lower"
+   ],
+   "o": null,
+   "aka": "sciatique subgluteal sous fessier cuisse posterieure",
+   "chir": [
+    "Face postérieure de la cuisse",
+    "Arthroscopie de genou, avec un bloc fémoral"
+   ],
+   "geste": "Latéral, côté à bloquer en haut, genou fléchi. Sonde courbe entre grand trochanter et ischion. Nerf en forme de coin sous le grand fessier.",
+   "astuces": [
+    "Se repérer sur les deux ombres osseuses, le nerf est entre elles."
+   ],
+   "pieges": [
+    "Bloc profond : garder l'aiguille visible en permanence."
+   ],
+   "terr": {
+    "txt": "Face postérieure de la cuisse, jambe et pied sauf face médiale.",
+    "b": [
+     [
+      125,
+      470
+     ],
+     [
+      195,
+      470
+     ],
+     [
+      190,
+      640
+     ],
+     [
+      188,
+      650
+     ],
+     [
+      185,
+      780
+     ],
+     [
+      180,
+      845
+     ],
+     [
+      140,
+      845
+     ],
+     [
+      142,
+      780
+     ],
+     [
+      138,
+      640
+     ]
+    ]
+   }
+  },
+  {
+   "id": "ankle",
+   "nom": "Bloc de cheville",
+   "kind": "chir",
+   "vol": [
+    18,
+    23
+   ],
+   "volNote": "Tibial postérieur 5 mL, fibulaire profond 2-3 mL, sural moins de 5 mL, fibulaire superficiel 5 mL, saphène 5 mL.",
+   "src": [
+    "lower",
+    "sfar"
+   ],
+   "o": null,
+   "aka": "cheville tibial posterieur pied avant pied",
+   "chir": [
+    "Hallux valgus, avant-pied",
+    "Amputation d'orteil"
+   ],
+   "geste": "Dorsal, pied surélevé. Cinq nerfs : tibial postérieur en périnerveux derrière la malléole, branches superficielles en sous-cutané.",
+   "astuces": [
+    "Tibial : derrière la malléole, l'ordre est tendon, artère, nerf.",
+    "Fibulaire profond : latéral à l'artère dorsale du pied.",
+    "Sural : près de la petite saphène."
+   ],
+   "pieges": [
+    "Éviter l'adrénaline et les grands volumes circonférentiels.",
+    "Cinq nerfs : additionner les volumes pour la dose."
+   ],
+   "terr": {
+    "txt": "Avant-pied et pied distal.",
+    "f": [
+     [
+      150,
+      800
+     ],
+     [
+      178,
+      800
+     ],
+     [
+      192,
+      845
+     ],
+     [
+      150,
+      850
+     ]
+    ]
+   },
+   "img": {
+    "f": "ankle.jpg",
+    "w": 482,
+    "h": 388,
+    "cr": "Benimeli-Fenollar et al., J Foot Ankle Res 2026",
+    "pmc": "PMC13373442",
+    "lic": "CC BY 4.0",
+    "note": "Nerf tibial, repérage sans aiguille."
+   },
+   "coupe": [
+    [
+     "bd",
+     "fat",
+     [
+      [
+       2,
+       0
+      ],
+      [
+       86,
+       0
+      ]
+     ],
+     [
+      [
+       2,
+       16
+      ],
+      [
+       86,
+       16
+      ]
+     ]
+    ],
+    [
+     "bd",
+     "tis",
+     [
+      [
+       2,
+       18
+      ],
+      [
+       86,
+       18
+      ]
+     ],
+     [
+      [
+       2,
+       96
+      ],
+      [
+       86,
+       96
+      ]
+     ]
+    ],
+    [
+     "l",
+     "os",
+     [
+      [
+       3,
+       28
+      ],
+      [
+       17,
+       29
+      ]
+     ]
+    ],
+    [
+     "e",
+     "ner",
+     57,
+     36,
+     9,
+     5
+    ],
+    [
+     "t",
+     14,
+     24,
+     "Cortex tibial",
+     "s"
+    ],
+    [
+     "t",
+     57,
+     37,
+     "N. tibial"
+    ]
+   ]
+  }
+ ]
+}
