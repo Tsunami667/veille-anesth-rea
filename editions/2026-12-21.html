@@ -1,0 +1,614 @@
+<header>
+  <span class="label">Édition hebdomadaire · semaine du lundi 14 au dimanche 20 décembre 2026</span>
+  <h1>Veille Anesth-Réa</h1>
+  <div class="mast-meta">
+    <span>Publiée le lundi 21 décembre 2026</span>
+    <span>30 articles</span>
+    <span>Lecture ≈ 35 min</span>
+  </div>
+  <p class="lede">Semaine dominée par deux grands essais du Lancet. REMAP-CAP ne trouve aucun bénéfice à l'oséltamivir chez le grippé de réanimation, avec même un signal de surmortalité, et PEITHO-3 n'apporte pas d'argument pour la thrombolyse à demi-dose dans l'embolie pulmonaire de risque intermédiaire. Un essai français aux urgences (INSAKA) montre que l'association insuline-glucose et salbutamol fait mieux baisser la kaliémie que chacun des deux seuls. Au bloc, une méta-analyse de 385 essais ne départage pas TIVA et halogénés sur la mortalité, et le consensus ICAROS recommande l'anesthésie périmédullaire pour la fracture de hanche. Une méta-analyse de 39 essais conforte la décontamination digestive sélective. Bibliothèque de recommandations inchangée.</p>
+  <div class="legend">
+    <span><span class="stars">★★★</span> à lire en entier</span>
+    <span><span class="stars">★★☆</span> abstract et discussion</span>
+    <span><span class="stars">★☆☆</span> à connaître</span>
+  </div>
+</header>
+
+<nav class="toc" aria-label="Sections">
+  <a href="#ne-pas-rater">À ne pas rater</a>
+  <a href="#rea">Réanimation</a>
+  <a href="#anesth">Anesthésie</a>
+  <a href="#peri">Périopératoire</a>
+  <a href="#nutrition">Nutrition</a>
+  <a href="#autres">Autres</a>
+  <a href="#recherches">Recherches</a>
+</nav>
+
+<p class="caveat">Chaque fiche est rédigée d'après l'abstract (PubMed) ; aucun texte intégral n'a pu être lu (page du Lancet inaccessible). Pour REMAP-CAP, des sources secondaires (Critical Care Reviews, communiqués universitaires) ont aussi été consultées. Quelques articles mis en ligne avant le 14 décembre n'ont été indexés dans PubMed que cette semaine : leur date de mise en ligne est indiquée sur la fiche. Les DOI fournis par PubMed ont été vérifiés auprès de Crossref ; quand ils ne correspondaient pas à l'article, seul le lien PubMed est donné. Vérifie les chiffres dans l'article original avant de les citer.</p>
+
+<section class="must" id="ne-pas-rater">
+  <span class="label" style="color: var(--must-ink)">🚨 À ne surtout pas rater</span>
+  <h2>Les trois lectures de la semaine</h2>
+  <ol>
+    <li><strong><a href="#remap-osel">REMAP-CAP, oséltamivir (Lancet)</a></strong> : 442 grippés graves sous suppléance d'organe. Mortalité à J90 de 20 % (5 jours) et 19 % (10 jours) sous oséltamivir contre 14 % sans antiviral ; probabilité de surmortalité de 98 %. Premier essai randomisé chez le patient de réanimation : l'oséltamivir systématique n'y a plus de justification démontrée.</li>
+    <li><strong><a href="#peitho3">PEITHO-3 (Lancet)</a></strong> : 798 embolies pulmonaires de risque intermédiaire avec un critère de gravité clinique. Altéplase à demi-dose ou placebo : décès, décompensation ou récidive à J30 chez 4 % contre 5 % (p = 0,29), mais 6 hémorragies graves contre 0. L'anticoagulation seule reste la règle ; la thrombolyse se garde pour la décompensation.</li>
+    <li><strong><a href="#insaka">INSAKA (JAMA Intern Med)</a></strong> : essai français, 13 services d'urgence, 398 hyperkaliémies. À 60 min, baisse de 0,8 mEq/L avec le salbutamol, 1,1 avec l'insuline-glucose et 1,3 avec l'association. Associer les deux traitements devient le choix par défaut.</li>
+  </ol>
+</section>
+
+<!-- ENCART RECOS DE LA SEMAINE : à insérer ici UNIQUEMENT s'il y a eu cette semaine une nouvelle reco ou une mise à jour
+     (mêmes entrées que celles ajoutées au champ "nouveautes" de recos.json). Modèle :
+<section class="news" id="recos-semaine">
+  <span class="label">🆕 Recos : nouveautés de la semaine</span>
+  <ul>
+    <li><span class="tag maj">Mise à jour</span> <strong><a href="URL">Titre de la reco</a></strong> (SFAR · 2026) : ce qui change, en une ou deux phrases.</li>
+    <li><span class="tag new">Nouvelle</span> <strong><a href="URL">Titre</a></strong> (SRLF · 2026) : objet et message principal en une phrase.</li>
+  </ul>
+  <p class="note"><a href="#recos">Voir toutes les nouveautés dans l'onglet Recommandations</a></p>
+</section>
+-->
+
+<!-- ================= RÉANIMATION ================= -->
+<section id="rea">
+  <div class="sec-head">
+    <span class="label">Section · 13 articles</span>
+    <h2>Réanimation</h2>
+  </div>
+
+  <article class="paper" id="remap-osel">
+    <div class="kicker">
+      <div class="chips"><span class="chip must-chip">À ne pas rater</span><span class="chip rea">Grippe</span><span class="chip rea">Antiviraux</span></div>
+      <span class="stars" aria-label="3 étoiles sur 3">★★★</span>
+    </div>
+    <h3>REMAP-CAP : l'oséltamivir n'aide pas le grippé de réanimation, et pourrait lui nuire</h3>
+    <p class="orig">Oseltamivir for critically ill patients with influenza (REMAP-CAP): an open-label, randomised, controlled, adaptive platform trial</p>
+    <div class="meta"><span>Lancet</span><span>16 déc. 2026</span><span>Essai randomisé multicentrique ouvert, plateforme adaptative bayésienne (139 centres, 18 pays)</span><span>n = 442</span></div>
+    <p>Patients de 12 ans et plus, grippe confirmée, sous suppléance respiratoire ou cardiovasculaire (2020–2026). Oséltamivir 5 jours (162), 10 jours (156) ou aucun antiviral (124). Arrêt à une analyse intermédiaire programmée : les deux durées franchissent le seuil d'infériorité. Mortalité à J90 : 20 % (5 jours) et 19 % (10 jours) contre 14 % sans antiviral ; OR ajusté 2,13 (ICr95 1,03–4,52) et 2,17 (1,05–4,64) ; probabilité de surmortalité 98,0 % et 98,2 %. Pas de différence d'effets indésirables attribuables.</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Premier essai randomisé de l'oséltamivir chez le patient de réanimation, question jamais testée malgré un usage universel.</li><li>Plateforme internationale rodée, critère de mortalité à J90, deux durées testées.</li><li>Résultat cohérent entre les deux bras oséltamivir.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Effectif modeste (442) et intervalles de crédibilité larges : l'ampleur du « préjudice » est très incertaine, et les auteurs eux-mêmes appellent à la prudence sur ce signal.</li><li>Ouvert ; délai depuis les symptômes, type de virus et antiviraux reçus hors protocole non détaillés dans l'abstract.</li><li>Recrutement étalé sur six saisons, en partie pendant la COVID-19.</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>Ne débute plus l'oséltamivir par réflexe chez le grippé de réanimation ; les investigateurs le déconseillent en initiation systématique, sans remettre en cause son intérêt dans les formes moins graves.</p></div>
+    <p class="src"><a href="https://doi.org/10.1016/S0140-6736(26)02249-X">DOI</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43198583/">PubMed 43198583</a></p>
+  </article>
+
+  <article class="paper" id="peitho3">
+    <div class="kicker">
+      <div class="chips"><span class="chip must-chip">À ne pas rater</span><span class="chip rea">Embolie pulmonaire</span><span class="chip rea">Thrombolyse</span></div>
+      <span class="stars" aria-label="3 étoiles sur 3">★★★</span>
+    </div>
+    <h3>PEITHO-3 : l'altéplase à demi-dose ne fait pas mieux que le placebo dans l'embolie pulmonaire de risque intermédiaire</h3>
+    <p class="orig">Reduced-dose intravenous thrombolysis for acute intermediate-risk pulmonary embolism (PEITHO-3): an international, randomised, double-blind, placebo-controlled trial</p>
+    <div class="meta"><span>Lancet</span><span>14 déc. 2026</span><span>Essai randomisé multicentrique en double aveugle contre placebo (58 hôpitaux, 10 pays dont la France)</span><span>n = 798</span></div>
+    <p>Dilatation du VD (VD/VG &gt; 1) avec troponine élevée et au moins un critère de gravité clinique (PAS &lt; 110 mmHg, polypnée ou hypoxémie, insuffisance cardiaque chronique). Altéplase 0,6 mg/kg (50 mg au maximum) en 15 min ou placebo, anticoagulation dans les deux bras. Décès, décompensation hémodynamique ou récidive symptomatique à J30 : 4 % (14/399) contre 5 % (20/399) ; différence ajustée −1,5 point (IC95 −4,3 à 1,3), p = 0,29. Hémorragies fatales ou graves : 6/395 contre 0/400, dont 2 hémorragies intracrâniennes. Événements moins fréquents que prévu.</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Double aveugle, adjudication indépendante, essai académique.</li><li>Population mieux sélectionnée que dans PEITHO (critère clinique de gravité en plus).</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Taux d'événements bas : puissance insuffisante pour exclure un bénéfice modeste.</li><li>Hémorragies graves rares en nombre absolu, OR très imprécis (IC95 0,82–217).</li><li>Thrombolyse de sauvetage autorisée en cas de décompensation, ce qui dilue la différence.</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>Dans l'EP de risque intermédiaire, garde l'anticoagulation seule et une surveillance rapprochée ; la thrombolyse (pleine dose ou réduite) reste réservée à la décompensation hémodynamique.</p></div>
+    <p class="src"><a href="https://doi.org/10.1016/S0140-6736(26)02412-8">DOI</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43186684/">PubMed 43186684</a></p>
+  </article>
+
+  <article class="paper" id="insaka">
+    <div class="kicker">
+      <div class="chips"><span class="chip must-chip">À ne pas rater</span><span class="chip fr">Étude française</span><span class="chip rea">Hyperkaliémie</span><span class="chip rea">Urgences</span></div>
+      <span class="stars" aria-label="3 étoiles sur 3">★★★</span>
+    </div>
+    <h3>INSAKA : contre l'hyperkaliémie, l'association insuline-glucose et salbutamol fait mieux que chacun seul</h3>
+    <p class="orig">Acute Treatment of Hyperkalemia in the Emergency Department: A Randomized Clinical Trial</p>
+    <div class="meta"><span>JAMA Intern Med</span><span>14 déc. 2026</span><span>Essai randomisé multicentrique ouvert à trois bras (13 services d'urgence français)</span><span>n = 398 analysés</span></div>
+    <p>Adultes avec K⁺ ≥ 5,5 mEq/L (seuil abaissé de 6,0 en cours d'essai), âge médian 76 ans, kaliémie médiane 6,2. Salbutamol nébulisé 10 mg, insuline 10 UI avec 500 mL de glucosé 10 %, ou les deux, en 30 min. Baisse moyenne à 60 min : 0,8 (salbutamol), 1,1 (insuline-glucose) et 1,3 mEq/L (association). Association contre salbutamol : différence 0,44 mEq/L (IC95 0,28–0,59) ; contre insuline-glucose : 0,22 (0,06–0,39 ; p = 0,008). Moins d'hyperglycémie sous salbutamol seul ; pas d'autre différence notable d'effets indésirables.</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Essai pragmatique multicentrique français, trois stratégies d'usage courant comparées directement.</li><li>Doses et durées simples, reproductibles.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Critère biologique à 60 min, pas de critère clinique (arythmies, recours à la dialyse) en principal.</li><li>Ouvert ; seuil d'inclusion modifié en cours d'essai (hyperkaliémies plus modérées).</li><li>Gain de l'association sur l'insuline seule modeste (0,2 mEq/L).</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>Pour une hyperkaliémie menaçante, associe d'emblée insuline-glucose et salbutamol nébulisé, sans oublier le calcium si l'ECG est modifié et la surveillance glycémique.</p></div>
+    <p class="src"><a href="https://pubmed.ncbi.nlm.nih.gov/43185201/">PubMed 43185201</a></p>
+  </article>
+
+  <article class="paper">
+    <div class="kicker">
+      <div class="chips"><span class="chip rea">Infections nosocomiales</span><span class="chip rea">Décontamination digestive</span></div>
+      <span class="stars" aria-label="3 étoiles sur 3">★★★</span>
+    </div>
+    <h3>Décontamination digestive sélective : moins de décès, de bactériémies et de PAVM, sans signal de résistance</h3>
+    <p class="orig">Impact of gut decontamination strategies on the clinical, microbiological, and ecological outcomes of patients with critical illness requiring mechanical ventilation: a systematic review and meta-analysis</p>
+    <div class="meta"><span>Can J Anaesth</span><span>16 déc. 2026</span><span>Revue systématique et méta-analyse (39 essais randomisés, 24 cohortes écologiques)</span><span>n = 37 449 (essais)</span></div>
+    <p>Décontamination digestive sélective (DDS) ou oropharyngée chez les patients ventilés. Mortalité hospitalière : RR 0,92 (IC95 0,86–0,97 ; certitude modérée), bénéfice porté par les schémas avec antibiotique IV. Bactériémies : RR 0,68 (0,57–0,80 ; certitude élevée). PAVM : RR 0,44 (0,35–0,54). Durée de ventilation −0,91 jour. Antibiothérapie curative : RR 0,63. Pas d'augmentation des résistances à l'échelle du patient ou du service (certitude faible à modérée).</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Synthèse exhaustive (recherche jusqu'en octobre 2025), GRADE, protocole enregistré.</li><li>Volet écologique sur plus de 380 000 patients.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Essais anciens et hétérogènes (schémas, écologie locale), souvent ouverts.</li><li>Données de résistance de certitude faible ; pertinence discutable dans les services à forte prévalence de BMR.</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>La DDS avec antibiotique IV reste une option défendable chez le patient ventilé plus de 48 h, à condition d'une surveillance écologique du service.</p></div>
+    <p class="src"><a href="https://pubmed.ncbi.nlm.nih.gov/43199739/">PubMed 43199739</a></p>
+  </article>
+
+  <article class="paper">
+    <div class="kicker">
+      <div class="chips"><span class="chip rea">BMR</span><span class="chip rea">Hygiène</span></div>
+      <span class="stars" aria-label="2 étoiles sur 3">★★☆</span>
+    </div>
+    <h3>SIMoN : abandonner les précautions contact pour les BGN multirésistants n'est pas non inférieur</h3>
+    <p class="orig">Contact precautions versus standard precautions to prevent transmission of multidrug-resistant Gram-negative bacteria in intensive care units: a prospective multicentre non-inferiority before-after trial</p>
+    <div class="meta"><span>Clin Microbiol Infect</span><span>15 déc. 2026</span><span>Essai avant-après multicentrique de non-infériorité (39 réanimations allemandes)</span><span>n = 156 775</span></div>
+    <p>Précautions contact pour les porteurs de BGN multirésistants, puis précautions standard renforcées (2019–2023). Incidence de colonisation ou d'infection acquise : IRR 1,18 (IC90 1,05–1,33) avec les précautions standard ; la non-infériorité (marge 30 %) n'est pas démontrée. Cela représente environ une colonisation de plus par service et par an ; 318 jours d'isolement pour éviter une colonisation. Infections acquises inchangées (IRR 0,88 ; 0,64–1,21).</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Effectif considérable, critère prédéfini et enregistré.</li><li>Quantifie l'effet absolu, souvent ignoré dans ce débat.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Plan avant-après : tendances temporelles et COVID-19 possibles facteurs de confusion.</li><li>Effet très variable selon les centres ; coûts et préjudices de l'isolement non mesurés.</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>Les précautions contact gardent un petit effet protecteur ; la décision de les lever doit tenir compte de l'épidémiologie locale des BGN multirésistants.</p></div>
+    <p class="src"><a href="https://doi.org/10.1016/j.cmi.2026.12.009">DOI</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43192764/">PubMed 43192764</a></p>
+  </article>
+
+  <article class="paper">
+    <div class="kicker">
+      <div class="chips"><span class="chip rea">ECMO VV</span><span class="chip rea">SDRA</span></div>
+      <span class="stars" aria-label="2 étoiles sur 3">★★☆</span>
+    </div>
+    <h3>Mise sous ECMO veino-veineuse : baisser modérément la pression motrice, sans réduire la PEEP</h3>
+    <p class="orig">Ventilator adjustments during VV-ECMO initiation and their association with mortality in ARDS</p>
+    <div class="meta"><span>Am J Respir Crit Care Med</span><span>18 déc. 2026</span><span>Cohorte rétrospective monocentrique (2007–2025)</span><span>n = 484</span></div>
+    <p>Réglages comparés dans les 6 h avant et après la canulation. Baisse médiane de la pression motrice de 5,0 cmH₂O et de la fréquence de 5/min ; PEEP inchangée. Relation en U : une baisse modérée de la pression motrice (nadir −5,4 cmH₂O) est associée à une mortalité plus basse (p = 0,006). Une baisse de PEEP pourrait être associée à une mortalité plus haute (p = 0,018). Fréquence et puissance mécanique : pas d'association.</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Grand effectif pour un centre ECMO, analyse non linéaire des ajustements.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Rétrospectif et monocentrique sur 18 ans : pratiques changeantes, confusion par la gravité.</li><li>Les auteurs eux-mêmes jugent les résultats générateurs d'hypothèses.</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>À la mise sous ECMO VV, vise une ventilation ultraprotectrice raisonnable (baisse d'environ 5 cmH₂O de la pression motrice) en maintenant la PEEP.</p></div>
+    <p class="src"><a href="https://doi.org/10.1093/ajrccm/aamag681">DOI</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43212754/">PubMed 43212754</a></p>
+  </article>
+
+  <article class="paper">
+    <div class="kicker">
+      <div class="chips"><span class="chip rea">Sevrage ventilatoire</span><span class="chip rea">VNI</span><span class="chip rea">Physiologie</span></div>
+      <span class="stars" aria-label="2 étoiles sur 3">★★☆</span>
+    </div>
+    <h3>Après extubation à haut risque, la réponse à la VNI et à l'OHD dépend de l'effort et de l'élastance mesurés en fin d'épreuve</h3>
+    <p class="orig">Heterogeneous response to noninvasive ventilation and high-flow nasal cannula after extubation in high-risk patients: a prospective, observational physiological study</p>
+    <div class="meta"><span>Anesthesiology</span><span>17 déc. 2026</span><span>Étude physiologique prospective, alternance VNI/OHD par périodes de 12 h</span><span>n = 55</span></div>
+    <p>Patients hypoxémiques à haut risque, pression œsophagienne monitorée. Pocc et élastance dynamique mesurées en fin d'épreuve de VS. La VNI réduit l'effort (ΔPes jusqu'à −2,9 cmH₂O) et la fréquence (jusqu'à −9/min) par rapport à l'OHD, d'autant plus que la Pocc de fin d'épreuve est élevée. En contrepartie, la pression transpulmonaire dynamique est toujours plus haute sous VNI (jusqu'à +5,9 cmH₂O). Échec d'extubation chez 18 %, associé à une Pocc et une élastance plus élevées.</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Plan croisé chez le même patient, mesures œsophagiennes.</li><li>Propose des marqueurs simples pour individualiser le support.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>55 patients, relations non linéaires exploratoires.</li><li>Aucun critère clinique comparé entre supports.</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>Une Pocc élevée en fin d'épreuve plaide pour la VNI prophylactique ; garde en tête qu'elle augmente le stress pulmonaire.</p></div>
+    <p class="src"><a href="https://doi.org/10.1097/ALN.0000000000006533">DOI</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43202712/">PubMed 43202712</a></p>
+  </article>
+
+  <article class="paper">
+    <div class="kicker">
+      <div class="chips"><span class="chip rea">Grippe</span><span class="chip rea">Antiviraux</span></div>
+      <span class="stars" aria-label="1 étoile sur 3">★☆☆</span>
+    </div>
+    <h3>STAR : ajouter l'arbidol à l'oséltamivir n'accélère pas l'amélioration de la grippe grave</h3>
+    <p class="orig">Combining arbidol (umifenovir) with oseltamivir in patients with respiratory failure caused by severe influenza (STAR): a randomized, double-blind, placebo-controlled trial</p>
+    <div class="meta"><span>Clin Microbiol Infect</span><span>18 déc. 2026</span><span>Essai randomisé multicentrique en double aveugle contre placebo</span><span>n = 197 analysés</span></div>
+    <p>Grippe grave avec SpO₂ ≤ 94 % en air ambiant, 16 ans et plus. Arbidol plus oséltamivir ou oséltamivir seul pendant 7 jours. Délai médian d'amélioration clinique : 11 contre 10 jours (p = 0,41). Mortalité à J28 : 7,2 % contre 7,0 %. Moins d'infections secondaires sous arbidol (11,3 % contre 25,0 %), critère secondaire.</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Double aveugle contre placebo.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Patients hospitalisés peu graves (mortalité 7 %) ; arbidol indisponible en France.</li><li>Résultat sur les surinfections exploratoire.</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>Pas de place pour les associations d'antiviraux dans la grippe grave ; à lire en regard de REMAP-CAP.</p></div>
+    <p class="src"><a href="https://doi.org/10.1016/j.cmi.2026.11.043">DOI</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43211831/">PubMed 43211831</a></p>
+  </article>
+
+  <article class="paper">
+    <div class="kicker">
+      <div class="chips"><span class="chip rea">TIH</span><span class="chip rea">Hémostase</span></div>
+      <span class="stars" aria-label="2 étoiles sur 3">★★☆</span>
+    </div>
+    <h3>Thrombopénie induite par l'héparine en réanimation : l'algorithme TORADI-HIT fait mieux que le 4T et l'algorithme ASH</h3>
+    <p class="orig">Prospective diagnostic assessment of heparin-induced thrombocytopenia in critically ill patients: performance of the TORADI-HIT algorithm</p>
+    <div class="meta"><span>Chest</span><span>17 déc. 2026</span><span>Analyse secondaire d'une cohorte diagnostique prospective multicentrique (8 centres suisses)</span><span>n = 473</span></div>
+    <p>Patients de réanimation avec suspicion de TIH (anticorps anti-PF4/héparine demandés), 69 % de sepsis. TIH confirmée par test d'activation plaquettaire (HIPA) chez 7,8 %. L'algorithme TORADI-HIT (apprentissage automatique associant variables cliniques et immunodosage chimiluminescent rapide) obtient une AUC de 0,97 (IC95 0,94–0,99) ; faux négatifs 8,1 %, faux positifs 6,9 %. Algorithme ASH : 13,5 % de faux négatifs et 9,2 % de faux positifs.</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Référence fonctionnelle (HIPA), population de réanimation où le score 4T est peu fiable.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Peu de TIH confirmées (environ 37) : estimations fragiles.</li><li>Dépend d'un immunodosage précis ; validation externe hors Suisse nécessaire.</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>En réanimation, ne te fie pas au 4T seul ; un immunodosage quantitatif rapide intégré à un algorithme évite autant les retards que les arrêts injustifiés d'héparine.</p></div>
+    <p class="src"><a href="https://doi.org/10.1016/j.chest.2026.12.014">DOI</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43205579/">PubMed 43205579</a></p>
+  </article>
+
+  <article class="paper">
+    <div class="kicker">
+      <div class="chips"><span class="chip rea">Choc cardiogénique</span><span class="chip rea">Ventricule droit</span></div>
+      <span class="stars" aria-label="1 étoile sur 3">★☆☆</span>
+    </div>
+    <h3>Choc cardiogénique : la dysfonction VD ne pèse sur le pronostic qu'en présence d'une vasoplégie</h3>
+    <p class="orig">Vasodilation Modifies the Association Between Right Ventricular Dysfunction and Mortality in Cardiogenic Shock</p>
+    <div class="meta"><span>Shock</span><span>16 déc. 2026</span><span>Cohorte rétrospective monocentrique avec cathétérisme droit (2015–2022)</span><span>n = 746</span></div>
+    <p>Dysfonction VD définie par un PAPi &lt; 1, vasoplégie par une dose d'équivalent noradrénaline ≥ 0,2 µg/kg/min. Décès à J14 : 15,9 % sans aucune des deux anomalies, 14,3 % avec dysfonction VD seule, 35,3 % avec vasoplégie seule, 49,0 % avec les deux. Sans vasoplégie, la dysfonction VD n'est pas associée à la mortalité (SHR 0,87) ; avec vasoplégie, SHR 1,86 (IC95 1,15–2,99). Interaction significative.</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Hémodynamique invasive, modèle à risques compétitifs (assistance, greffe).</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Monocentrique, rétrospectif, seuils dichotomiques.</li><li>Dose de vasopresseur, marqueur à la fois de vasoplégie et de gravité.</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>Dans le choc cardiogénique, l'association dysfonction VD et besoins élevés en vasopresseurs signe un phénotype à haut risque qui doit faire discuter tôt une assistance.</p></div>
+    <p class="src"><a href="https://doi.org/10.1097/SHK.0000000000002977">DOI</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43197927/">PubMed 43197927</a></p>
+  </article>
+
+  <article class="paper">
+    <div class="kicker">
+      <div class="chips"><span class="chip rea">ACR</span><span class="chip rea">Infections</span></div>
+      <span class="stars" aria-label="1 étoile sur 3">★☆☆</span>
+    </div>
+    <h3>Après un arrêt cardiaque, une pneumonie chez un patient sur trois, souvent à S. aureus</h3>
+    <p class="orig">Infectious complications after cardiac arrest - an observational study of pathogens and antimicrobial treatment</p>
+    <div class="meta"><span>Resuscitation</span><span>15 déc. 2026</span><span>Analyse post hoc de l'essai randomisé TTM2</span><span>n = 1 861</span></div>
+    <p>ACR extrahospitaliers de TTM2. Sepsis ou choc septique chez 10 % (hémocultures pertinentes positives dans 42 % de ces cas), pneumonie chez 35 % (germe pertinent identifié dans 63 %). Staphylococcus aureus est le germe le plus fréquent, les BGN le groupe le plus représenté.</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Grande cohorte internationale avec définitions fixées avant l'essai.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Prélèvements laissés à l'appréciation des centres ; pas de lien avec le pronostic ni l'antibiothérapie dans l'abstract.</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>Si tu traites une pneumonie précoce post-ACR, l'antibiothérapie probabiliste doit couvrir S. aureus sensible et les entérobactéries communautaires.</p></div>
+    <p class="src"><a href="https://doi.org/10.1016/j.resuscitation.2026.111432">DOI</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43192622/">PubMed 43192622</a></p>
+  </article>
+
+  <article class="paper">
+    <div class="kicker">
+      <div class="chips"><span class="chip rea">Sédation</span><span class="chip rea">Halogénés</span></div>
+      <span class="stars" aria-label="1 étoile sur 3">★☆☆</span>
+    </div>
+    <h3>Sédation inhalée en réanimation : beaucoup de méta-analyses, peu de données indépendantes</h3>
+    <p class="orig">Volatile versus intravenous sedation in invasively ventilated adults: An umbrella review of abundant syntheses and sparse independent evidence</p>
+    <div class="meta"><span>J Clin Anesth</span><span>20 déc. 2026</span><span>Revue parapluie (16 revues, 86 études) avec réanalyse</span><span>—</span></div>
+    <p>Aucune revue n'atteint un niveau méthodologique élevé (AMSTAR-2). Mortalité plus élevée sous halogénés dans les essais randomisés (RR 1,18 ; IC95 1,02–1,35), mais un seul essai (sévoflurane dans le SDRA) pèse 78 % de l'analyse. En ajoutant SAVE-ICU (isoflurane), RR 1,08 (0,98–1,20) ; sévoflurane 1,17, isoflurane 1,00. Extubation plus rapide d'environ 90 min, sans autre bénéfice.</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Démonte la redondance des méta-analyses et isole l'essai qui porte le signal.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Ajout de SAVE-ICU post hoc ; certitude faible pour tous les critères.</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>La sédation inhalée n'est ni à généraliser ni à proscrire ; évite le sévoflurane prolongé dans le SDRA modéré à sévère.</p></div>
+    <p class="src"><a href="https://doi.org/10.1016/j.jclinane.2026.112410">DOI</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43217895/">PubMed 43217895</a></p>
+  </article>
+
+  <article class="paper">
+    <div class="kicker">
+      <div class="chips"><span class="chip rea">Corticoïdes</span><span class="chip rea">Sepsis</span><span class="chip rea">SDRA</span></div>
+      <span class="stars" aria-label="1 étoile sur 3">★☆☆</span>
+    </div>
+    <h3>Corticoïdes en réanimation : la feuille de route du sommet OCEAN</h3>
+    <p class="orig">Corticosteroids in Acute Inflammatory Conditions of Critical Illness: An International Summit Report</p>
+    <div class="meta"><span>Am J Respir Crit Care Med</span><span>18 déc. 2026</span><span>Rapport de consensus d'experts (Toronto, décembre 2025)</span><span>Plus de 40 experts</span></div>
+    <p>Plus de 40 investigateurs résument les incertitudes sur les corticoïdes dans le choc septique, la pneumonie communautaire grave et le SDRA : résultats discordants, populations sous-représentées (enfants, immunodéprimés, pays à revenus faibles), molécules, doses et durées rarement comparées. Priorités : comparer les stratégies (fludrocortisone, durée, voie orale) dans les plateformes existantes, critères centrés sur le patient, endotypage par biomarqueurs.</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Synthèse claire des questions ouvertes par les principaux investigateurs du domaine.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Avis d'experts, aucune recommandation clinique.</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>Rien ne change au lit du malade ; utile pour situer les essais à venir (association à la fludrocortisone, durée, endotypes).</p></div>
+    <p class="src"><a href="https://doi.org/10.1093/ajrccm/aamag680">DOI</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43209816/">PubMed 43209816</a></p>
+  </article>
+</section>
+
+<!-- ================= ANESTHÉSIE ================= -->
+<section id="anesth">
+  <div class="sec-head">
+    <span class="label">Section · 8 articles</span>
+    <h2>Anesthésie</h2>
+  </div>
+
+  <article class="paper">
+    <div class="kicker">
+      <div class="chips"><span class="chip anesth">TIVA</span><span class="chip anesth">Halogénés</span><span class="chip anesth">Mortalité</span></div>
+      <span class="stars" aria-label="3 étoiles sur 3">★★★</span>
+    </div>
+    <h3>TIVA ou halogénés : les essais ne départagent pas la mortalité, seule la baisse des NVPO est solide</h3>
+    <p class="orig">Propofol-based Total Intravenous versus Volatile Anesthesia and Mortality after Surgery: A Systematic Review, Meta-analysis, and Trial Sequential Analysis</p>
+    <div class="meta"><span>Anesthesiology</span><span>17 déc. 2026</span><span>Revue systématique et méta-analyse d'essais randomisés, analyses séquentielle et bayésienne</span><span>385 essais, n = 62 300</span></div>
+    <p>Chirurgie non cardiaque : mortalité à J30 rapportée dans 14 essais seulement (5 187 patients, 40 décès), 0,9 % sous TIVA contre 0,6 % sous halogénés ; OR 1,52 (IC95 0,75–3,06), certitude faible. Les essais avec décès représentent 0,9 % de l'effectif nécessaire pour conclure. Chirurgie cardiaque : 1,9 % dans les deux groupes (OR 0,98). NVPO nettement réduits par la TIVA (152 essais ; OR 0,44 ; 0,39–0,49). Complications majeures, délirium, durée de séjour et jours à domicile : pas de différence.</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Synthèse très large (recherche jusqu'en septembre 2026), protocole et plan d'analyse préenregistrés.</li><li>Analyse séquentielle qui chiffre honnêtement l'information manquante.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Mortalité très rare et rapportée par une minorité d'essais : estimation dominée par l'imprécision.</li><li>Hétérogénéité des agents et des populations.</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>Choisis entre TIVA et halogénés selon le risque de NVPO, le terrain et l'impact environnemental ; aucune des deux techniques n'a montré d'effet sur la survie.</p></div>
+    <p class="src"><a href="https://doi.org/10.1097/ALN.0000000000006547">DOI</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43202705/">PubMed 43202705</a></p>
+  </article>
+
+  <article class="paper">
+    <div class="kicker">
+      <div class="chips"><span class="chip anesth">Fracture de hanche</span><span class="chip anesth">Rachianesthésie</span><span class="chip anesth">Consensus</span></div>
+      <span class="stars" aria-label="3 étoiles sur 3">★★★</span>
+    </div>
+    <h3>Fracture de hanche : le consensus ICAROS recommande l'anesthésie périmédullaire</h3>
+    <p class="orig">Neuraxial vs. general anaesthesia for patients undergoing hip fracture surgery: recommendations from the International Consensus on Anaesthesia-Related Outcomes after Surgery (ICAROS) Group, based on a systematic review and meta-analysis</p>
+    <div class="meta"><span>Anaesthesia</span><span>15 déc. 2026</span><span>Revue systématique et méta-analyse (38 essais, 95 études observationnelles) puis Delphi à 71 experts</span><span>n = 9 749 (essais) ; 1,4 million (observationnel)</span></div>
+    <p>Essais randomisés : moins d'insuffisance rénale aiguë (OR 0,54 ; IC95 0,36–0,82), de pneumonies (0,56), de TVP (0,26) et de saignement (−109 mL) avec l'anesthésie périmédullaire. Données observationnelles : mortalité hospitalière OR 0,78 (0,72–0,84), à J30 0,93, moins d'insuffisance respiratoire, de sepsis, de délirium (0,90) et de transfusion. L'anesthésie générale n'est favorisée sur aucun critère. Recommandation : périmédullaire en première intention en l'absence de contre-indication et si les moyens le permettent.</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Synthèse exhaustive, GRADE, panel international large.</li><li>Distingue clairement les niveaux de preuve randomisé et observationnel.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Bénéfice sur la mortalité porté par les données observationnelles (biais d'indication probable) ; les essais n'en montrent pas.</li><li>Sédation associée à la rachianesthésie et protocoles d'AG très variables.</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>Pour la fracture du col, la rachianesthésie (avec sédation légère et bloc fémoral ou PENG) reste la technique de choix, sans en faire un dogme si elle retarde la chirurgie.</p></div>
+    <p class="src"><a href="https://doi.org/10.1111/anae.70465">DOI</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43189071/">PubMed 43189071</a></p>
+  </article>
+
+  <article class="paper">
+    <div class="kicker">
+      <div class="chips"><span class="chip anesth">ALR</span><span class="chip anesth">Épaule</span><span class="chip anesth">Diaphragme</span></div>
+      <span class="stars" aria-label="2 étoiles sur 3">★★☆</span>
+    </div>
+    <h3>Arthroscopie d'épaule : le bloc rétroclaviculaire épargne le diaphragme sans perte d'analgésie</h3>
+    <p class="orig">Retroclavicular Brachial Plexus Block without Concomitant Suprascapular Nerve Block versus Interscalene Block for Arthroscopic Shoulder Surgery: A Randomised Noninferiority Trial</p>
+    <div class="meta"><span>Anaesth Crit Care Pain Med</span><span>17 déc. 2026</span><span>Essai randomisé de non-infériorité (Chine)</span><span>n = 88</span></div>
+    <p>Bloc rétroclaviculaire (25 mL de ropivacaïne 0,5 %) ou interscalénique (15 mL), tous deux suivis d'un bloc cervical intermédiaire (5 mL). Paralysie hémidiaphragmatique à 30 min : 15,9 % contre 97,7 % (RR 0,16 ; IC95 0,08–0,32). Pire douleur au repos sur 24 h : 2,5 contre 3,0, différence médiane 0 (IC95 −1 à 0), non-infériorité démontrée (marge 1 point). Paralysie complète encore chez 9,1 % après bloc rétroclaviculaire.</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Double critère pertinent (diaphragme et douleur), évaluation échographique.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Petit effectif, monocentrique ; aveugle non précisé dans l'abstract.</li><li>Volumes différents entre les bras ; bloc cervical intermédiaire ajouté dans les deux.</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>Chez l'insuffisant respiratoire opéré de l'épaule, le bloc rétroclaviculaire avec bloc cervical intermédiaire est une alternative à l'interscalénique, sans garantie absolue d'épargne diaphragmatique.</p></div>
+    <p class="src"><a href="https://doi.org/10.1016/j.accpm.2026.102026">DOI</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43205833/">PubMed 43205833</a></p>
+  </article>
+
+  <article class="paper">
+    <div class="kicker">
+      <div class="chips"><span class="chip anesth">Diabète</span><span class="chip anesth">Gliflozines</span></div>
+      <span class="stars" aria-label="2 étoiles sur 3">★★☆</span>
+    </div>
+    <h3>Gliflozines et acidocétose postopératoire : un risque multiplié, mais très rare en valeur absolue</h3>
+    <p class="orig">Association Between Sodium Glucose Cotransporter 2 Inhibitors and Postoperative Ketoacidosis: A Retrospective Cohort and Case-Control Study</p>
+    <div class="meta"><span>Anesth Analg</span><span>16 déc. 2026</span><span>Cohorte populationnelle rétrospective et cas-témoins (21 centres, Californie)</span><span>n = 1 653 266 interventions</span></div>
+    <p>Acidocétose postopératoire (trou anionique &gt; 12 et cétones détectables) après chirurgie programmée : 0,092 % au total. Incidence estimée 0,28 % chez les patients sous gliflozine contre 0,11 % sans. Prescription de gliflozine : OR ajusté 2,50 (IC95 1,98–3,16) ; poursuite préopératoire : OR 3,06 (1,69–5,57). Risque très bas en endoscopie, en ophtalmologie et pour les gestes antalgiques.</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Effectif énorme, données réelles, chiffre enfin le risque absolu.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Définition biologique large (cétones détectables), sans gravité clinique.</li><li>Rétrospectif ; observance de l'arrêt non vérifiable.</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>Continue à suspendre les gliflozines avant la chirurgie majeure, mais ne reporte pas un geste mineur ou une endoscopie pour un arrêt incomplet.</p></div>
+    <p class="src"><a href="https://doi.org/10.1213/ANE.0000000000008498">DOI</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43198076/">PubMed 43198076</a></p>
+  </article>
+
+  <article class="paper">
+    <div class="kicker">
+      <div class="chips"><span class="chip fr">Étude française</span><span class="chip anesth">Obstétrique</span><span class="chip anesth">Césarienne</span></div>
+      <span class="stars" aria-label="2 étoiles sur 3">★★☆</span>
+    </div>
+    <h3>Une femme sur quatre a mal au début d'une césarienne en cours de travail</h3>
+    <p class="orig">Incidence and risk factors for pain during intrapartum caesarean delivery: A national population-based study</p>
+    <div class="meta"><span>Eur J Anaesthesiol</span><span>17 déc. 2026</span><span>Étude populationnelle (Enquête nationale périnatale 2021)</span><span>n = 1 201</span></div>
+    <p>Douleur modérée à sévère (EN ≥ 4) au début de la césarienne chez 25,2 % (IC95 22,8–27,8). Par rapport à une extension de péridurale efficace : anesthésie générale d'emblée sans tentative périmédullaire, OR 3,71 ; extension d'une péridurale inefficace, OR 2,81 (1,87–4,23). Autres facteurs : faible littératie en santé (OR 2,00), faible niveau d'études, maternité de moins de 3 500 accouchements par an.</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Échantillon national représentatif, données françaises récentes.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Douleur déclarée a posteriori ; pas de détail sur les doses d'extension.</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>Une péridurale de travail médiocre doit être refaite tôt plutôt qu'étendue en urgence ; suis la fiche SFAR « insuffisance d'analgésie au cours de la césarienne ».</p></div>
+    <p class="src"><a href="https://doi.org/10.1097/EJA.0000000000002562">DOI</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43202464/">PubMed 43202464</a></p>
+  </article>
+
+  <article class="paper">
+    <div class="kicker">
+      <div class="chips"><span class="chip anesth">ALR</span><span class="chip anesth">Douleur de rebond</span></div>
+      <span class="stars" aria-label="1 étoile sur 3">★☆☆</span>
+    </div>
+    <h3>Eskétamine en périnerveux : moins de douleur de rebond après bloc supraclaviculaire</h3>
+    <p class="orig">Effect of different modes of administration of esketamine on the incidence of rebound pain upon cessation of supraclavicular brachial plexus block: A randomised controlled trial</p>
+    <div class="meta"><span>Anaesth Crit Care Pain Med</span><span>19 déc. 2026</span><span>Essai randomisé monocentrique en double aveugle à trois bras (Chine)</span><span>n = 270</span></div>
+    <p>Chirurgie de fracture distale du membre supérieur. Ropivacaïne 0,33 % (20 mL) avec eskétamine périnerveuse 0,4 mg/kg, eskétamine IV 0,2 mg/kg ou sérum salé. Douleur de rebond (EN ≥ 7) à 24 h : 27,8 % contre 46,7 % pour le contrôle (RR 0,59 ; IC95 0,39–0,88) ; voie IV 38,9 % (non significatif). Bloc plus rapide et plus long avec la voie périnerveuse (bloc sensitif 598 contre 348 min).</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Double aveugle, trois bras dont la voie IV pour distinguer effet local et systémique.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Eskétamine périnerveuse hors AMM, neurotoxicité locale non évaluée.</li><li>Monocentrique ; prolongation du bloc qui décale simplement la douleur ?</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>Pas d'eskétamine périnerveuse en pratique courante ; préviens la douleur de rebond par une analgésie systémique programmée avant la levée du bloc.</p></div>
+    <p class="src"><a href="https://doi.org/10.1016/j.accpm.2026.102039">DOI</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43216806/">PubMed 43216806</a></p>
+  </article>
+
+  <article class="paper">
+    <div class="kicker">
+      <div class="chips"><span class="chip anesth">Pédiatrie</span><span class="chip anesth">Intubation</span></div>
+      <span class="stars" aria-label="1 étoile sur 3">★☆☆</span>
+    </div>
+    <h3>Pression laryngée externe chez l'enfant : une bonne vue ne garantit pas une intubation réussie</h3>
+    <p class="orig">External Laryngeal Manipulation and First-Attempt Tracheal Intubation Success in Pediatric Anesthesia: An Analysis of the Japan Pediatric Difficult Airway in Anesthesia Registry</p>
+    <div class="meta"><span>Anesth Analg</span><span>16 déc. 2026</span><span>Registre prospectif multicentrique (12 centres, Japon)</span><span>n = 18 907 intubations</span></div>
+    <p>Manœuvre laryngée externe dans 14,5 % des intubations, associée à moins de succès à la première tentative (différence ajustée −11,4 % ; −3,5 % après ajustement sur la vue obtenue). Même avec une vue POGO 76–100 %, succès 87,1 % contre 93,9 % ; l'excès d'échecs tient au passage de la sonde vers la glotte (6,5 % contre 1,7 %).</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Registre exhaustif, très grand effectif pédiatrique.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Confusion par l'indication majeure : la vue avant manœuvre n'est pas connue (les auteurs le soulignent).</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>Quand tu as besoin d'une pression laryngée chez l'enfant, prépare d'emblée un mandrin ou un guide pour diriger la sonde.</p></div>
+    <p class="src"><a href="https://pubmed.ncbi.nlm.nih.gov/43198075/">PubMed 43198075</a></p>
+  </article>
+
+  <article class="paper">
+    <div class="kicker">
+      <div class="chips"><span class="chip anesth">SSPI</span><span class="chip anesth">NVPO</span></div>
+      <span class="stars" aria-label="1 étoile sur 3">★☆☆</span>
+    </div>
+    <h3>Icesthesia : l'esquimau en SSPI n'accélère pas la sortie</h3>
+    <p class="orig">Chilling effects of ice lolly consumption after anaesthesia (Icesthesia): cluster randomised, single blind trial</p>
+    <div class="meta"><span>BMJ (numéro de Noël)</span><span>14 déc. 2026</span><span>Essai randomisé en grappes par journée, monocentrique (Munich)</span><span>n = 3 220</span></div>
+    <p>Glace à l'orange proposée en SSPI les jours d'intervention (55 jours) ou non (53 jours), patients de 2 ans et plus. Délai jusqu'à la décision de sortie : 92 contre 90 min (différence 1,4 min ; IC95 −4,4 à 7,3). En exploratoire, moins d'antiémétiques les jours avec glace (81,0 % contre 85,3 % ; OR 0,73). Pas de différence de nausées, douleur ou délirium.</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Vrai essai pragmatique, bien conduit, grand effectif.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Monocentrique ; résultat sur les antiémétiques exploratoire.</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>Une glace en SSPI fait plaisir mais ne raccourcit pas le séjour ; lecture de fin d'année.</p></div>
+    <p class="src"><a href="https://doi.org/10.1136/bmj-2026-101491">DOI</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43187193/">PubMed 43187193</a></p>
+  </article>
+</section>
+
+<!-- ================= PÉRIOPÉRATOIRE ET TRANSVERSAL ================= -->
+<section id="peri">
+  <div class="sec-head">
+    <span class="label">Section · 5 articles</span>
+    <h2>Périopératoire et transversal</h2>
+  </div>
+
+  <article class="paper">
+    <div class="kicker">
+      <div class="chips"><span class="chip peri">Infection du site opératoire</span><span class="chip peri">Antibiotiques locaux</span></div>
+      <span class="stars" aria-label="2 étoiles sur 3">★★☆</span>
+    </div>
+    <h3>BREAST-AB : l'irrigation antibiotique de la loge réduit les déposes de prothèse mammaire</h3>
+    <p class="orig">Local antibiotic irrigation versus saline to prevent implant infection after breast reconstruction (BREAST-AB): a multicentre, randomised, double-blind, partly within-participant, placebo-controlled trial</p>
+    <div class="meta"><span>Lancet</span><span>16 déc. 2026</span><span>Essai randomisé multicentrique en double aveugle contre placebo (6 CHU danois)</span><span>n = 1 007 femmes</span></div>
+    <p>Reconstruction mammaire par prothèse ou expandeur. Irrigation par gentamicine 80 mg, céfazoline 1 g et vancomycine 1 g dans 500 mL, ou sérum salé ; randomisation par sein en cas de reconstruction bilatérale. Toutes reçoivent l'antibioprophylaxie systémique. Dépose à 180 jours (reconstruction unilatérale) : 10 % contre 15 % ; OR ajusté 0,64 (IC95 0,45–0,91), réduction absolue 3,7 points. Effet au moins en partie lié aux infections.</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Double aveugle, plan intra-patiente astucieux, critère dur.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Spécifique de la chirurgie prothétique mammaire ; vancomycine locale et écologie non évaluées.</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>Concerne surtout le chirurgien ; l'antibioprophylaxie systémique (céfazoline) reste inchangée.</p></div>
+    <p class="src"><a href="https://doi.org/10.1016/S0140-6736(26)02283-X">DOI</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43198585/">PubMed 43198585</a></p>
+  </article>
+
+  <article class="paper">
+    <div class="kicker">
+      <div class="chips"><span class="chip fr">Étude française</span><span class="chip peri">Qualité des soins</span></div>
+      <span class="stars" aria-label="2 étoiles sur 3">★★☆</span>
+    </div>
+    <h3>Coaching individuel des chirurgiens : aucun effet sur les complications des opérés</h3>
+    <p class="orig">Effect of an Individualized Coaching Program for Surgeons on Patient Outcomes: A Cluster-Randomized Trial</p>
+    <div class="meta"><span>Ann Surg</span><span>14 déc. 2026</span><span>Essai randomisé en grappes appariées (14 services, France)</span><span>42 chirurgiens, 20 791 interventions</span></div>
+    <p>Coaching par des professionnels externes, retour sur des indicateurs de résultats et modules sur le stress, le sommeil et l'activité physique. Événements indésirables majeurs à J30 : 16,6 % au total ; baisse de 3,2 % dans les deux bras après la mise en place, sans différence entre eux (RR ajusté 1,00 ; IC95 0,93–1,06), même chez les chirurgiens très adhérents.</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Essai randomisé français sur une question rarement évaluée, critère clinique.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>42 chirurgiens seulement ; effet de contamination possible entre bras appariés.</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>L'amélioration des résultats chirurgicaux passe davantage par l'organisation d'équipe et le périopératoire que par l'accompagnement individuel du chirurgien.</p></div>
+    <p class="src"><a href="https://doi.org/10.1097/SLA.0000000000007276">DOI</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43182019/">PubMed 43182019</a></p>
+  </article>
+
+  <article class="paper">
+    <div class="kicker">
+      <div class="chips"><span class="chip peri">Chirurgie cardiaque</span><span class="chip peri">IRA</span></div>
+      <span class="stars" aria-label="1 étoile sur 3">★☆☆</span>
+    </div>
+    <h3>Monoxyde d'azote pendant la CEC : moins d'insuffisance rénale aiguë, rien d'autre de démontré</h3>
+    <p class="orig">Perioperative Nitric Oxide Administration for Organ Protection in Adults Undergoing Cardiac Surgery With Cardiopulmonary Bypass: A Systematic Review and Meta-analysis With Trial Sequential Analysis</p>
+    <div class="meta"><span>Anesth Analg</span><span>15 déc. 2026</span><span>Méta-analyse d'essais randomisés avec analyse séquentielle</span><span>15 essais, n = 1 541</span></div>
+    <p>NO périopératoire contre placebo ou soins standard. IRA : RR 0,74 (IC95 0,62–0,90), soit 111 cas de moins pour 1 000 ; l'analyse séquentielle franchit la limite de bénéfice. Pas d'effet sur la sévérité de l'IRA ni le recours à l'EER. Pneumonies moins fréquentes (RR 0,59), information insuffisante. Pas d'effet sur la mortalité ni les autres défaillances.</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Essais randomisés uniquement, analyse séquentielle.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Petits essais, doses et durées de NO variables ; IRA biologique surtout.</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>Signal néphroprotecteur intéressant mais pas encore suffisant pour administrer du NO systématiquement pendant la CEC.</p></div>
+    <p class="src"><a href="https://pubmed.ncbi.nlm.nih.gov/43198070/">PubMed 43198070</a></p>
+  </article>
+
+  <article class="paper">
+    <div class="kicker">
+      <div class="chips"><span class="chip peri">Neuro-anesthésie</span><span class="chip peri">Hypotension</span></div>
+      <span class="stars" aria-label="1 étoile sur 3">★☆☆</span>
+    </div>
+    <h3>Traumatisé crânien opéré en urgence : l'hypotension peropératoire est associée à un risque de décès presque triplé</h3>
+    <p class="orig">Intraoperative Hypotension and In-Hospital Mortality in Emergency Adult Traumatic Brain Injury Surgery: A Systematic Review and Meta-Analysis</p>
+    <div class="meta"><span>Anesth Analg</span><span>15 déc. 2026</span><span>Revue systématique et méta-analyse d'études observationnelles</span><span>8 études, n = 1 018</span></div>
+    <p>Craniotomie ou craniectomie dans les 2 semaines suivant un TC modéré à grave. Hypotension peropératoire chez 38 % (17 à 67 % selon les études). Mortalité hospitalière : RR 2,76 (IC95 1,53–4,98), hétérogénéité importante (I² 73 %), résultat stable à l'exclusion de chaque étude.</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Question ciblée et fréquente au bloc des urgences.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Études observationnelles hétérogènes, définitions variables de l'hypotension, confusion par la gravité.</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>Pendant la chirurgie d'un TC grave, évite toute hypotension dès l'induction (cibles des recommandations sur le TC grave), noradrénaline prête.</p></div>
+    <p class="src"><a href="https://pubmed.ncbi.nlm.nih.gov/43198069/">PubMed 43198069</a></p>
+  </article>
+
+  <article class="paper">
+    <div class="kicker">
+      <div class="chips"><span class="chip peri">Hémostase</span><span class="chip peri">Anti-Xa</span></div>
+      <span class="stars" aria-label="1 étoile sur 3">★☆☆</span>
+    </div>
+    <h3>Réversion des anti-Xa : deux CCP à 4 facteurs à l'efficacité comparable</h3>
+    <p class="orig">Four-Factor Prothrombin Complex Concentrates in Factor Xa Inhibitor-Associated Coagulopathy</p>
+    <div class="meta"><span>JAMA Netw Open</span><span>Mis en ligne le 1er déc., indexé cette semaine</span><span>Cohorte rétrospective multicentrique (3 centres américains)</span><span>n = 398</span></div>
+    <p>Hémorragie majeure ou geste urgent sous anti-Xa. Deux formulations de CCP (différant par leur contenu en facteurs et en héparine). Hémostase bonne ou excellente : 69 % dans les deux groupes (OR 0,97 ; IC95 0,62–1,50). Événements thromboemboliques : 5 % contre 2 % (OR 2,43 ; 0,74–8,03).</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Données récentes, dans un contexte où l'andexanet n'est plus disponible aux États-Unis.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Formulation déterminée par l'hôpital : comparaison confondue ; estimations imprécises (les auteurs refusent de conclure à l'équivalence).</li><li>Produits américains, transposition aux CCP disponibles en France incertaine.</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>Le CCP, selon les propositions du GIHP, reste l'option de réversion d'un anti-Xa en hémorragie grave ; une hémostase sur trois reste insuffisante.</p></div>
+    <p class="src"><a href="https://pubmed.ncbi.nlm.nih.gov/43197441/">PubMed 43197441</a></p>
+  </article>
+</section>
+
+<!-- ================= NUTRITION ================= -->
+<section id="nutrition">
+  <div class="sec-head">
+    <span class="label">Section · 2 articles</span>
+    <h2>Nutrition</h2>
+  </div>
+
+  <article class="paper">
+    <div class="kicker">
+      <div class="chips"><span class="chip nutri">AVC</span><span class="chip nutri">Nutrition entérale</span></div>
+      <span class="stars" aria-label="1 étoile sur 3">★☆☆</span>
+    </div>
+    <h3>AVC grave : la nutrition entérale précoce mieux que la parentérale, sur des données fragiles</h3>
+    <p class="orig">Effects of early enteral nutrition on outcomes in patients with severe stroke: a systematic review, meta-analysis, and trial sequential analysis</p>
+    <div class="meta"><span>Front Neurol</span><span>Mis en ligne le 2 déc., indexé cette semaine</span><span>Méta-analyse de 45 essais randomisés avec analyse séquentielle</span><span>45 essais</span></div>
+    <p>Nutrition entérale précoce contre nutrition parentérale. NIHSS à court terme amélioré (différence −4,44 ; I² 89 %), séjour en réanimation raccourci de 2,3 jours et séjour hospitalier de 3,4 jours, marqueurs immunitaires meilleurs. Trois études seulement rapportent la mortalité. Certitude faible pour presque tous les critères.</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Effectif d'essais important, GRADE et analyse séquentielle.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Essais majoritairement chinois de faible qualité, hétérogénéité très forte, critères intermédiaires.</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>Conforte la règle : nutrition entérale précoce par sonde chez l'AVC grave dysphagique, parentérale seulement en cas d'échec.</p></div>
+    <p class="src"><a href="https://pubmed.ncbi.nlm.nih.gov/43201174/">PubMed 43201174</a></p>
+  </article>
+
+  <article class="paper">
+    <div class="kicker">
+      <div class="chips"><span class="chip nutri">Probiotiques</span><span class="chip nutri">AVC</span></div>
+      <span class="stars" aria-label="1 étoile sur 3">★☆☆</span>
+    </div>
+    <h3>Probiotiques associés à la nutrition entérale après un AVC : moins de diarrhées, effet incertain sur les pneumonies</h3>
+    <p class="orig">Formulation-specific effects of live microbial adjuncts to enteral nutrition after acute stroke: A systematic review and Bayesian network meta-analysis</p>
+    <div class="meta"><span>Clin Nutr</span><span>Mis en ligne le 4 déc., indexé cette semaine</span><span>Méta-analyse en réseau bayésienne</span><span>58 essais, n = 5 226</span></div>
+    <p>Formulations comparées une à une. Infections pulmonaires : RR 0,36 (ICr95 0,20–0,60) pour l'association Bifidobacterium-Lactobacillus-Enterococcus et 0,54 pour l'association avec Streptococcus. Diarrhées : RR d'environ 0,25 pour les trois principales formulations. Aucune différence entre formulations actives ; certitude faible à très faible.</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Distingue les formulations au lieu de tout regrouper.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Essais de faible qualité, presque tous asiatiques ; produits souvent indisponibles en France.</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>Pas d'argument suffisant pour ajouter des probiotiques à la nutrition entérale en neuro-réanimation.</p></div>
+    <p class="src"><a href="https://doi.org/10.1016/j.clnu.2026.106867">DOI</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43205235/">PubMed 43205235</a></p>
+  </article>
+</section>
+
+<!-- ================= AUTRES ================= -->
+<section id="autres">
+  <div class="sec-head">
+    <span class="label">Section · 2 articles</span>
+    <h2>Autres</h2>
+  </div>
+
+  <article class="paper">
+    <div class="kicker">
+      <div class="chips"><span class="chip">Neuro-réa</span><span class="chip">Hémorragie intracérébrale</span><span class="chip">Recommandations</span></div>
+      <span class="stars" aria-label="2 étoiles sur 3">★★☆</span>
+    </div>
+    <h3>Hémorragie intracérébrale spontanée : nouvelles recommandations AHA/ASA 2026</h3>
+    <p class="orig">2026 Guideline for the Management of Spontaneous Intracerebral Hemorrhage: A Guideline From the American Heart Association/American Stroke Association</p>
+    <div class="meta"><span>Stroke</span><span>17 déc. 2026</span><span>Recommandations de pratique clinique</span><span>—</span></div>
+    <p>Remplace la version 2022. Principales nouveautés : protocoles « Code ICH » associant dans des délais fixés imagerie, antagonisation des anticoagulants, avis neurochirurgical et contrôle tensionnel ; éligibilité à l'évacuation mini-invasive des hématomes lobaires ; prévention des complications médicales ; risque d'événements cardiovasculaires majeurs après l'hémorragie et prévention secondaire par associations d'antihypertenseurs.</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Intègre les essais récents (dont la chirurgie mini-invasive) et une approche en bundle.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Abstract sans les niveaux de recommandation ; organisation américaine.</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>À lire pour la prise en charge initiale en réanimation (contrôle tensionnel, antagonisation, indication chirurgicale) ; à confronter aux pratiques françaises.</p></div>
+    <p class="src"><a href="https://doi.org/10.1161/STR.0000000000000541">DOI</a> · <a href="https://pubmed.ncbi.nlm.nih.gov/43202381/">PubMed 43202381</a></p>
+  </article>
+
+  <article class="paper">
+    <div class="kicker">
+      <div class="chips"><span class="chip">Mort encéphalique</span><span class="chip">Don d'organes</span></div>
+      <span class="stars" aria-label="1 étoile sur 3">★☆☆</span>
+    </div>
+    <h3>Scintigraphie de perfusion pour la mort encéphalique : aucun faux positif, attention aux intoxications</h3>
+    <p class="orig">Radionuclide imaging in the diagnosis of death by neurologic criteria: a population-based cohort study</p>
+    <div class="meta"><span>Can J Anaesth</span><span>14 déc. 2026</span><span>Cohorte populationnelle multicentrique (Canada)</span><span>n = 206</span></div>
+    <p>Lésions cérébrales graves avec scintigraphie lors du diagnostic de mort encéphalique, le plus souvent pour facteur confondant (41 %) ou instabilité empêchant l'épreuve d'apnée (27 %). Arrêt circulatoire cérébral confirmé dans 91 % ; aucun faux positif. Sensibilité 97,9 %, spécificité 100 % (IC95 59–100). Sur 19 perfusions persistantes, 12 concernaient des décès par overdose.</p>
+    <div class="proscons">
+      <div class="pros"><span class="label">✅ Atouts</span><ul><li>Données populationnelles sur un examen complémentaire reconnu.</li></ul></div>
+      <div class="cons"><span class="label">❌ Défauts</span><ul><li>Spécificité très imprécise (peu de négatifs) ; en France, l'angioscanner et l'EEG sont les examens de référence.</li></ul></div>
+    </div>
+    <div class="practice"><span class="label">💬 En pratique</span><p>Après une intoxication, une perfusion cérébrale persistante doit faire différer le diagnostic de mort encéphalique.</p></div>
+    <p class="src"><a href="https://pubmed.ncbi.nlm.nih.gov/43184878/">PubMed 43184878</a></p>
+  </article>
+</section>
+
+<footer id="recherches">
+  <p><strong>Recherches effectuées.</strong> Requêtes PubMed (E-utilities) sur la date d'entrée du 14 au 20 décembre 2026, en excluant les articles déjà traités dans les éditions précédentes :</p>
+  <ul>
+    <li>revues générales, de réanimation, d'anesthésie, de nutrition, de neuro-réanimation, d'obstétrique, de pédiatrie, de douleur et de transfusion de la liste : 453 résultats ;</li>
+    <li>revues de néphrologie, d'infectiologie, d'hématologie, de cardiologie, de chirurgie et de pneumologie, filtrées sur l'anesthésie-réanimation : 69 résultats ;</li>
+    <li>essais randomisés, méta-analyses, recommandations et études multicentriques toutes revues, filtrés sur l'anesthésie-réanimation : 263 résultats, soit 766 articles uniques, 486 après exclusion des lettres, éditoriaux, commentaires, errata, cas cliniques et articles sans abstract (aucun n'avait déjà été traité) ;</li>
+    <li>DOI des articles retenus vérifiés auprès de Crossref : 8 DOI fournis par PubMed ne correspondaient pas à l'article, seul le lien PubMed est alors donné ;</li>
+    <li>WebSearch en mode étendu pour l'actualité de la semaine (NEJM, JAMA, Lancet, Intensive Care Medicine, BJA, Anesthesiology, Critical Care Reviews, The Bottom Line, PulmCCM) et lecture de la page d'accueil de Critical Care Reviews.</li>
+  </ul>
+  <p><strong>Inaccessibles ou vides.</strong> Texte intégral du Lancet (REMAP-CAP, PEITHO-3) refusé (erreur 403). The Bottom Line et PulmCCM : rien de repéré par la recherche. Aucun essai d'anesthésie-réanimation repéré dans le NEJM ni aucun article original d'Intensive Care Medicine indexé sur la période. Pour la semaine prochaine : un article signalé le 20 décembre par Critical Care Reviews, pas encore indexé dans PubMed (fer IV ou oral pour l'anémie après chirurgie cardiaque, Anesth Analg). L'avis de pratique de l'ASA sur l'évaluation préopératoire, signalé le même jour, était déjà traité dans l'édition précédente.</p>
+  <p><strong>Non retenus.</strong> Déjà traités dans une édition précédente : SAVE-ICU (JAMA), FOCUS (JAMA). Données bibliographiques incohérentes (DOI d'un article de 2020) : analyse post hoc d'ATHOS-3 sur l'angiotensine II associée à la vasopressine (Ann Intensive Care). Par manque de place : dose de néostigmine à TOF 0,7 sous cisatracurium (Anesth Analg), bolus épidural programmé en obstétrique (EJA), DPP3 et insuffisance respiratoire aiguë (Crit Care Med), échanges plasmatiques dans le choc septique, phase 1 (Can J Anaesth), réanimation après CAR-T cellules (Can J Anaesth), statut rénal à 48 h après IRA (J Crit Care), gradient d'IT et IRA (J Crit Care), PEEP et thromboses pulmonaires dans la COVID-19 (J Crit Care), devenir neuropsychiatrique après ECLS (J Crit Care), réactivation HSV pulmonaire (Crit Care), CO₂ tissulaire et microcirculation (Crit Care), boarding aux urgences (JAMA Netw Open), milrinone dans la hernie diaphragmatique congénitale (JAMA Netw Open), anesthésie générale et précarité pour la césarienne en Écosse (Anaesthesia), réponse hémodynamique à la laryngoscopie pour césarienne, méta-analyse en réseau (EJA), score STUMBL des traumatismes thoraciques (BJA), Quantra avant neurochirurgie urgente, SpHb chez le brûlé, AG pour cerclage et neurodéveloppement (ACCPM), argipressine en chirurgie hépatique (Acta Anaesthesiol Scand), déclaration ESPEN sur la nutrition en situation de catastrophe et nutrition parentérale du cancer incurable (Clin Nutr), déclaration ACC sur le traitement de l'infarctus (JACC). Essai arrêté précocement (15 patients) : bolus d'adrénaline chez l'enfant hypotendu (Ann Intensive Care). Exclues comme études animales : morphine et astrocytes chez la souris (BJA), isoflurane et astrocytes (BJA), TRPM3 et sévoflurane (Anesthesiology).</p>
+  <p><strong>Recommandations et fiches.</strong> Pages SFAR (recommandations), SRLF (pages 1 et 2), SPILF et aides cognitives SFAR relues le 21 décembre (téléchargement direct). Aucune recommandation ni aide cognitive nouvelle depuis le contrôle du 19 décembre : bibliothèque inchangée.</p>
+  <p>Contenu informatif destiné à un professionnel de santé. Il ne remplace pas la lecture des articles originaux.</p>
+</footer>
